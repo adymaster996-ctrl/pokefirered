@@ -9,6 +9,6 @@ PokemonSound_ObservatoryTown_EventScript_TownGuide::
 	end
 
 PokemonSound_ObservatoryTown_Text_TownGuide::
-	.string "Welcome to Observatory Town!\\p"
-	.string "Researchers here study the stars and strange energy from the sky. The Cosmic Gym is nearby.\\p"
+	.string "Welcome to Observatory Town!\p"
+	.string "Researchers here study the stars and strange energy from the sky. The Cosmic Gym is nearby.\p"
 	.string "Explore the island and enjoy your journey!$"

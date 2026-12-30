@@ -1,7 +1,7 @@
 ViridianCity_Gym_Text_GiovanniIntro::
     .string "I am GIOVANNI, leader of this GYM!\p"
     .string "My team draws power from the COSMOS.\p"
-    .string "Prepare to face the power of stars and planets!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
+    .string "Prepare to face the power of stars and planets!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 ViridianCity_Gym_Text_GiovanniDefeat::
     .string "Your strength shines across the cosmos!\p"

@@ -2,7 +2,7 @@ PewterCity_Gym_Text_BrockIntro::
     .string "I'm BROCK, leader of PEWTER GYM!\p"
     .string "My team trains FIRE-type POKéMON.\p"
     .string "Feel the heat of my team!\p"
-    .string "Show me your best!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
+    .string "Show me your best!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 @ NOTE: This defeat text actually causes a buffer overflow. It's too long for the gDisplayedStringBattle
 @ buffer that it's put into, and it stomps all over the gBattleTextBuffs after, as well as the otherwise

@@ -1,7 +1,7 @@
 FuchsiaCity_Gym_Text_KogaIntro::
     .string "I am KOGA, master of this GYM.\p"
     .string "My team uses FAIRY-type POKéMON.\p"
-    .string "Do not underestimate their magic!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
+    .string "Do not underestimate their magic!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 FuchsiaCity_Gym_Text_KogaDefeat::
     .string "Humph!\n"

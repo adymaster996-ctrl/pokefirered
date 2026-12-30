@@ -1,7 +1,7 @@
 VermilionCity_Gym_Text_LtSurgeIntro::
     .string "I'm LT. SURGE, leader of this GYM!\p"
     .string "My team trains DRAGON-type POKéMON.\p"
-    .string "Let's test your strength against dragons!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
+    .string "Let's test your strength against dragons!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 VermilionCity_Gym_Text_LtSurgePostBattle::
     .string "A little word of advice, kid!\p"

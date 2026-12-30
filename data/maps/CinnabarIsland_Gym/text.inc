@@ -1,7 +1,7 @@
 CinnabarIsland_Gym_Text_BlaineIntro::
     .string "I am BLAINE, leader of CINNABAR GYM!\p"
     .string "My team trains CRYSTAL-type POKéMON.\p"
-    .string "Let's see if your team can withstand their strength!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
+    .string "Let's see if your team can withstand their strength!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 CinnabarIsland_Gym_Text_BlaineDefeat::
     .string "Your strength is as solid as crystal!\p"

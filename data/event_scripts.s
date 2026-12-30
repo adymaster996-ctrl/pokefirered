@@ -1362,6 +1362,7 @@ Text_TestMsg::
 	.include "data/text/pokedude.inc"
 
 	.include "data/maps/PokemonSound_StarterTown/scripts.inc"
+	.include "data/maps/PokemonSound_StarterTown/text.inc"
 	.include "data/maps/PokemonSound_ForestTown/scripts.inc"
 	.include "data/maps/PokemonSound_VolcanoTown/scripts.inc"
 	.include "data/maps/PokemonSound_CrystalTown/scripts.inc"

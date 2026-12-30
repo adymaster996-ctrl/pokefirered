@@ -652,6 +652,9 @@
     "PokemonSound_EliteFour_AngelRoom",
     "PokemonSound_EliteFour_SoundRoom",
     "PokemonSound_EliteFour_CrystalRoom",
-    "PokemonSound_ChampionRoom"
+    "PokemonSound_ChampionRoom",
+    "PokemonSound_FloatingSanctum",
+    "PokemonSound_AngelSanctuary",
+    "PokemonSound_DemonLair"
   ]
 }

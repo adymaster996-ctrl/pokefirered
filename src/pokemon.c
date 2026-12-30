@@ -1780,6 +1780,29 @@ static u8 GetPokemonSoundStarterThirdType(u16 species)
     case SPECIES_WARTORTLE:
     case SPECIES_BLASTOISE:
         return TYPE_CRYSTAL;
+
+    // Pokemon Sound species with a fixed third type. Their original
+    // primary and secondary types remain unchanged.
+    case SPECIES_WHISMUR:
+    case SPECIES_LOUDRED:
+    case SPECIES_EXPLOUD:
+        return TYPE_SOUND;
+    case SPECIES_LUNATONE:
+    case SPECIES_SOLROCK:
+        return TYPE_COSMIC;
+    case SPECIES_GEODUDE:
+    case SPECIES_GRAVELER:
+    case SPECIES_GOLEM:
+        return TYPE_CRYSTAL;
+    case SPECIES_HOUNDOUR:
+    case SPECIES_HOUNDOOM:
+        return TYPE_DEMON;
+    case SPECIES_TOGEPI:
+    case SPECIES_TOGETIC:
+        return TYPE_ANGEL;
+    case SPECIES_MEW:
+    case SPECIES_MEWTWO:
+        return TYPE_GOD;
     default:
         return TYPE_NONE;
     }

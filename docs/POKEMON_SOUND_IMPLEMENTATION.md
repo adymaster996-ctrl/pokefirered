@@ -1,0 +1,47 @@
+# Pokemon Sound - Development Specification
+
+This branch is the FireRed-based implementation workspace. The upstream FireRed project and the user's existing browser prototype are not modified by this branch.
+
+## Core platform
+- FireRed/LeafGreen decompilation, targeting a distributable patch rather than a copyrighted full ROM.
+- 2D GBA game, offline single-player core, tablet-friendly controls through compatible emulators.
+- Keep the build lightweight and preserve original FireRed save data compatibility only where explicitly validated.
+
+## Pokemon and types
+- Include all 1,025 Pokemon species from Generations I-IX, plus applicable regional/alternate forms.
+- 24 battle types: the 18 official types (Normal, Fire, Water, Electric, Grass, Ice, Fighting, Poison, Ground, Flying, Psychic, Bug, Rock, Ghost, Dragon, Dark, Steel, Fairy) and Sound, Cosmic, Crystal, Demon, Angel, God.
+- Every Pokemon has base, secondary, and third type slots.
+- Ordinary Pokemon: independent 15% assignment checks for a special new type and for the third type.
+- Starters always receive their specified third type.
+- Evolution retains all previously assigned types.
+- Starter lines: Bulbasaur Grass/Poison/Sound; Charmander Fire/Flying/Cosmic; Squirtle Water/Normal/Crystal.
+- Mega Evolutions for Pokemon, with individual Mega types and abilities.
+- God classification is distinct from Angel, Demon, and Cosmic.
+
+## God roster and story
+- Core Gods: Arceus, Dialga, Palkia, Giratina, Eternatus.
+- Additional proposed God roster: Mew, Mewtwo, Ho-Oh, Lugia, Rayquaza, Kyogre, Groudon, Zygarde, Necrozma, Solgaleo, Lunala, Xerneas, Yveltal, Terapagos. These are original game classifications, not claims about official canon.
+- Angel & Demon War: introduce Team Angel and Team Demon; player chooses a faction with story consequences and benefits.
+- Fall of the Gods: after the Champion battle, the Champion's Giratina plot triggers; Mega Giratina X is a mandatory story encounter; Arceus resolves the crisis and the player becomes Champion.
+- Cosmic Collapse: cosmic invaders arrive; capture the Gods at their story locations to close the rift.
+- Reserve three later major events without inventing their story content.
+
+## Main progression
+- Main story target: 15-30 hours.
+- Seven gyms: Fire, Water, Grass, Dragon, Fairy, Sound, Cosmic.
+- Elite Four specialties: Demon, Angel, Sound, Crystal; then Champion.
+- Mew and Mewtwo become obtainable through a secret research facility in Chapter 2.
+- Two Galar-inspired open-world regions, represented in 2D.
+
+## Implementation status
+- [x] Create isolated `pokemon-sound-development` branch.
+- [x] Add identifiers for 24 types in `include/constants/pokemon.h`.
+- [ ] Audit and update all type-name tables, palettes, icons, type charts, move data, battle calculations, AI, summaries, and Pokédex UI.
+- [ ] Implement persistent third-type storage and migration-safe save handling.
+- [ ] Expand species constants/data, learnsets, evolutions, forms, cries, front/back sprites, palettes, and Pokédex records to all 1,025 species.
+- [ ] Implement third-type assignment probabilities and evolution retention.
+- [ ] Implement Mega Evolution data, forms, abilities, and battle flow.
+- [ ] Implement God roster, encounters, story events, maps, dialogue, and faction branches.
+- [ ] Build and test the ROM with the matching legally obtained FireRed Rev 1 base; distribute patch/source only, not a full ROM.
+
+The type-identifier change is foundational only. It does not by itself make the new types playable; all dependent battle and UI systems must be updated and tested before a playable build can be claimed.

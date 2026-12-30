@@ -9,6 +9,6 @@ PokemonSound_ForestTown_EventScript_TownGuide::
 	end
 
 PokemonSound_ForestTown_Text_TownGuide::
-	.string "Welcome to Forest Town!\\p"
-	.string "The forest trails are home to many Grass-type Pokémon. Our Gym trains Grass-type teams.\\p"
+	.string "Welcome to Forest Town!\p"
+	.string "The forest trails are home to many Grass-type Pokémon. Our Gym trains Grass-type teams.\p"
 	.string "Explore the island and enjoy your journey!$"

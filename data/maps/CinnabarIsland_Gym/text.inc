@@ -1,12 +1,11 @@
 CinnabarIsland_Gym_Text_BlaineIntro::
     .string "I am BLAINE, leader of CINNABAR GYM!\p"
-    .string "My team channels COSMIC power.\p"
-    .string "Prepare for a battle beyond the stars!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
+    .string "My team trains CRYSTAL-type POKéMON.\p"
+    .string "Let's see if your team can withstand their strength!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
 
 CinnabarIsland_Gym_Text_BlaineDefeat::
-    .string "I have burned down to nothing!\n"
-    .string "Not even ashes remain!\p"
-    .string "You have earned the COSMICBADGE.$"
+    .string "Your strength is as solid as crystal!\p"
+    .string "You have earned the CRYSTALBADGE.$
 
 CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
     .string "FIRE BLAST is the ultimate fire\n"
@@ -15,7 +14,7 @@ CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
 
 CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
     .string "Hah!\p"
-    .string "The COSMICBADGE heightens the\n"
+    .string "The CRYSTALBADGE heightens the\n"
     .string "SPECIAL stats of your POKéMON.\p"
     .string "Here, you can have this, too!$"
 

@@ -37,7 +37,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 
 ## Main progression
 - Main story target: 15-30 hours.
-- Seven gyms: Fire, Water, Grass, Dragon, Fairy, Sound, Cosmic. Gym 4 is specifically Grass-type and is located in/near Forest Town.
+- Eight gyms: Fire, Water, Dragon, Grass, Fairy, Sound, Crystal, Cosmic. Gym 4 is specifically Grass-type and is located in/near Forest Town; Gym 7 is Crystal; Gym 8 is Cosmic.
 - Elite Four specialties: Demon, Angel, Sound, Crystal; then Champion.
 - Mew and Mewtwo become obtainable through a secret research facility in Chapter 2.
 - Two Galar-inspired open-world regions, represented in 2D.

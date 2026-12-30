@@ -1789,6 +1789,7 @@ static u8 GetPokemonSoundStarterThirdType(u16 species)
         return TYPE_SOUND;
     case SPECIES_LUNATONE:
     case SPECIES_SOLROCK:
+    case SPECIES_DEOXYS:
         return TYPE_COSMIC;
     case SPECIES_GEODUDE:
     case SPECIES_GRAVELER:

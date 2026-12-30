@@ -1,42 +1,31 @@
 ViridianCity_Gym_Text_GiovanniIntro::
-    .string "Fwahahaha!\n"
-    .string "Welcome to my hideout!\p"
-    .string "It shall be so until I can restore\n"
-    .string "TEAM ROCKET to its former glory.\p"
-    .string "But, you have found me again.\n"
-    .string "So be it.\l"
-    .string "This time, I'm not holding back!\p"
-    .string "Once more, you shall face\n"
-    .string "GIOVANNI, the greatest TRAINER!{PLAY_BGM}{MUS_ENCOUNTER_ROCKET}$"
+    .string "I am GIOVANNI, leader of this GYM!\p"
+    .string "My team draws power from the COSMOS.\p"
+    .string "Prepare to face the power of stars and planets!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
 
 ViridianCity_Gym_Text_GiovanniDefeat::
-    .string "Ha!\n"
-    .string "That was a truly intense fight.\l"
-    .string "You have won!\p"
-    .string "As proof, here is the EARTHBADGE!\n"
-    .string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
+    .string "Your strength shines across the cosmos!\p"
+    .string "As proof, here is the COSMICBADGE!\n"
+    .string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$
 
 ViridianCity_Gym_Text_GiovanniPostBattle::
-    .string "Having lost in this fashion, \n"
-    .string "I can't face my followers.\l"
-    .string "I have betrayed their trust.\p"
-    .string "As of today, TEAM ROCKET is\n"
-    .string "finished forever!\p"
-    .string "As for myself, I shall dedicate\n"
-    .string "my life to training again.\p"
-    .string "Let us meet again someday!\n"
-    .string "Farewell!$"
+    .string "You have proven yourself a powerful\n"
+    .string "TRAINER.\p"
+    .string "The stars themselves seem to shine\n"
+    .string "on your journey.\p"
+    .string "Use your eight badges to reach the\n"
+    .string "POKéMON LEAGUE!$
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
-    .string "The EARTHBADGE makes POKéMON of\n"
-    .string "any level obey without question.\p"
+    .string "The COSMICBADGE proves that you\n"
+    .string "have conquered the eighth GYM.\p"
     .string "It is evidence of your mastery as\n"
     .string "a POKéMON TRAINER.\p"
     .string "With it, you can challenge the\n"
     .string "POKéMON LEAGUE.\p"
     .string "Also, take this TM.\p"
     .string "Consider it a gift for your POKéMON\n"
-    .string "LEAGUE challenge.$"
+    .string "LEAGUE challenge.$
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
     .string "{PLAYER} received TM26\n"

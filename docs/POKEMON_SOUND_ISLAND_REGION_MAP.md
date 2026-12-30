@@ -21,9 +21,9 @@ Each town should have a Pokemon Centre, shop where appropriate, houses, NPCs, an
 
 ## Gyms and League
 
-- The island has seven Gyms.
+- The island has eight Gyms.
 - Gym 4 is Grass-type, located in/near Forest Town.
-- The seven Gym specialties are Fire, Water, Grass, Dragon, Fairy, Sound, and Cosmic. Gym 4's Grass assignment is fixed; do not change it.
+- The eight Gym specialties are Fire, Water, Dragon, Grass, Fairy, Sound, Crystal, and Cosmic. Gym 4's Grass assignment is fixed; do not change it.
 - The Pokemon League is on the floating island, not on the main island.
 - The floating island contains four separate Elite Four rooms followed by the Champion's Room.
 - Every Elite Four room has its own healing centre, available before that member's battle and again after the battle so the player can heal before entering the next room.

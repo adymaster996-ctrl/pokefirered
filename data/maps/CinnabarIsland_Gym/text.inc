@@ -5,7 +5,7 @@ CinnabarIsland_Gym_Text_BlaineIntro::
 
 CinnabarIsland_Gym_Text_BlaineDefeat::
     .string "Your strength is as solid as crystal!\p"
-    .string "You have earned the CRYSTALBADGE.$
+    .string "You have earned the CRYSTALBADGE.$"
 
 CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
     .string "FIRE BLAST is the ultimate fire\n"

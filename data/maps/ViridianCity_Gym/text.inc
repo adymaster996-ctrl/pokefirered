@@ -6,7 +6,7 @@ ViridianCity_Gym_Text_GiovanniIntro::
 ViridianCity_Gym_Text_GiovanniDefeat::
     .string "Your strength shines across the cosmos!\p"
     .string "As proof, here is the COSMICBADGE!\n"
-    .string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$
+    .string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
 
 ViridianCity_Gym_Text_GiovanniPostBattle::
     .string "You have proven yourself a powerful\n"
@@ -14,7 +14,7 @@ ViridianCity_Gym_Text_GiovanniPostBattle::
     .string "The stars themselves seem to shine\n"
     .string "on your journey.\p"
     .string "Use your eight badges to reach the\n"
-    .string "POKéMON LEAGUE!$
+    .string "POKéMON LEAGUE!$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
     .string "The COSMICBADGE proves that you\n"
@@ -25,7 +25,7 @@ ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
     .string "POKéMON LEAGUE.\p"
     .string "Also, take this TM.\p"
     .string "Consider it a gift for your POKéMON\n"
-    .string "LEAGUE challenge.$
+    .string "LEAGUE challenge.$"
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
     .string "{PLAYER} received TM26\n"

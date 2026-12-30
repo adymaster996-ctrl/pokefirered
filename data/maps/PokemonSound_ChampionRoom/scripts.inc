@@ -18,7 +18,7 @@ PokemonSound_ChampionRoom_EventScript_Defeated::
 	end
 
 PokemonSound_ChampionRoom_Text_Intro::
-	.string "You have defeated the Elite Four.\\pNow face the final challenge!$"
+	.string "You have defeated the Elite Four.\pNow face the final challenge!$"
 
 PokemonSound_ChampionRoom_Text_IntroBattle::
 	.string "I am the Champion of this island!$"

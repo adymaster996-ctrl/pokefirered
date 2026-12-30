@@ -99,6 +99,9 @@ Route3_Text_RobinPostBattle::
     .string "MT. MOON.$"
 
 Route3_Text_RouteSign::
-    .string "ROUTE 3\n"
-    .string "MT. MOON AHEAD$"
+    .string "ROUTE 3 - MT. MOON\n"
+    .string "TRAINER TIP: Try different POKéMON\n"
+    .string "types when preparing for battles.\p"
+    .string "A balanced team can help you handle\n"
+    .string "the challenges ahead.$"
 

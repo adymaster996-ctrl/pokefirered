@@ -76,3 +76,10 @@ Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `t
 - Effects must be lightweight and GBA-appropriate: use sprite palettes, small tile overlays, limited animation frames, and battle-background effects. Avoid expensive full-screen effects that harm performance.
 - Visual effects should appear consistently in the overworld/party/summary where feasible and be most expressive during battle, while remaining readable on a small screen.
 - Mega forms may have distinct type-themed visual designs in addition to their own Mega typing.
+
+
+## Type preservation rule
+- The six new types (Sound, Cosmic, Crystal, Demon, Angel, God) are additional types. They never replace, rename, or overwrite any of the 18 official Pokémon types.
+- All 18 official types remain available, including Fairy. The game has 24 playable types total (with the legacy Mystery index retained internally where required by FireRed compatibility).
+- New-type assignment and visual effects are additive. A Pokemon retains its original type(s); a new type may occupy its third type slot according to the assignment rules. Existing types and their battle interactions must remain intact.
+- Type-themed visual effects are overlays/additions to the Pokemon's recognizable design. They must not visually imply that an original type has been removed.

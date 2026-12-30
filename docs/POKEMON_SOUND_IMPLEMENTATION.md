@@ -29,6 +29,12 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - Cosmic Collapse: cosmic invaders arrive; capture the Gods at their story locations to close the rift.
 - Reserve three later major events without inventing their story content.
 
+## Player character customization
+- Character creation is required at the start of a new game; the player must customize their character before beginning the adventure.
+- The player can reopen character customization at any time during the game, rather than being locked to the initial choices.
+- Customizable options should include the character's name and available appearance choices such as hairstyle, hair colour, skin tone, clothing, and accessories, subject to the game's available sprites and palettes.
+- Changes should update the overworld player sprite and relevant character presentation, and persist in the save file.
+
 ## Main progression
 - Main story target: 15-30 hours.
 - Seven gyms: Fire, Water, Grass, Dragon, Fairy, Sound, Cosmic.

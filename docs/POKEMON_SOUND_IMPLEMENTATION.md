@@ -54,3 +54,6 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - [ ] Build and test the ROM with the matching legally obtained FireRed Rev 1 base; distribute patch/source only, not a full ROM.
 
 The type-identifier change is foundational only. It does not by itself make the new types playable; all dependent battle and UI systems must be updated and tested before a playable build can be claimed.
+
+
+The type constants preserve FireRed's legacy unused Mystery index (9). The 24 playable types occupy the other 24 indices, so the lookup arrays currently have 25 slots. The Mystery index remains reserved and is not a playable type.

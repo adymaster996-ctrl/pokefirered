@@ -9,6 +9,6 @@ PokemonSound_Route05_EventScript_Traveller::
 	end
 
 PokemonSound_Route05_Text_Traveller::
-	.string "This is Darkrock Road.\\p"
-	.string "Old ruins stand beyond the ridge. Keep your team ready.\\p"
+	.string "This is Darkrock Road.\p"
+	.string "Old ruins stand beyond the ridge. Keep your team ready.\p"
 	.string "Keep exploring the island!$"

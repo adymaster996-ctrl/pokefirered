@@ -29,6 +29,20 @@
       "elevation": 3,
       "dest_map": "MAP_POKEMON_SOUND_ELITE_FOUR_DEMON_ROOM",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 13,
+      "y": 2,
+      "elevation": 3,
+      "dest_map": "MAP_POKEMON_SOUND_ANGEL_ISLAND",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 17,
+      "y": 2,
+      "elevation": 3,
+      "dest_map": "MAP_POKEMON_SOUND_DEMON_ISLAND",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

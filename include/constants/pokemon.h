@@ -106,8 +106,9 @@
 #define TYPE_BUG            6
 #define TYPE_GHOST          7
 #define TYPE_STEEL          8
-#define TYPE_FAIRY          9
-#define TYPE_MYSTERY        TYPE_FAIRY
+// Keep FireRed's unused Mystery slot reserved at 9. Fairy and the six
+// Pokemon Sound types are appended so legacy Mystery references remain safe.
+#define TYPE_MYSTERY        9
 #define TYPE_FIRE           10
 #define TYPE_WATER          11
 #define TYPE_GRASS          12
@@ -116,13 +117,15 @@
 #define TYPE_ICE            15
 #define TYPE_DRAGON         16
 #define TYPE_DARK           17
-#define TYPE_SOUND          18
-#define TYPE_COSMIC         19
-#define TYPE_CRYSTAL        20
-#define TYPE_DEMON          21
-#define TYPE_ANGEL          22
-#define TYPE_GOD            23
-#define NUMBER_OF_MON_TYPES 24
+#define TYPE_FAIRY          18
+#define TYPE_SOUND          19
+#define TYPE_COSMIC         20
+#define TYPE_CRYSTAL        21
+#define TYPE_DEMON          22
+#define TYPE_ANGEL          23
+#define TYPE_GOD            24
+// 24 playable types plus the legacy, unused Mystery index.
+#define NUMBER_OF_MON_TYPES 25
 
 // Pokemon egg groups
 #define EGG_GROUP_NONE         0

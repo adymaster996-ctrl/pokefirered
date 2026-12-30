@@ -52,6 +52,8 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - [x] Add a 15% third-type roll for ordinary Pokemon, selecting uniformly from Sound, Cosmic, Crystal, Demon, Angel, and God.
 - [x] Preserve a Pokemon's stored third type through normal evolution; evolution changes the species field without clearing the third-type data.
 - [ ] Implement the separate 15% special-type assignment roll and verify its intended slot/selection rules.
+- [x] Allow Day Care cross-species breeding for any one-male/one-female pair; Egg Group, Legendary/Mythical, and species restrictions are removed. Genderless Pokemon remain unable to breed.
+- [ ] Add third-type inheritance from parents and verify offspring move/trait inheritance.
 - [ ] Implement Mega Evolution data, forms, abilities, and battle flow.
 - [ ] Implement God roster, encounters, story events, maps, dialogue, and faction branches.
 - [ ] Build and test the ROM with the matching legally obtained FireRed Rev 1 base; distribute patch/source only, not a full ROM.

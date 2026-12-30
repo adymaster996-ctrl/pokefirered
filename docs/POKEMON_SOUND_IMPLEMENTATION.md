@@ -49,7 +49,9 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - [ ] Implement persistent third-type storage and migration-safe save handling.
 - [ ] Expand species constants/data, learnsets, evolutions, forms, cries, front/back sprites, palettes, and Pokédex records to all 1,025 species.
 - [x] Assign fixed third types to all three starter evolution lines (Bulbasaur=Sound, Charmander=Cosmic, Squirtle=Crystal).
-- [ ] Implement ordinary-species 15% assignment checks and third-type retention through evolution.
+- [x] Add a 15% third-type roll for ordinary Pokemon, selecting uniformly from Sound, Cosmic, Crystal, Demon, Angel, and God.
+- [x] Preserve a Pokemon's stored third type through normal evolution; evolution changes the species field without clearing the third-type data.
+- [ ] Implement the separate 15% special-type assignment roll and verify its intended slot/selection rules.
 - [ ] Implement Mega Evolution data, forms, abilities, and battle flow.
 - [ ] Implement God roster, encounters, story events, maps, dialogue, and faction branches.
 - [ ] Build and test the ROM with the matching legally obtained FireRed Rev 1 base; distribute patch/source only, not a full ROM.
@@ -59,7 +61,7 @@ The type-identifier change is foundational only. It does not by itself make the 
 
 The type constants preserve FireRed's legacy unused Mystery index (9). The 24 playable types occupy the other 24 indices, so the lookup arrays currently have 25 slots. The Mystery index remains reserved and is not a playable type.
 
-Third-type storage implementation note: `MON_DATA_THIRD_TYPE` is now available through the BoxMon/Mon data accessors. It is stored in the low byte of the existing encrypted `PokemonSubstruct0.filler` field as `type + 1` (zero means no third type), so the serialized substructure size is unchanged. New Pokemon are initialized with their fixed starter-line third type when applicable; other species currently start with no third type. This is storage plumbing plus starter assignment only: ordinary-species assignment probabilities, evolution retention, and UI remain pending.
+Third-type storage implementation note: `MON_DATA_THIRD_TYPE` is now available through the BoxMon/Mon data accessors. It is stored in the low byte of the existing encrypted `PokemonSubstruct0.filler` field as `type + 1` (zero means no third type), so the serialized substructure size is unchanged. New Pokemon are initialized with their fixed starter-line third type when applicable; other species currently start with no third type. This is storage plumbing plus starter assignment only: ordinary-species the separate special-type assignment roll and UI remain pending.
 
 Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `type3`, preserving the structure size. The player battle-mon loader reads `MON_DATA_THIRD_TYPE`, and `IS_BATTLER_OF_TYPE` recognizes all three slots. Main battle effectiveness calculations now also consider a distinct third type. Full type-chart data for the six new types, AI, opponent-side transfer verification, UI, and a build test remain outstanding.
 
@@ -96,3 +98,6 @@ Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `t
 - The offspring can inherit eligible moves from both parents, subject to move legality and the game's move-slot limit. Resolve conflicts deterministically.
 - The offspring can inherit eligible traits from both parents, including abilities and other breedable characteristics, using defined inheritance rules. Do not copy species-locked or otherwise incompatible traits.
 - Keep breeding offline and compatible with the existing GBA Day Care interface and save system.
+
+
+Third-type assignment progress: starter species and all their evolutions receive their fixed third type at creation. Other Pokemon now make a 15% roll at creation; a success assigns one of Sound, Cosmic, Crystal, Demon, Angel, or God uniformly. The separate special-type assignment roll is not yet implemented because its exact interaction with the three type slots needs to be kept distinct from the third-type roll. Normal evolution retains the stored third type because the evolution scene updates the species field on the existing Pokemon rather than recreating it.

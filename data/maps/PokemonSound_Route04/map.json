@@ -1,9 +1,9 @@
 {
   "id": "MAP_POKEMON_SOUND_ROUTE04",
   "name": "PokemonSound_Route04",
-  "layout": "LAYOUT_ROUTE1",
+  "layout": "LAYOUT_THREE_ISLAND",
   "music": "MUS_ROUTE1",
-  "region_map_section": "MAPSEC_ROUTE_1",
+  "region_map_section": "MAPSEC_THREE_ISLAND",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_ROUTE",

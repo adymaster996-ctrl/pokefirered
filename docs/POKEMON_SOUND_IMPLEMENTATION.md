@@ -11,7 +11,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - Include all 1,025 Pokemon species from Generations I-IX, plus applicable regional/alternate forms.
 - 24 battle types: the 18 official types (Normal, Fire, Water, Electric, Grass, Ice, Fighting, Poison, Ground, Flying, Psychic, Bug, Rock, Ghost, Dragon, Dark, Steel, Fairy) and Sound, Cosmic, Crystal, Demon, Angel, God.
 - Every Pokemon has base, secondary, and third type slots.
-- Ordinary Pokemon: independent 15% assignment checks for a special new type and for the third type.
+- Ordinary Pokemon: the first 15% roll determines whether the Pokemon receives a third type; if it succeeds, a selection roll chooses one of Sound, Cosmic, Crystal, Demon, Angel, or God for that third slot. This replaces the earlier reversed description. The exact second-roll probability/selection implementation must be verified against the user's intended rule before coding.
 - Starters always receive their specified third type.
 - Evolution retains all previously assigned types.
 - Starter lines: Bulbasaur Grass/Poison/Sound; Charmander Fire/Flying/Cosmic; Squirtle Water/Normal/Crystal.
@@ -47,11 +47,13 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - [x] Add identifiers for 24 types in `include/constants/pokemon.h`.
 - [ ] Audit and update all type-name tables, palettes, icons, type charts, move data, battle calculations, AI, summaries, and Pokédex UI.\n- [x] Apply third-type effectiveness checks in the main battle type-calculation paths (`Cmd_typecalc`, `Cmd_typecalc2`, `CheckWonderGuardAndLevitate`, and `TypeCalc`); full type-chart data for the six new types and AI/UI integration remain pending.
 - [ ] Implement persistent third-type storage and migration-safe save handling.
-- [ ] Expand species constants/data, learnsets, evolutions, forms, cries, front/back sprites, palettes, and Pokédex records to all 1,025 species.
+- [ ] Expand species constants/data, learnsets, evolutions, forms, cries, front/back sprites, palettes, and Pokédex records to all 1,025 existing species.
+- [ ] Add original Pokemon species representing each of the six new types; each needs a species entry, stats, abilities, moves, evolution data where applicable, cries, front/back sprites, palettes, and Pokédex text.
+- [ ] Add selected new-type variants to existing Pokemon. Per-species decisions may add a new type in an available slot or replace an existing type when deliberately specified; never change every Pokemon of an official type globally.
 - [x] Assign fixed third types to all three starter evolution lines (Bulbasaur=Sound, Charmander=Cosmic, Squirtle=Crystal).
 - [x] Add a 15% third-type roll for ordinary Pokemon, selecting uniformly from Sound, Cosmic, Crystal, Demon, Angel, and God.
 - [x] Preserve a Pokemon's stored third type through normal evolution; evolution changes the species field without clearing the third-type data.
-- [ ] Implement the separate 15% special-type assignment roll and verify its intended slot/selection rules.
+- [ ] Implement and test the corrected third-type assignment sequence: first 15% roll gates third-type assignment; the follow-up selection chooses one of the six new types. Confirm whether the follow-up is a uniform selection or a separate probability check before coding.
 - [x] Allow Day Care cross-species breeding for any one-male/one-female pair; Egg Group, Legendary/Mythical, and species restrictions are removed. Genderless Pokemon remain unable to breed.
 - [x] Add parent third-type inheritance to Day Care eggs: 50% inheritance roll; if both parents have third types, one is selected at random; species primary/secondary types remain unchanged.
 - [ ] Verify the complete offspring move/trait inheritance rules in-game.
@@ -104,3 +106,27 @@ Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `t
 
 
 Third-type assignment progress: starter species and all their evolutions receive their fixed third type at creation. Other Pokemon now make a 15% roll at creation; a success assigns one of Sound, Cosmic, Crystal, Demon, Angel, or God uniformly. The separate special-type assignment roll is not yet implemented because its exact interaction with the three type slots needs to be kept distinct from the third-type roll. Normal evolution retains the stored third type because the evolution scene updates the species field on the existing Pokemon rather than recreating it.
+
+
+## Original Pokemon and existing-species type updates
+
+The game should introduce original Pokemon associated with all six new types, in addition to assigning these types to selected existing species. These are initial design concepts, not implemented species yet; each still needs full GBA species data and original sprites.
+
+| New species concept | Type | Design direction |
+|---|---|---|
+| Sonowl | Sound / Flying | A small nocturnal bird whose calls create visible sound rings. |
+| Nebulyn | Cosmic / Psychic | A floating space-creature surrounded by tiny orbiting lights. |
+| Prismite | Crystal / Rock | A compact mineral creature with faceted crystal armour. |
+| Cindread | Demon / Fire | A shadowy ember creature with a smoky flame mane. |
+| Seraphin | Angel / Flying | A gentle sky creature with luminous feather-like wings. |
+| Auralith | God / Psychic | A rare celestial guardian marked with glowing symbols. |
+
+Initial existing-Pokemon type-update candidates:
+- Whismur, Loudred, and Exploud: add Sound as their third type.
+- Lunatone and Solrock: add Cosmic as their third type.
+- Geodude, Graveler, and Golem: add Crystal as their third type.
+- Houndour and Houndoom: add Demon as their third type.
+- Togepi, Togetic, and Togekiss: add Angel as their third type when those species are included in the expanded roster.
+- Mew and Mewtwo: add God as a third type; keep Psychic as their original type.
+
+These are proposed assignments for the Pokemon Sound version only. Existing official types remain available, and no official type is globally renamed or removed. The six concepts and assignment list must be integrated with the full species expansion rather than treated as completed game content.

@@ -61,3 +61,18 @@ The type constants preserve FireRed's legacy unused Mystery index (9). The 24 pl
 Third-type storage implementation note: `MON_DATA_THIRD_TYPE` is now available through the BoxMon/Mon data accessors. It is stored in the low byte of the existing encrypted `PokemonSubstruct0.filler` field as `type + 1` (zero means no third type), so the serialized substructure size is unchanged. New Pokemon are initialized with no third type. This is storage plumbing only: assignment probabilities, starter overrides, battle calculations, evolution retention, and UI are still pending.
 
 Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `type3`, preserving the structure size. The player battle-mon loader reads `MON_DATA_THIRD_TYPE`, and `IS_BATTLER_OF_TYPE` recognizes all three slots. This is partial integration; full damage calculations, AI, opponent-side transfer, and UI still need work and a build test.
+
+## Type-based Pokemon visual appearance and effects
+- A Pokemon's appearance and visual effects must visibly reflect its assigned types, including its third type; type changes must update the visual presentation rather than only changing battle data or labels.
+- Preserve each species' recognizable base design and silhouette. Apply type-themed overlays, markings, aura, particles, highlights, and battle effects instead of replacing the Pokemon with an unrelated design.
+- Sound: visible sound-wave rings, rhythmic pulses, and vibration-like effects.
+- Cosmic: starfield speckles, nebula-like glow, and orbiting starlight.
+- Crystal: faceted crystal growths, refractive highlights, and sparkling shards.
+- Demon: shadow aura, ember-like red accents, and ominous energy wisps.
+- Angel: soft radiant aura, feather motifs, and beams of light.
+- God: powerful celestial aura, luminous runes, and divine light effects.
+- Fairy: soft magical glow, glittering motes, and pastel energy accents.
+- When a Pokemon has multiple special types, combine their visual motifs so all assigned types remain readable; do not let one type erase another.
+- Effects must be lightweight and GBA-appropriate: use sprite palettes, small tile overlays, limited animation frames, and battle-background effects. Avoid expensive full-screen effects that harm performance.
+- Visual effects should appear consistently in the overworld/party/summary where feasible and be most expressive during battle, while remaining readable on a small screen.
+- Mega forms may have distinct type-themed visual designs in addition to their own Mega typing.

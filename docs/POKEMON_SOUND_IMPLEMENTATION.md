@@ -25,7 +25,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
   - Angel path: the player joins Team Angel and fights to protect the peaceful Pokemon world.
   - Demon path: the player initially joins Team Demon, later recognizes its goal of allowing demons to take over, and betrays the faction to try to stop it. The betrayal comes too late: the Demons are already winning.
   - Shared ending: when the Demons are on the verge of victory, a Pokemon God descends from the sky and defeats the Demon forces, ending the war and saving the region. The God’s identity is held for the story reveal. Both faction paths reach this intervention, but the player's role and dialogue differ.
-- Fall of the Gods: after the Champion battle, the Champion's Giratina plot triggers; Mega Giratina X is a mandatory story encounter; Arceus resolves the crisis and the player becomes Champion.
+- Fall of the Gods: after the Champion battle, Giratina appears first in Altered Forme (Phase 1), then transforms into Mega Giratina (Phase 2; use the user's supplied Giratina ex card artwork as the visual reference). The player loses Phase 2. Dialga, Palkia, and Eternatus arrive but are defeated by Giratina. Arceus then appears and defeats Giratina. Only after Arceus wins does Giratina return to Origin Forme and get banished to the Antimatter Realm. The player does not defeat Giratina in this main-story sequence.
 - Cosmic Collapse: cosmic invaders arrive; capture the Gods at their story locations to close the rift.
 - Reserve three later major events without inventing their story content.
 
@@ -37,7 +37,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 
 ## Main progression
 - Main story target: 15-30 hours.
-- Seven gyms: Fire, Water, Grass, Dragon, Fairy, Sound, Cosmic.
+- Seven gyms: Fire, Water, Grass, Dragon, Fairy, Sound, Cosmic. Gym 4 is specifically Grass-type and is located in/near Forest Town.
 - Elite Four specialties: Demon, Angel, Sound, Crystal; then Champion.
 - Mew and Mewtwo become obtainable through a secret research facility in Chapter 2.
 - Two Galar-inspired open-world regions, represented in 2D.
@@ -59,6 +59,8 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - [ ] Verify the complete offspring move/trait inheritance rules in-game.
 - [ ] Implement Mega Evolution data, forms, abilities, and battle flow.
 - [ ] Implement God roster, encounters, story events, maps, dialogue, and faction branches.
+- [ ] Replace the original FireRed Kanto/Sevii overworld with the connected Pokémon Sound island region defined in `docs/POKEMON_SOUND_ISLAND_REGION_MAP.md`; this includes eight towns, seven Gyms (Gym 4 Grass), a floating-island League, four Elite Four rooms each with a healing centre, and the Champion's Room.
+- [ ] Implement the postgame Antimatter Realm expedition: capture Giratina and all other God Pokémon to close the rift between realms.
 - [ ] Build and test the ROM with the matching legally obtained FireRed Rev 1 base; distribute patch/source only, not a full ROM.
 
 The type-identifier change is foundational only. It does not by itself make the new types playable; all dependent battle and UI systems must be updated and tested before a playable build can be claimed.

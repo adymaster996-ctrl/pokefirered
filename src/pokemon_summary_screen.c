@@ -3421,8 +3421,8 @@ static bool32 IsMultiBattlePartner(void)
 }
 
 static void BufferSelectedMonData(struct Pokemon * mon)
-    sMonSummaryThirdType = TYPE_NONE;
 {
+    sMonSummaryThirdType = TYPE_NONE;
     if (!sMonSummaryScreen->isBoxMon)
     {
         struct Pokemon * partyMons = sMonSummaryScreen->monList.mons;

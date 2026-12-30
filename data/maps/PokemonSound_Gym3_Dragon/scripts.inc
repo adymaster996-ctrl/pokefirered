@@ -15,10 +15,10 @@ PokemonSound_Gym3_Dragon_EventScript_Defeated::
 	end
 
 PokemonSound_Gym3_Dragon_Text_Intro::
-	.string "I'm the DRAGON Gym Leader!\\pShow me what your team can do!$"
+	.string "I'm the DRAGON Gym Leader!\pShow me what your team can do!$"
 
 PokemonSound_Gym3_Dragon_Text_Defeat::
-	.string "You've earned this victory.\\pYour Dragon challenge is complete!$"
+	.string "You've earned this victory.\pYour Dragon challenge is complete!$"
 
 PokemonSound_Gym3_Dragon_Text_After::
 	.string "Well battled! Keep training for the next Gym.$"

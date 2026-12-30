@@ -92,7 +92,10 @@
 #define MON_DATA_SPATK2                   87
 #define MON_DATA_SPDEF2                   88
 
-// Pokemon types
+// Pokemon Sound types.
+// Keep the original FireRed type IDs stable wherever possible.
+// Fairy takes the old unused Mystery slot; Mystery remains an alias for
+// compatibility with legacy data and code.
 #define TYPE_NONE           255
 #define TYPE_NORMAL         0
 #define TYPE_FIGHTING       1
@@ -103,7 +106,8 @@
 #define TYPE_BUG            6
 #define TYPE_GHOST          7
 #define TYPE_STEEL          8
-#define TYPE_MYSTERY        9
+#define TYPE_FAIRY          9
+#define TYPE_MYSTERY        TYPE_FAIRY
 #define TYPE_FIRE           10
 #define TYPE_WATER          11
 #define TYPE_GRASS          12
@@ -112,7 +116,13 @@
 #define TYPE_ICE            15
 #define TYPE_DRAGON         16
 #define TYPE_DARK           17
-#define NUMBER_OF_MON_TYPES 18
+#define TYPE_SOUND          18
+#define TYPE_COSMIC         19
+#define TYPE_CRYSTAL        20
+#define TYPE_DEMON          21
+#define TYPE_ANGEL          22
+#define TYPE_GOD            23
+#define NUMBER_OF_MON_TYPES 24
 
 // Pokemon egg groups
 #define EGG_GROUP_NONE         0

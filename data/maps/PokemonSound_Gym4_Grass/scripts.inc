@@ -15,10 +15,10 @@ PokemonSound_Gym4_Grass_EventScript_Defeated::
 	end
 
 PokemonSound_Gym4_Grass_Text_Intro::
-	.string "I'm the GRASS Gym Leader!\\pShow me what your team can do!$"
+	.string "I'm the GRASS Gym Leader!\pShow me what your team can do!$"
 
 PokemonSound_Gym4_Grass_Text_Defeat::
-	.string "You've earned this victory.\\pYour Grass challenge is complete!$"
+	.string "You've earned this victory.\pYour Grass challenge is complete!$"
 
 PokemonSound_Gym4_Grass_Text_After::
 	.string "Well battled! Keep training for the next Gym.$"

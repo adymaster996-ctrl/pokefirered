@@ -9,6 +9,6 @@ PokemonSound_CoastalTown_EventScript_TownGuide::
 	end
 
 PokemonSound_CoastalTown_Text_TownGuide::
-	.string "Welcome to Coastal Town!\p"
-	.string "The harbour connects this town to the island's sea routes. Ask the sailors about safe crossings.\p"
+	.string "Welcome to Coastal Town! "
+	.string "The harbour connects this town to the island's sea routes. Ask the sailors about safe crossings. "
 	.string "Explore the island and enjoy your journey!$"

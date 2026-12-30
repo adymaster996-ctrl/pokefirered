@@ -9,6 +9,6 @@ PokemonSound_DarkrockTown_EventScript_TownGuide::
 	end
 
 PokemonSound_DarkrockTown_Text_TownGuide::
-	.string "Welcome to Darkrock Town!\p"
-	.string "Ancient ruins surround this settlement. Some paths are hidden behind rocky cliffs.\p"
+	.string "Welcome to Darkrock Town! "
+	.string "Ancient ruins surround this settlement. Some paths are hidden behind rocky cliffs. "
 	.string "Explore the island and enjoy your journey!$"

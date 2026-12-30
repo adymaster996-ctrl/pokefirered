@@ -9,6 +9,6 @@ PokemonSound_Route03_EventScript_Traveller::
 	end
 
 PokemonSound_Route03_Text_Traveller::
-	.string "This is Canopy Way.\\p"
-	.string "Stay on the trail beneath the tall trees. Watch for wild Pokémon.\\p"
+	.string "This is Canopy Way.\p"
+	.string "Stay on the trail beneath the tall trees. Watch for wild Pokémon.\p"
 	.string "Keep exploring the island!$"

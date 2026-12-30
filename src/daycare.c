@@ -1140,6 +1140,91 @@ void CreateEgg(struct Pokemon *mon, u16 species, bool8 setHotSpringsLocation)
     SetMonData(mon, MON_DATA_IS_EGG, &isEgg);
 }
 
+// Pokemon Sound species whose third type is fixed by their species line.
+static bool8 HasPokemonSoundFixedThirdType(u16 species)
+{
+    switch (species)
+    {
+    case SPECIES_BULBASAUR:
+    case SPECIES_IVYSAUR:
+    case SPECIES_VENUSAUR:
+    case SPECIES_CHARMANDER:
+    case SPECIES_CHARMELEON:
+    case SPECIES_CHARIZARD:
+    case SPECIES_SQUIRTLE:
+    case SPECIES_WARTORTLE:
+    case SPECIES_BLASTOISE:
+    case SPECIES_WHISMUR:
+    case SPECIES_LOUDRED:
+    case SPECIES_EXPLOUD:
+    case SPECIES_LUNATONE:
+    case SPECIES_SOLROCK:
+    case SPECIES_GEODUDE:
+    case SPECIES_GRAVELER:
+    case SPECIES_GOLEM:
+    case SPECIES_HOUNDOUR:
+    case SPECIES_HOUNDOOM:
+    case SPECIES_TOGEPI:
+    case SPECIES_TOGETIC:
+    case SPECIES_MEW:
+    case SPECIES_MEWTWO:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
+// A Pokemon Sound egg can inherit only a parent's third type. Its own
+// species' primary and secondary types are never changed.
+static void InheritPokemonSoundThirdType(struct Pokemon *egg, struct DayCare *daycare, u16 species)
+{
+    u8 i;
+    u8 femaleSlot = DAYCARE_MON_COUNT;
+    u8 maleSlot = DAYCARE_MON_COUNT;
+    u8 inheritedType = TYPE_NONE;
+    u8 parentTypes[DAYCARE_MON_COUNT];
+
+    if (HasPokemonSoundFixedThirdType(species))
+        return;
+
+    for (i = 0; i < DAYCARE_MON_COUNT; i++)
+    {
+        u8 gender = GetBoxMonGender(&daycare->mons[i].mon);
+        if (gender == MON_FEMALE)
+            femaleSlot = i;
+        else if (gender == MON_MALE)
+            maleSlot = i;
+
+        parentTypes[i] = GetBoxMonData(&daycare->mons[i].mon, MON_DATA_THIRD_TYPE);
+    }
+
+    if (femaleSlot >= DAYCARE_MON_COUNT || maleSlot >= DAYCARE_MON_COUNT)
+        return;
+
+    // 50% chance to inherit a third type when at least one parent has one.
+    if (Random() % 100 >= 50)
+        return;
+
+    if (parentTypes[femaleSlot] != TYPE_NONE && parentTypes[maleSlot] != TYPE_NONE)
+    {
+        if (parentTypes[femaleSlot] == parentTypes[maleSlot])
+            inheritedType = parentTypes[femaleSlot];
+        else
+            inheritedType = parentTypes[Random() % 2 == 0 ? femaleSlot : maleSlot];
+    }
+    else if (parentTypes[femaleSlot] != TYPE_NONE)
+    {
+        inheritedType = parentTypes[femaleSlot];
+    }
+    else if (parentTypes[maleSlot] != TYPE_NONE)
+    {
+        inheritedType = parentTypes[maleSlot];
+    }
+
+    if (inheritedType != TYPE_NONE)
+        SetMonData(egg, MON_DATA_THIRD_TYPE, &inheritedType);
+}
+
 static void SetInitialEggData(struct Pokemon *mon, u16 species, struct DayCare *daycare)
 {
     u32 personality;
@@ -1149,6 +1234,7 @@ static void SetInitialEggData(struct Pokemon *mon, u16 species, struct DayCare *
 
     personality = daycare->offspringPersonality | (Random() << 16);
     CreateMon(mon, species, EGG_HATCH_LEVEL, USE_RANDOM_IVS, TRUE, personality, OT_ID_PLAYER_ID, 0);
+    InheritPokemonSoundThirdType(mon, daycare, species);
     metLevel = 0;
     ball = ITEM_POKE_BALL;
     language = LANGUAGE_JAPANESE;

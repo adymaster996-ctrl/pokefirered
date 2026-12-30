@@ -9,6 +9,6 @@ PokemonSound_SkyfallTown_EventScript_TownGuide::
 	end
 
 PokemonSound_SkyfallTown_Text_TownGuide::
-	.string "Welcome to Skyfall Town!\p"
-	.string "On clear days, you can see the floating island above the clouds.\p"
+	.string "Welcome to Skyfall Town! "
+	.string "On clear days, you can see the floating island above the clouds. "
 	.string "Explore the island and enjoy your journey!$"

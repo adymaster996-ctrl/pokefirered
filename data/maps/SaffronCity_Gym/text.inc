@@ -1,8 +1,7 @@
 SaffronCity_Gym_Text_SabrinaIntro::
     .string "I am SABRINA, leader of this GYM.\p"
     .string "My team commands the SOUND type.\p"
-    .string "Listen closely... then battle!\n"
-    .string "Let the battle begin!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
+    .string "Listen closely... then battle!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
 
 SaffronCity_Gym_Text_SabrinaDefeat::
     .string "This loss shocks me!\n"

@@ -1,8 +1,7 @@
 CinnabarIsland_Gym_Text_BlaineIntro::
     .string "I am BLAINE, leader of CINNABAR GYM!\p"
     .string "My team channels COSMIC power.\p"
-    .string "Prepare for a battle beyond\n"
-    .string "the stars!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
+    .string "Prepare for a battle beyond the stars!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
 
 CinnabarIsland_Gym_Text_BlaineDefeat::
     .string "I have burned down to nothing!\n"

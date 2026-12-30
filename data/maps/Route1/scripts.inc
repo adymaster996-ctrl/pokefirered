@@ -33,3 +33,10 @@ Route1_EventScript_Boy::
 Route1_EventScript_RouteSign::
 	msgbox Route1_Text_RouteSign, MSGBOX_SIGN
 	end
+
+Route1_EventScript_IslandTraveler::
+	lock
+	faceplayer
+	msgbox Route1_Text_IslandTraveler, MSGBOX_NPC
+	release
+	end

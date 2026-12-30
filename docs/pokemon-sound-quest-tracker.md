@@ -31,6 +31,13 @@ The story has two enemy-team conflicts across the game:
 
 Team Cosmic is encountered in Event 3, not as a third faction in the Event 1 choice. The Event 1 choice does not remove or replace Team Cosmic.
 
+## Event 1 faction leaders
+
+- **Team Angel leader — Seraphis:** a wise, noble and protective leader who commands Angel-aligned groups of people and Pokémon. His partner Pokémon is Togekiss. He wants to stop Team Demon from conquering the map.
+- **Team Demon leader — Maledict:** a ruthless and ambitious leader who commands Demon-aligned groups of people and Pokémon. His partner Pokémon is Gengar. He wants to conquer the map and bring it under Demon control.
+
+Seraphis and Maledict lead their respective factions throughout Event 1. Their dialogue and the player's relationship with them should respond to the player's faction choice. The mysterious Pokémon God still intervenes when the Demons are close to winning and defeats the Demon forces; neither faction leader replaces that established ending.
+
 ## Event 1 details
 
 Team Angel and Team Demon each contain groups of people and Pokémon. Team Angel defends the map and tries to prevent the Demons from taking it over; Team Demon attempts to conquer the map. The player chooses a faction, and the unchosen faction becomes the enemy. The player's chosen faction is an ally during the war. The war's agreed divine-intervention ending remains unchanged: when the Demons are close to winning, a Pokémon God descends and defeats the Demon forces, ending the war.

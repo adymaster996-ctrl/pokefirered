@@ -1763,6 +1763,28 @@ void CreateMon(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 hasFix
     CalculateMonStats(mon);
 }
 
+// Return the fixed third type for the three Pokemon Sound starter lines.
+static u8 GetPokemonSoundStarterThirdType(u16 species)
+{
+    switch (species)
+    {
+    case SPECIES_BULBASAUR:
+    case SPECIES_IVYSAUR:
+    case SPECIES_VENUSAUR:
+        return TYPE_SOUND;
+    case SPECIES_CHARMANDER:
+    case SPECIES_CHARMELEON:
+    case SPECIES_CHARIZARD:
+        return TYPE_COSMIC;
+    case SPECIES_SQUIRTLE:
+    case SPECIES_WARTORTLE:
+    case SPECIES_BLASTOISE:
+        return TYPE_CRYSTAL;
+    default:
+        return TYPE_NONE;
+    }
+}
+
 void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, u8 hasFixedPersonality, u32 fixedPersonality, u8 otIdType, u32 fixedOtId)
 {
     u8 speciesName[POKEMON_NAME_LENGTH + 1];
@@ -1811,8 +1833,9 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
     SetBoxMonData(boxMon, MON_DATA_LANGUAGE, &gGameLanguage);
     SetBoxMonData(boxMon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
     SetBoxMonData(boxMon, MON_DATA_SPECIES, &species);
-    // New Pokemon begin without a third type; assignment rules set it later.
-    value = TYPE_NONE;
+    // Starter lines always keep their specified Pokemon Sound third type.
+    // Other species remain unassigned until the general assignment system runs.
+    value = GetPokemonSoundStarterThirdType(species);
     SetBoxMonData(boxMon, MON_DATA_THIRD_TYPE, &value);
     SetBoxMonData(boxMon, MON_DATA_EXP, &gExperienceTables[gSpeciesInfo[species].growthRate][level]);
     SetBoxMonData(boxMon, MON_DATA_FRIENDSHIP, &gSpeciesInfo[species].friendship);

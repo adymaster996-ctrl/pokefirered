@@ -9,6 +9,6 @@ PokemonSound_VolcanoTown_EventScript_TownGuide::
 	end
 
 PokemonSound_VolcanoTown_Text_TownGuide::
-	.string "Welcome to Volcano Town!\\p"
-	.string "The mountain is active, so stay on marked paths. The Fire and Dragon routes are nearby.\\p"
+	.string "Welcome to Volcano Town!\p"
+	.string "The mountain is active, so stay on marked paths. The Fire and Dragon routes are nearby.\p"
 	.string "Explore the island and enjoy your journey!$"

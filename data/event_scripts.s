@@ -626,6 +626,7 @@ gStdScriptsEnd::
 	.include "data/maps/SevenIsland/text.inc"
 	.include "data/maps/SixIsland/text.inc"
 	.include "data/maps/Route1/text.inc"
+	.include "data/maps/PokemonSound_StarterTown/text.inc"
 	.include "data/maps/Route2/text.inc"
 	.include "data/maps/Route3/text.inc"
 	.include "data/maps/Route4/text.inc"
@@ -1362,7 +1363,6 @@ Text_TestMsg::
 	.include "data/text/pokedude.inc"
 
 	.include "data/maps/PokemonSound_StarterTown/scripts.inc"
-	.include "data/maps/PokemonSound_StarterTown/text.inc"
 	.include "data/maps/PokemonSound_ForestTown/scripts.inc"
 	.include "data/maps/PokemonSound_VolcanoTown/scripts.inc"
 	.include "data/maps/PokemonSound_CrystalTown/scripts.inc"

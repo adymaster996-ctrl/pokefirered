@@ -2521,6 +2521,10 @@ void FaintClearSetData(void)
     gBattleResources->flags->flags[gActiveBattler] = 0;
     gBattleMons[gActiveBattler].type1 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[0];
     gBattleMons[gActiveBattler].type2 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[1];
+    if (GetBattlerSide(gActiveBattler) == B_SIDE_PLAYER)
+        gBattleMons[gActiveBattler].type3 = GetMonData(&gPlayerParty[gBattlerPartyIndexes[gActiveBattler]], MON_DATA_THIRD_TYPE);
+    else
+        gBattleMons[gActiveBattler].type3 = GetMonData(&gEnemyParty[gBattlerPartyIndexes[gActiveBattler]], MON_DATA_THIRD_TYPE);
 }
 
 static void BattleIntroGetMonsData(void)
@@ -2593,6 +2597,11 @@ static void BattleIntroDrawTrainersOrMonsSprites(void)
                 gBattleMons[gActiveBattler].statStages[i] = DEFAULT_STAT_STAGE;
             gBattleMons[gActiveBattler].status2 = 0;
         }
+
+        if (GetBattlerSide(gActiveBattler) == B_SIDE_PLAYER)
+            gBattleMons[gActiveBattler].type3 = GetMonData(&gPlayerParty[gBattlerPartyIndexes[gActiveBattler]], MON_DATA_THIRD_TYPE);
+        else
+            gBattleMons[gActiveBattler].type3 = GetMonData(&gEnemyParty[gBattlerPartyIndexes[gActiveBattler]], MON_DATA_THIRD_TYPE);
 
         if (GetBattlerPosition(gActiveBattler) == B_POSITION_PLAYER_LEFT)
         {

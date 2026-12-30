@@ -1811,6 +1811,9 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
     SetBoxMonData(boxMon, MON_DATA_LANGUAGE, &gGameLanguage);
     SetBoxMonData(boxMon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
     SetBoxMonData(boxMon, MON_DATA_SPECIES, &species);
+    // New Pokemon begin without a third type; assignment rules set it later.
+    value = TYPE_NONE;
+    SetBoxMonData(boxMon, MON_DATA_THIRD_TYPE, &value);
     SetBoxMonData(boxMon, MON_DATA_EXP, &gExperienceTables[gSpeciesInfo[species].growthRate][level]);
     SetBoxMonData(boxMon, MON_DATA_FRIENDSHIP, &gSpeciesInfo[species].friendship);
     value = GetCurrentRegionMapSectionId();
@@ -3095,6 +3098,14 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
     case MON_DATA_FRIENDSHIP:
         retVal = substruct0->friendship;
         break;
+    case MON_DATA_THIRD_TYPE:
+        // Stored as type + 1 so zero remains "no third type" for old saves.
+        retVal = (substruct0->filler & 0x00FF);
+        if (retVal != 0)
+            retVal--;
+        else
+            retVal = TYPE_NONE;
+        break;
     case MON_DATA_MOVE1:
     case MON_DATA_MOVE2:
     case MON_DATA_MOVE3:
@@ -3494,6 +3505,10 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
         break;
     case MON_DATA_FRIENDSHIP:
         SET8(substruct0->friendship);
+        break;
+    case MON_DATA_THIRD_TYPE:
+        // Preserve the upper filler byte; low byte stores type + 1.
+        substruct0->filler = (substruct0->filler & 0xFF00) | ((u8)(*data + 1));
         break;
     case MON_DATA_MOVE1:
     case MON_DATA_MOVE2:

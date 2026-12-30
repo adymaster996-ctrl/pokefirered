@@ -22,6 +22,9 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - Core Gods: Arceus, Dialga, Palkia, Giratina, Eternatus.
 - Additional proposed God roster: Mew, Mewtwo, Ho-Oh, Lugia, Rayquaza, Kyogre, Groudon, Zygarde, Necrozma, Solgaleo, Lunala, Xerneas, Yveltal, Terapagos. These are original game classifications, not claims about official canon.
 - Angel & Demon War: introduce Team Angel and Team Demon; player chooses a faction with story consequences and benefits.
+  - Angel path: the player joins Team Angel and fights to protect the peaceful Pokemon world.
+  - Demon path: the player initially joins Team Demon, later recognizes its goal of allowing demons to take over, and betrays the faction to try to stop it. The betrayal comes too late: the Demons are already winning.
+  - Shared ending: when the Demons are on the verge of victory, a Pokemon God descends from the sky and defeats the Demon forces, ending the war and saving the region. The God’s identity is held for the story reveal. Both faction paths reach this intervention, but the player's role and dialogue differ.
 - Fall of the Gods: after the Champion battle, the Champion's Giratina plot triggers; Mega Giratina X is a mandatory story encounter; Arceus resolves the crisis and the player becomes Champion.
 - Cosmic Collapse: cosmic invaders arrive; capture the Gods at their story locations to close the rift.
 - Reserve three later major events without inventing their story content.

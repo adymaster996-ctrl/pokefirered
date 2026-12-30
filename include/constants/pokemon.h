@@ -91,6 +91,7 @@
 #define MON_DATA_SPEED2                   86
 #define MON_DATA_SPATK2                   87
 #define MON_DATA_SPDEF2                   88
+#define MON_DATA_THIRD_TYPE                89
 
 // Pokemon Sound types.
 // Keep the original FireRed type IDs stable wherever possible.

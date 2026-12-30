@@ -12,6 +12,5 @@ PokemonSound_Gym8_Cosmic_EventScript_DefeatedLeader::
 	setflag FLAG_DEFEATED_LEADER_GIOVANNI
 	setflag FLAG_BADGE08_GET
 	set_gym_trainers 8
-	msgbox PokemonSound_Gym8_Cosmic_Text_Warning
 	goto ViridianCity_Gym_EventScript_GiveTM26
 	end

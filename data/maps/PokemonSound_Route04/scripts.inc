@@ -9,6 +9,6 @@ PokemonSound_Route04_EventScript_Traveller::
 	end
 
 PokemonSound_Route04_Text_Traveller::
-	.string "This is Crystal Path.\\p"
-	.string "The stones sparkle, but some paths are slippery. Take care.\\p"
+	.string "This is Crystal Path.\p"
+	.string "The stones sparkle, but some paths are slippery. Take care.\p"
 	.string "Keep exploring the island!$"

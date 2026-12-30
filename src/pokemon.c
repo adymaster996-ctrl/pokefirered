@@ -1785,6 +1785,24 @@ static u8 GetPokemonSoundStarterThirdType(u16 species)
     }
 }
 
+// Ordinary Pokemon have an independent 15% chance to receive a third type.
+// The six Pokemon Sound types are selected uniformly when the roll succeeds.
+static u8 TryAssignRandomThirdType(void)
+{
+    if (Random() % 100 >= 15)
+        return TYPE_NONE;
+
+    switch (Random() % 6)
+    {
+    case 0: return TYPE_SOUND;
+    case 1: return TYPE_COSMIC;
+    case 2: return TYPE_CRYSTAL;
+    case 3: return TYPE_DEMON;
+    case 4: return TYPE_ANGEL;
+    default: return TYPE_GOD;
+    }
+}
+
 void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, u8 hasFixedPersonality, u32 fixedPersonality, u8 otIdType, u32 fixedOtId)
 {
     u8 speciesName[POKEMON_NAME_LENGTH + 1];
@@ -1833,9 +1851,11 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
     SetBoxMonData(boxMon, MON_DATA_LANGUAGE, &gGameLanguage);
     SetBoxMonData(boxMon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
     SetBoxMonData(boxMon, MON_DATA_SPECIES, &species);
-    // Starter lines always keep their specified Pokemon Sound third type.
-    // Other species remain unassigned until the general assignment system runs.
+    // Starters always receive their fixed third type. Other species get
+    // an independent 15% chance to receive one of the six Pokemon Sound types.
     value = GetPokemonSoundStarterThirdType(species);
+    if (value == TYPE_NONE)
+        value = TryAssignRandomThirdType();
     SetBoxMonData(boxMon, MON_DATA_THIRD_TYPE, &value);
     SetBoxMonData(boxMon, MON_DATA_EXP, &gExperienceTables[gSpeciesInfo[species].growthRate][level]);
     SetBoxMonData(boxMon, MON_DATA_FRIENDSHIP, &gSpeciesInfo[species].friendship);

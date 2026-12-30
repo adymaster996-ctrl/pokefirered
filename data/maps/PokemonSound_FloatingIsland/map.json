@@ -72,6 +72,13 @@
       "elevation": 3,
       "dest_map": "MAP_POKEMON_SOUND_DEMON_ISLAND",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 11,
+      "y": 2,
+      "elevation": 3,
+      "dest_map": "MAP_POKEMON_SOUND_FLOATING_SANCTUM",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

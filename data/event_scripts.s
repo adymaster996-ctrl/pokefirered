@@ -1384,6 +1384,7 @@ Text_TestMsg::
 	.include "data/maps/PokemonSound_Gym6_Sound/scripts.inc"
 	.include "data/maps/PokemonSound_Gym7_Crystal/scripts.inc"
 	.include "data/maps/PokemonSound_Gym8_Cosmic/scripts.inc"
+	.include "data/maps/PokemonSound_Gym8_Cosmic/text.inc"
 	.include "data/maps/PokemonSound_FloatingIsland/scripts.inc"
 	.include "data/maps/PokemonSound_EliteFour_DemonRoom/scripts.inc"
 	.include "data/maps/PokemonSound_EliteFour_AngelRoom/scripts.inc"

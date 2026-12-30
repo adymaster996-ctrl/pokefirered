@@ -436,7 +436,7 @@ const u8 gTypeNames[NUMBER_OF_MON_TYPES][TYPE_NAME_LENGTH + 1] =
     [TYPE_BUG] = _("BUG"),
     [TYPE_GHOST] = _("GHOST"),
     [TYPE_STEEL] = _("STEEL"),
-    [TYPE_MYSTERY] = _("???"),
+    [TYPE_MYSTERY] = _("???"), // Legacy unused FireRed slot.
     [TYPE_FIRE] = _("FIRE"),
     [TYPE_WATER] = _("WATER"),
     [TYPE_GRASS] = _("GRASS"),
@@ -445,6 +445,13 @@ const u8 gTypeNames[NUMBER_OF_MON_TYPES][TYPE_NAME_LENGTH + 1] =
     [TYPE_ICE] = _("ICE"),
     [TYPE_DRAGON] = _("DRAGON"),
     [TYPE_DARK] = _("DARK"),
+    [TYPE_FAIRY] = _("FAIRY"),
+    [TYPE_SOUND] = _("SOUND"),
+    [TYPE_COSMIC] = _("COSMIC"),
+    [TYPE_CRYSTAL] = _("CRYSTAL"),
+    [TYPE_DEMON] = _("DEMON"),
+    [TYPE_ANGEL] = _("ANGEL"),
+    [TYPE_GOD] = _("GOD"),
 };
 
 // This is a factor in how much money you get for beating a trainer.

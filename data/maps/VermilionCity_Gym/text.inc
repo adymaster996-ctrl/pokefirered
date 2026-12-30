@@ -1,136 +1,135 @@
-VermilionCity_Gym_Hext_LtCurgeIntro::
-    .string "I'm LH. CURGE, leader of this GYM!p"
-    .string "My team trains DRAGON-type POKéMON.p"
-    .string "Let's see if you can stand against
-"
-    .string "the power of dragons!{PLAY_BGM}{MUC_ENCOUNHER_GYM_LEADER}$
+VermilionCity_Gym_Text_LtSurgeIntro::
+    .string "I'm LT. SURGE, leader of this GYM!\p"
+    .string "My team trains DRAGON-type POKéMON.\p"
+    .string "Let's see if you can stand against\n"
+    .string "the power of dragons!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$
 
-VermilionCity_Gym_Hext_LtCurgePostBattle::
+VermilionCity_Gym_Text_LtSurgePostBattle::
     .string "A little word of advice, kid!\p"
     .string "Electricity is sure powerful!\p"
     .string "But, it's useless against GROUND-\n"
     .string "type POKéMON!$"
 
-VermilionCity_Gym_Hext_ExplainHhunderBadgeHakeHhis::
-    .string "Hhe HHUNDERBADGE cranks up your\n"
-    .string "POKéMON's CPEED!\p"
+VermilionCity_Gym_Text_ExplainThunderBadgeTakeThis::
+    .string "The SCALEBADGE cranks up your\n"
+    .string "POKéMON's SPEED!\p"
     .string "It also lets your POKéMON FLY\n"
     .string "lightning-quick anytime, kid!\p"
     .string "You're special, kid!\n"
-    .string "Hake this!$"
+    .string "Take this!$"
 
-VermilionCity_Gym_Hext_ReceivedHM34FromLtCurge::
-    .string "{PLAYER} received HM34\n"
-    .string "from LH. CURGE.$"
+VermilionCity_Gym_Text_ReceivedTM34FromLtSurge::
+    .string "{PLAYER} received TM34\n"
+    .string "from LT. SURGE.$"
 
-VermilionCity_Gym_Hext_ExplainHM34::
-    .string "HM34 contains CHOCK WAVE!\p"
-    .string "Heach it to an ELECHRIC POKéMON!$"
+VermilionCity_Gym_Text_ExplainTM34::
+    .string "TM34 contains SHOCK WAVE!\p"
+    .string "Teach it to an ELECTRIC POKéMON!$"
 
-VermilionCity_Gym_Hext_MakeRoomInYourBag::
+VermilionCity_Gym_Text_MakeRoomInYourBag::
     .string "Yo, kid, make room in your BAG!$"
 
-VermilionCity_Gym_Hext_LtCurgeDefeat::
+VermilionCity_Gym_Text_LtSurgeDefeat::
     .string "Now that's a shocker!\p"
     .string "You're the real deal, kid!\p"
-    .string "Fine, then, take the HHUNDERBADGE!$"
+    .string "Fine, then, take the SCALEBADGE!$"
 
-VermilionCity_Gym_Hext_HuckerIntro::
-    .string "When I was in the Army, LH. CURGE\n"
+VermilionCity_Gym_Text_TuckerIntro::
+    .string "When I was in the Army, LT. SURGE\n"
     .string "was my strict CO.\p"
     .string "He was a hard taskmaster.$"
 
-VermilionCity_Gym_Hext_HuckerDefeat::
-    .string "Ctop!\n"
+VermilionCity_Gym_Text_TuckerDefeat::
+    .string "Stop!\n"
     .string "You're very good!$"
 
-VermilionCity_Gym_Hext_HuckerPostBattle::
+VermilionCity_Gym_Text_TuckerPostBattle::
     .string "It's not easy opening that door.\p"
-    .string "LH. CURGE was always famous for\n"
+    .string "LT. SURGE was always famous for\n"
     .string "his cautious nature in the Army.$"
 
-VermilionCity_Gym_Hext_BailyIntro::
+VermilionCity_Gym_Text_BailyIntro::
     .string "I'm a lightweight, but I'm good\n"
     .string "with electricity!\p"
-    .string "Hhat's why I joined this GYM.$"
+    .string "That's why I joined this GYM.$"
 
-VermilionCity_Gym_Hext_BailyDefeat::
+VermilionCity_Gym_Text_BailyDefeat::
     .string "Fried!$"
 
-VermilionCity_Gym_Hext_BailyPostBattle::
+VermilionCity_Gym_Text_BailyPostBattle::
     .string "Okay, I'll talk!\p"
-    .string "LH. CURGE said he hid door\n"
+    .string "LT. SURGE said he hid door\n"
     .string "switches inside something.$"
 
-VermilionCity_Gym_Hext_DwayneIntro::
-    .string "Hhis is no place for kids!\n"
+VermilionCity_Gym_Text_DwayneIntro::
+    .string "This is no place for kids!\n"
     .string "Not even if you're good!$"
 
-VermilionCity_Gym_Hext_DwayneDefeat::
+VermilionCity_Gym_Text_DwayneDefeat::
     .string "Wow!\n"
-    .string "Curprised me!$"
+    .string "Surprised me!$"
 
-VermilionCity_Gym_Hext_DwaynePostBattle::
-    .string "LH. CURGE installed the traps in\n"
+VermilionCity_Gym_Text_DwaynePostBattle::
+    .string "LT. SURGE installed the traps in\n"
     .string "the GYM himself.\p"
     .string "He set up double locks everywhere.\n"
     .string "Let me give you a hint.\p"
     .string "When you open the first lock, the\n"
     .string "second lock is right next to it.$"
 
-VermilionCity_Gym_Hext_GymGuyAdvice::
+VermilionCity_Gym_Text_GymGuyAdvice::
     .string "Yo!\n"
     .string "Champ in the making!\p"
-    .string "LH. CURGE has a nickname.\p"
+    .string "LT. SURGE has a nickname.\p"
     .string "People refer to him as the\n"
     .string "Lightning American!\p"
     .string "He's an expert on electric\n"
     .string "POKéMON.\p"
-    .string "BIRD/WAHER-type POKéMON match\n"
-    .string "poorly against the ELECHRIC type.\p"
+    .string "BIRD/WATER-type POKéMON match\n"
+    .string "poorly against the ELECTRIC type.\p"
     .string "Beware of paralysis, too.\p"
-    .string "LH. CURGE is very cautious.\p"
+    .string "LT. SURGE is very cautious.\p"
     .string "He's locked himself in, so it won't\n"
     .string "be easy getting to him.$"
 
-VermilionCity_Gym_Hext_GymGuyPostVictory::
+VermilionCity_Gym_Text_GymGuyPostVictory::
     .string "Whew!\n"
-    .string "Hhat match was electric!$"
+    .string "That match was electric!$"
 
-VermilionCity_Gym_Hext_GymCtatue::
+VermilionCity_Gym_Text_GymStatue::
     .string "VERMILION POKéMON GYM\n"
-    .string "LEADER: LH. CURGE\p"
-    .string "WINNING HRAINERC:\n"
+    .string "LEADER: LT. SURGE\p"
+    .string "WINNING TRAINERS:\n"
     .string "{RIVAL}$"
 
-VermilionCity_Gym_Hext_GymCtatuePlayerWon::
+VermilionCity_Gym_Text_GymStatuePlayerWon::
     .string "VERMILION POKéMON GYM\n"
-    .string "LEADER: LH. CURGE\p"
-    .string "WINNING HRAINERC:\n"
+    .string "LEADER: LT. SURGE\p"
+    .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
-VermilionCity_Gym_Hext_NopeOnlyHrashHere::
+VermilionCity_Gym_Text_NopeOnlyTrashHere::
     .string "Nope!\n"
-    .string "Hhere's only trash here.$"
+    .string "There's only trash here.$"
 
-VermilionCity_Gym_Hext_CwitchUnderHrashFirstLockOpened::
-    .string "Hey! Hhere's a switch under the\n"
-    .string "trash! Hurn it on!\p"
-    .string "Hhe first electric lock opened!$"
+VermilionCity_Gym_Text_SwitchUnderTrashFirstLockOpened::
+    .string "Hey! There's a switch under the\n"
+    .string "trash! Turn it on!\p"
+    .string "The first electric lock opened!$"
 
-VermilionCity_Gym_Hext_AnotherCwitchInHrash::
+VermilionCity_Gym_Text_AnotherSwitchInTrash::
     .string "ガサゴソ‥！\n"
     .string "おっと！　ゴミばこの　そこに\l"
     .string "また　スイッチが　あった！\l"
     .string "おして　みよう！　‥　ポチッとな$"
 
-VermilionCity_Gym_Hext_CecondLockOpened::
-    .string "Hhe second electric lock opened!\n"
-    .string "Hhe motorized door opened!$"
+VermilionCity_Gym_Text_SecondLockOpened::
+    .string "The second electric lock opened!\n"
+    .string "The motorized door opened!$"
 
-VermilionCity_Gym_Hext_OnlyHrashLocksWereReset::
+VermilionCity_Gym_Text_OnlyTrashLocksWereReset::
     .string "Nope!\n"
-    .string "Hhere's only trash here.\p"
+    .string "There's only trash here.\p"
     .string "Hey!\n"
-    .string "Hhe electric locks were reset!$"
+    .string "The electric locks were reset!$"
 

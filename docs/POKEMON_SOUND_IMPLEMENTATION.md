@@ -45,10 +45,10 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 ## Implementation status
 - [x] Create isolated `pokemon-sound-development` branch.
 - [x] Add identifiers for 24 types in `include/constants/pokemon.h`.
-- [ ] Audit and update all type-name tables, palettes, icons, type charts, move data, battle calculations, AI, summaries, and Pokédex UI.
+- [ ] Audit and update all type-name tables, palettes, icons, type charts, move data, battle calculations, AI, summaries, and Pokédex UI.\n- [x] Apply third-type effectiveness checks in the main battle type-calculation paths (`Cmd_typecalc`, `Cmd_typecalc2`, `CheckWonderGuardAndLevitate`, and `TypeCalc`); full type-chart data for the six new types and AI/UI integration remain pending.
 - [ ] Implement persistent third-type storage and migration-safe save handling.
 - [ ] Expand species constants/data, learnsets, evolutions, forms, cries, front/back sprites, palettes, and Pokédex records to all 1,025 species.
-- [ ] Implement third-type assignment probabilities and evolution retention.
+- [ ] Implement third-type assignment probabilities, starter overrides, and evolution retention.
 - [ ] Implement Mega Evolution data, forms, abilities, and battle flow.
 - [ ] Implement God roster, encounters, story events, maps, dialogue, and faction branches.
 - [ ] Build and test the ROM with the matching legally obtained FireRed Rev 1 base; distribute patch/source only, not a full ROM.
@@ -60,7 +60,7 @@ The type constants preserve FireRed's legacy unused Mystery index (9). The 24 pl
 
 Third-type storage implementation note: `MON_DATA_THIRD_TYPE` is now available through the BoxMon/Mon data accessors. It is stored in the low byte of the existing encrypted `PokemonSubstruct0.filler` field as `type + 1` (zero means no third type), so the serialized substructure size is unchanged. New Pokemon are initialized with no third type. This is storage plumbing only: assignment probabilities, starter overrides, battle calculations, evolution retention, and UI are still pending.
 
-Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `type3`, preserving the structure size. The player battle-mon loader reads `MON_DATA_THIRD_TYPE`, and `IS_BATTLER_OF_TYPE` recognizes all three slots. This is partial integration; full damage calculations, AI, opponent-side transfer, and UI still need work and a build test.
+Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `type3`, preserving the structure size. The player battle-mon loader reads `MON_DATA_THIRD_TYPE`, and `IS_BATTLER_OF_TYPE` recognizes all three slots. Main battle effectiveness calculations now also consider a distinct third type. Full type-chart data for the six new types, AI, opponent-side transfer verification, UI, and a build test remain outstanding.
 
 ## Type-based Pokemon visual appearance and effects
 - A Pokemon's appearance and visual effects must visibly reflect its assigned types, including its third type; type changes must update the visual presentation rather than only changing battle data or labels.

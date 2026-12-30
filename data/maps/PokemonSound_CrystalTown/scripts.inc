@@ -9,6 +9,6 @@ PokemonSound_CrystalTown_EventScript_TownGuide::
 	end
 
 PokemonSound_CrystalTown_Text_TownGuide::
-	.string "Welcome to Crystal Town!\\p"
-	.string "These caves contain unusual minerals. The Crystal Gym studies their energy.\\p"
+	.string "Welcome to Crystal Town!\p"
+	.string "These caves contain unusual minerals. The Crystal Gym studies their energy.\p"
 	.string "Explore the island and enjoy your journey!$"

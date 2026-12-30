@@ -1,7 +1,7 @@
 {
   "id": "MAP_POKEMON_SOUND_ROUTE05",
   "name": "PokemonSound_Route05",
-  "layout": "LAYOUT_ONE_ISLAND_TREASURE_BEACH",
+  "layout": "LAYOUT_ROUTE6",
   "music": "MUS_ROUTE1",
   "region_map_section": "MAPSEC_ONE_ISLAND_TREASURE_BEACH",
   "requires_flash": false,

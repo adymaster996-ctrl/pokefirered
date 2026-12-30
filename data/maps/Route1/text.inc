@@ -26,3 +26,10 @@ Route1_Text_RouteSign::
     .string "ROUTE 1\n"
     .string "PALLET TOWN - VIRIDIAN CITY$"
 
+
+Route1_Text_IslandTraveler::
+    .string "I'm travelling across the island!\p"
+    .string "Every route has different wild\n"
+    .string "POKéMON, so be ready for surprises.\p"
+    .string "If your team gets tired, visit a\n"
+    .string "POKéMON CENTER before moving on.$"

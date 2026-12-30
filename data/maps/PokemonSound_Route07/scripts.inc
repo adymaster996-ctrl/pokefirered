@@ -9,6 +9,6 @@ PokemonSound_Route07_EventScript_Traveller::
 	end
 
 PokemonSound_Route07_Text_Traveller::
-	.string "This is Coastal Way.\\p"
-	.string "The sea breeze means Coastal Town and its harbour are close.\\p"
+	.string "This is Coastal Way.\p"
+	.string "The sea breeze means Coastal Town and its harbour are close.\p"
 	.string "Keep exploring the island!$"

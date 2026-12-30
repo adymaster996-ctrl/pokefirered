@@ -51,6 +51,13 @@
       "elevation": 3,
       "dest_map": "MAP_POKEMON_SOUND_FLOATING_ISLAND",
       "dest_warp_id": "2"
+    },
+    {
+      "x": 11,
+      "y": 2,
+      "elevation": 3,
+      "dest_map": "MAP_POKEMON_SOUND_ANGEL_SANCTUARY",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

@@ -59,3 +59,5 @@ The type-identifier change is foundational only. It does not by itself make the 
 The type constants preserve FireRed's legacy unused Mystery index (9). The 24 playable types occupy the other 24 indices, so the lookup arrays currently have 25 slots. The Mystery index remains reserved and is not a playable type.
 
 Third-type storage implementation note: `MON_DATA_THIRD_TYPE` is now available through the BoxMon/Mon data accessors. It is stored in the low byte of the existing encrypted `PokemonSubstruct0.filler` field as `type + 1` (zero means no third type), so the serialized substructure size is unchanged. New Pokemon are initialized with no third type. This is storage plumbing only: assignment probabilities, starter overrides, battle calculations, evolution retention, and UI are still pending.
+
+Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `type3`, preserving the structure size. The player battle-mon loader reads `MON_DATA_THIRD_TYPE`, and `IS_BATTLER_OF_TYPE` recognizes all three slots. This is partial integration; full damage calculations, AI, opponent-side transfer, and UI still need work and a build test.

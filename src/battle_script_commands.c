@@ -1320,6 +1320,12 @@ static void Cmd_typecalc(void)
                 if (TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type2 &&
                     gBattleMons[gBattlerTarget].type1 != gBattleMons[gBattlerTarget].type2)
                     ModulateDmgByType(TYPE_EFFECT_MULTIPLIER(i));
+                // check third type, avoiding duplicate multipliers
+                if (gBattleMons[gBattlerTarget].type3 != TYPE_NONE
+                 && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type1
+                 && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type2
+                 && TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type3)
+                    ModulateDmgByType(TYPE_EFFECT_MULTIPLIER(i));
             }
             i += 3;
         }
@@ -1386,6 +1392,15 @@ static void CheckWonderGuardAndLevitate(void)
                 gMoveResultFlags |= MOVE_RESULT_DOESNT_AFFECT_FOE;
                 gProtectStructs[gBattlerAttacker].targetNotAffected = 1;
             }
+            if (gBattleMons[gBattlerTarget].type3 != TYPE_NONE
+             && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type1
+             && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type2
+             && TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type3
+             && TYPE_EFFECT_MULTIPLIER(i) == TYPE_MUL_NO_EFFECT)
+            {
+                gMoveResultFlags |= MOVE_RESULT_DOESNT_AFFECT_FOE;
+                gProtectStructs[gBattlerAttacker].targetNotAffected = 1;
+            }
 
             // check super effective
             if (TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type1 && TYPE_EFFECT_MULTIPLIER(i) == 20)
@@ -1394,12 +1409,24 @@ static void CheckWonderGuardAndLevitate(void)
              && gBattleMons[gBattlerTarget].type1 != gBattleMons[gBattlerTarget].type2
              && TYPE_EFFECT_MULTIPLIER(i) == TYPE_MUL_SUPER_EFFECTIVE)
                 flags |= 1;
+            if (gBattleMons[gBattlerTarget].type3 != TYPE_NONE
+             && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type1
+             && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type2
+             && TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type3
+             && TYPE_EFFECT_MULTIPLIER(i) == TYPE_MUL_SUPER_EFFECTIVE)
+                flags |= 1;
 
             // check not very effective
             if (TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type1 && TYPE_EFFECT_MULTIPLIER(i) == 5)
                 flags |= 2;
             if (TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type2
              && gBattleMons[gBattlerTarget].type1 != gBattleMons[gBattlerTarget].type2
+             && TYPE_EFFECT_MULTIPLIER(i) == TYPE_MUL_NOT_EFFECTIVE)
+                flags |= 2;
+            if (gBattleMons[gBattlerTarget].type3 != TYPE_NONE
+             && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type1
+             && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type2
+             && TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type3
              && TYPE_EFFECT_MULTIPLIER(i) == TYPE_MUL_NOT_EFFECTIVE)
                 flags |= 2;
         }
@@ -1494,6 +1521,12 @@ u8 TypeCalc(u16 move, u8 attacker, u8 defender)
                 // check type2
                 if (TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[defender].type2 &&
                     gBattleMons[defender].type1 != gBattleMons[defender].type2)
+                    ModulateDmgByType2(TYPE_EFFECT_MULTIPLIER(i), move, &flags);
+                // check third type, avoiding duplicate multipliers
+                if (gBattleMons[defender].type3 != TYPE_NONE
+                 && gBattleMons[defender].type3 != gBattleMons[defender].type1
+                 && gBattleMons[defender].type3 != gBattleMons[defender].type2
+                 && TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[defender].type3)
                     ModulateDmgByType2(TYPE_EFFECT_MULTIPLIER(i), move, &flags);
             }
             i += 3;
@@ -4414,6 +4447,22 @@ static void Cmd_typecalc2(void)
                     {
                         flags |= MOVE_RESULT_SUPER_EFFECTIVE;
                     }
+                }
+                // check third type
+                if (gBattleMons[gBattlerTarget].type3 != TYPE_NONE
+                 && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type1
+                 && gBattleMons[gBattlerTarget].type3 != gBattleMons[gBattlerTarget].type2
+                 && TYPE_EFFECT_DEF_TYPE(i) == gBattleMons[gBattlerTarget].type3)
+                {
+                    if (TYPE_EFFECT_MULTIPLIER(i) == TYPE_MUL_NO_EFFECT)
+                    {
+                        gMoveResultFlags |= MOVE_RESULT_DOESNT_AFFECT_FOE;
+                        break;
+                    }
+                    if (TYPE_EFFECT_MULTIPLIER(i) == TYPE_MUL_NOT_EFFECTIVE)
+                        flags |= MOVE_RESULT_NOT_VERY_EFFECTIVE;
+                    if (TYPE_EFFECT_MULTIPLIER(i) == TYPE_MUL_SUPER_EFFECTIVE)
+                        flags |= MOVE_RESULT_SUPER_EFFECTIVE;
                 }
             }
             i += 3;

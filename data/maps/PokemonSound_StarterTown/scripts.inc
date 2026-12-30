@@ -16,6 +16,6 @@ PokemonSound_StarterTown_EventScript_TownGuide::
 	end
 
 PokemonSound_StarterTown_Text_TownGuide::
-	.string "Welcome to Starter Town!\\p"
-	.string "Your journey begins here. The island's seven routes lead to seven other towns.\\p"
+	.string "Welcome to Starter Town!\p"
+	.string "Your journey begins here. The island's seven routes lead to seven other towns.\p"
 	.string "Explore the island and enjoy your journey!$"

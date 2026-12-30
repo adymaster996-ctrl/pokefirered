@@ -1073,6 +1073,35 @@ static void _GiveEggFromDaycare(struct DayCare *daycare)
     InheritIVs(&egg, daycare);
     BuildEggMoveset(&egg, &daycare->mons[parentSlots[1]].mon, &daycare->mons[parentSlots[0]].mon);
 
+    // Pokemon Sound: a hatched Pokemon has a 50% chance to inherit a parent's
+    // third type. If both parents have one, choose one of the two at random.
+    // The egg's species-defined primary and secondary types are never changed.
+    if (Random() % 100 < 50)
+    {
+        u8 motherThirdType = GetBoxMonData(&daycare->mons[parentSlots[0]].mon, MON_DATA_THIRD_TYPE);
+        u8 fatherThirdType = GetBoxMonData(&daycare->mons[parentSlots[1]].mon, MON_DATA_THIRD_TYPE);
+        u8 inheritedThirdType = TYPE_NONE;
+
+        if (motherThirdType != TYPE_NONE && fatherThirdType != TYPE_NONE)
+        {
+            if (Random() & 1)
+                inheritedThirdType = motherThirdType;
+            else
+                inheritedThirdType = fatherThirdType;
+        }
+        else if (motherThirdType != TYPE_NONE)
+        {
+            inheritedThirdType = motherThirdType;
+        }
+        else if (fatherThirdType != TYPE_NONE)
+        {
+            inheritedThirdType = fatherThirdType;
+        }
+
+        if (inheritedThirdType != TYPE_NONE)
+            SetMonData(&egg, MON_DATA_THIRD_TYPE, &inheritedThirdType);
+    }
+
     /*if (species == SPECIES_PICHU)
         GiveVoltTackleIfLightBall(&egg, daycare);*/
 

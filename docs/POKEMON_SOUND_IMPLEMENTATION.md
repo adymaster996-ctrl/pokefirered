@@ -130,3 +130,7 @@ Initial existing-Pokemon type-update candidates:
 - Mew and Mewtwo: add God as a third type; keep Psychic as their original type.
 
 These are proposed assignments for the Pokemon Sound version only. Existing official types remain available, and no official type is globally renamed or removed. The six concepts and assignment list must be integrated with the full species expansion rather than treated as completed game content.
+
+## Cave lighting
+- Rock Tunnel (1F and B1F) is fully lit by default and does not require Flash. The map metadata sets `requires_flash` to false on both floors.
+- Other caves should retain their existing lighting unless separately changed; do not remove Flash requirements globally without checking each map.

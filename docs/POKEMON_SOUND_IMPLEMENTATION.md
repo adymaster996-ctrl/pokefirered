@@ -86,8 +86,11 @@ Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `t
 
 
 ## Day Care breeding rules
-- Allow players to breed any Pokemon at the Day Care, removing normal species-group and gender compatibility restrictions.
-- The player can choose any two Pokemon to place together, including Pokemon from different species and normally incompatible egg groups.
-- Preserve sensible offspring rules: the resulting egg hatches into the selected parent species chosen by the game's breeding rules, with the other parent available for inheritance of eligible moves and other breedable traits.
-- Legendary, Mythical, genderless, and special-form Pokemon are included unless the player explicitly chooses a story-specific exception.
-- Keep the feature offline and compatible with the existing GBA Day Care interface and save system.
+- Allow cross-species breeding at the Day Care regardless of normal Egg Group and species compatibility restrictions.
+- **Gender is still required:** breeding pairs must consist of one male Pokemon and one female Pokemon. Genderless Pokemon cannot breed under this rule.
+- Legendary, Mythical, and special-form Pokemon may breed if they have a compatible male/female pair; normal Legendary/Mythical breeding restrictions are lifted.
+- The egg hatches into the species of the female parent, unless a specific species has an explicitly defined offspring rule.
+- The offspring inherits eligible type information from both parents. Preserve the offspring species' natural/base typing, then inherit the parents' additional types according to a deterministic priority rule, fitting the result into the game's three type slots without exceeding three. If there are more candidate types than available slots, select inherited types consistently and do not replace the offspring's natural/base type.
+- The offspring can inherit eligible moves from both parents, subject to move legality and the game's move-slot limit. Resolve conflicts deterministically.
+- The offspring can inherit eligible traits from both parents, including abilities and other breedable characteristics, using defined inheritance rules. Do not copy species-locked or otherwise incompatible traits.
+- Keep breeding offline and compatible with the existing GBA Day Care interface and save system.

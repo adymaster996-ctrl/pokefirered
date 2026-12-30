@@ -325,6 +325,7 @@ static EWRAM_DATA struct ShinyStarObjData * sShinyStarObjData = NULL;
 static EWRAM_DATA u8 sLastViewedMonIndex = 0;
 static EWRAM_DATA u8 sMoveSelectionCursorPos = 0;
 static EWRAM_DATA u8 sMoveSwapCursorPos = 0;
+static EWRAM_DATA u8 sMonSummaryThirdType = TYPE_NONE;
 static EWRAM_DATA struct MonPicBounceState * sMonPicBounceState = NULL;
 
 extern const u32 gSummaryScreen_PageSkills_Tilemap[];
@@ -2106,6 +2107,7 @@ static void BufferMonInfo(void)
 
     sMonSummaryScreen->monTypes[0] = gSpeciesInfo[dexNum].types[0];
     sMonSummaryScreen->monTypes[1] = gSpeciesInfo[dexNum].types[1];
+    sMonSummaryThirdType = GetMonData(&sMonSummaryScreen->currentMon, MON_DATA_THIRD_TYPE);
 
     GetMonData(&sMonSummaryScreen->currentMon, MON_DATA_NICKNAME, tempStr);
     StringCopyN_Multibyte(sMonSummaryScreen->summary.nicknameStrBuf, tempStr, POKEMON_NAME_LENGTH);
@@ -3366,6 +3368,10 @@ static void PokeSum_PrintMonTypeIcons(void)
 
             if (sMonSummaryScreen->monTypes[0] != sMonSummaryScreen->monTypes[1])
                 BlitMenuInfoIcon(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], sMonSummaryScreen->monTypes[1] + 1, 83, 35);
+            if (sMonSummaryThirdType != TYPE_NONE
+             && sMonSummaryThirdType != sMonSummaryScreen->monTypes[0]
+             && sMonSummaryThirdType != sMonSummaryScreen->monTypes[1])
+                BlitMenuInfoIcon(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], sMonSummaryThirdType + 1, 119, 35);
         }
         break;
     case PSS_PAGE_SKILLS:
@@ -3378,6 +3384,10 @@ static void PokeSum_PrintMonTypeIcons(void)
 
         if (sMonSummaryScreen->monTypes[0] != sMonSummaryScreen->monTypes[1])
             BlitMenuInfoIcon(sMonSummaryScreen->windowIds[6], sMonSummaryScreen->monTypes[1] + 1, 36, 3);
+        if (sMonSummaryThirdType != TYPE_NONE
+         && sMonSummaryThirdType != sMonSummaryScreen->monTypes[0]
+         && sMonSummaryThirdType != sMonSummaryScreen->monTypes[1])
+            BlitMenuInfoIcon(sMonSummaryScreen->windowIds[6], sMonSummaryThirdType + 1, 72, 3);
 
         PutWindowTilemap(sMonSummaryScreen->windowIds[6]);
         break;
@@ -3411,6 +3421,7 @@ static bool32 IsMultiBattlePartner(void)
 }
 
 static void BufferSelectedMonData(struct Pokemon * mon)
+    sMonSummaryThirdType = TYPE_NONE;
 {
     if (!sMonSummaryScreen->isBoxMon)
     {

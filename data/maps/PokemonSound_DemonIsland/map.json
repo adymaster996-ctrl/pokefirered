@@ -61,5 +61,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 16,
+      "y": 15,
+      "elevation": 3,
+      "item": "ITEM_MASTER_BALL",
+      "flag": "FLAG_POKEMON_SOUND_MASTER_BALL_10",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

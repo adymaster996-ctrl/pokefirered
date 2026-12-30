@@ -15,7 +15,7 @@ PokemonSound_Gym6_Sound_EventScript_Defeated::
 	end
 
 PokemonSound_Gym6_Sound_Text_Intro::
-	.string "Welcome to the SOUND Gym!\\pLet us begin!$"
+	.string "Welcome to the SOUND Gym!\pLet us begin!$"
 
 PokemonSound_Gym6_Sound_Text_Defeat::
 	.string "A remarkable battle. You have won!$"

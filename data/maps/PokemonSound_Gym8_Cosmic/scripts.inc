@@ -1,2 +1,17 @@
 PokemonSound_Gym8_Cosmic_MapScripts::
 	.byte 0
+
+PokemonSound_Gym8_Cosmic_EventScript_Leader::
+	trainerbattle_single TRAINER_LEADER_GIOVANNI, ViridianCity_Gym_Text_GiovanniIntro, ViridianCity_Gym_Text_GiovanniDefeat, PokemonSound_Gym8_Cosmic_EventScript_DefeatedLeader, NO_MUSIC
+	goto_if_unset FLAG_GOT_TM26_FROM_GIOVANNI, ViridianCity_Gym_EventScript_GiveTM26
+	msgbox ViridianCity_Gym_Text_GiovanniPostBattle
+	release
+	end
+
+PokemonSound_Gym8_Cosmic_EventScript_DefeatedLeader::
+	setflag FLAG_DEFEATED_LEADER_GIOVANNI
+	setflag FLAG_BADGE08_GET
+	set_gym_trainers 8
+	msgbox PokemonSound_Gym8_Cosmic_Text_Warning
+	goto ViridianCity_Gym_EventScript_GiveTM26
+	end

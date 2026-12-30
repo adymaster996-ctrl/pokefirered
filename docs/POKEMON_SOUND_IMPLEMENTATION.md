@@ -83,3 +83,11 @@ Battle integration progress: `BattlePokemon` now names its existing 0x23 byte `t
 - All 18 official types remain available, including Fairy. The game has 24 playable types total (with the legacy Mystery index retained internally where required by FireRed compatibility).
 - New-type assignment and visual effects are additive. A Pokemon retains its original type(s); a new type may occupy its third type slot according to the assignment rules. Existing types and their battle interactions must remain intact.
 - Type-themed visual effects are overlays/additions to the Pokemon's recognizable design. They must not visually imply that an original type has been removed.
+
+
+## Day Care breeding rules
+- Allow players to breed any Pokemon at the Day Care, removing normal species-group and gender compatibility restrictions.
+- The player can choose any two Pokemon to place together, including Pokemon from different species and normally incompatible egg groups.
+- Preserve sensible offspring rules: the resulting egg hatches into the selected parent species chosen by the game's breeding rules, with the other parent available for inheritance of eligible moves and other breedable traits.
+- Legendary, Mythical, genderless, and special-form Pokemon are included unless the player explicitly chooses a story-specific exception.
+- Keep the feature offline and compatible with the existing GBA Day Care interface and save system.

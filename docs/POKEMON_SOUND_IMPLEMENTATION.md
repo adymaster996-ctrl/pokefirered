@@ -20,6 +20,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 
 ## God roster and story
 - Core story Gods: Arceus (God of All Pokémon), Dialga (God of Time), Palkia (God of Space), Giratina (God of Antimatter), and Eternatus (God of Matter). Necrozma is the additional God of Light and the ultimate Event 3 boss. Kyogre, Groudon, and Rayquaza are also treated as Gods in the Event 3 corruption conflict. Keep other Legendary/Mythical encounter decisions separate from this story-God list.
+- Event 3 permanent corruption: exactly five Gods are permanently corrupted and cannot be cured: Eternatus (God of Matter), Kyogre, Groudon, Rayquaza, and Necrozma (God of Light). Arceus remains uncorrupted. These five are part of the ten permanently corrupted Pokémon total; the other five are ordinary Pokémon whose identities must be finalized separately. Other Pokémon may be temporarily corrupted and restored by defeating them.
 - Angel & Demon War: introduce Team Angel and Team Demon; player chooses a faction with story consequences and benefits.
   - Angel path: the player joins Team Angel and fights to protect the peaceful Pokemon world.
   - Demon path: the player initially joins Team Demon, later recognizes its goal of allowing demons to take over, and betrays the faction to try to stop it. The betrayal comes too late: the Demons are already winning.

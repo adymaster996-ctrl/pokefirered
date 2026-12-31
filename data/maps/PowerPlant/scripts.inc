@@ -54,8 +54,13 @@ PowerPlant_EventScript_Zapdos::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, PowerPlant_EventScript_DefeatedZapdos
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, PowerPlant_EventScript_RanFromZapdos
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, PowerPlant_EventScript_RanFromZapdos
-	setflag FLAG_FOUGHT_ZAPDOS
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PowerPlant_EventScript_CaughtZapdos
 	release
+	end
+
+PowerPlant_EventScript_CaughtZapdos::
+	setflag FLAG_FOUGHT_ZAPDOS
+	goto EventScript_RemoveStaticMon
 	end
 
 PowerPlant_EventScript_DefeatedZapdos::

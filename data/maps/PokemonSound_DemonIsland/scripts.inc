@@ -75,3 +75,55 @@ PokemonSound_DemonIsland_Text_KYOGRE::
 
 PokemonSound_DemonIsland_Text_KYOGREDone::
 	.string "KYOGRE has returned to the island's depths.$"
+
+PokemonSound_DemonIsland_EventScript_REGISTEEL::
+	lock
+	faceplayer
+	msgbox PokemonSound_DemonIsland_Text_REGISTEEL, MSGBOX_DEFAULT
+	seteventmon SPECIES_REGISTEEL, 55
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_DemonIsland_EventScript_REGISTEELCaught
+	release
+	end
+
+PokemonSound_DemonIsland_EventScript_REGISTEELCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_REGISTEEL
+	msgbox PokemonSound_DemonIsland_Text_REGISTEELCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_DemonIsland_Text_REGISTEEL::
+	.string "A legendary presence stirs... REGISTEEL appears!$"
+
+PokemonSound_DemonIsland_Text_REGISTEELCaught::
+	.string "REGISTEEL has joined your team!$"
+
+PokemonSound_DemonIsland_EventScript_LATIAS::
+	lock
+	faceplayer
+	msgbox PokemonSound_DemonIsland_Text_LATIAS, MSGBOX_DEFAULT
+	seteventmon SPECIES_LATIAS, 55
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_DemonIsland_EventScript_LATIASCaught
+	release
+	end
+
+PokemonSound_DemonIsland_EventScript_LATIASCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_LATIAS
+	msgbox PokemonSound_DemonIsland_Text_LATIASCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_DemonIsland_Text_LATIAS::
+	.string "A legendary presence stirs... LATIAS appears!$"
+
+PokemonSound_DemonIsland_Text_LATIASCaught::
+	.string "LATIAS has joined your team!$"

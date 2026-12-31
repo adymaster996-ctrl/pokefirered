@@ -10998,6 +10998,15 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedRayquaz
     { .iv = 255, .lvl = 72, .species = SPECIES_RAYQUAZA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_DRAGON_CLAW, MOVE_FLY, MOVE_EXTREME_SPEED, MOVE_EARTHQUAKE} },
 };
 
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedEternatus[] = {
+    { .iv = 255, .lvl = 76, .species = SPECIES_CROBAT, .heldItem = ITEM_NONE, .moves = {MOVE_SLUDGE_BOMB, MOVE_FLY, MOVE_CONFUSE_RAY, MOVE_TOXIC} },
+    { .iv = 255, .lvl = 76, .species = SPECIES_NIDOKING, .heldItem = ITEM_NONE, .moves = {MOVE_EARTHQUAKE, MOVE_SLUDGE_BOMB, MOVE_THUNDERBOLT, MOVE_ICE_BEAM} },
+    { .iv = 255, .lvl = 77, .species = SPECIES_WEEZING, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SLUDGE_BOMB, MOVE_FLAMETHROWER, MOVE_TOXIC, MOVE_EXPLOSION} },
+    { .iv = 255, .lvl = 77, .species = SPECIES_TENTACRUEL, .heldItem = ITEM_NONE, .moves = {MOVE_SURF, MOVE_SLUDGE_BOMB, MOVE_ICE_BEAM, MOVE_TOXIC} },
+    { .iv = 255, .lvl = 78, .species = SPECIES_SALAMENCE, .heldItem = ITEM_NONE, .moves = {MOVE_DRAGON_CLAW, MOVE_FLY, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE} },
+    { .iv = 255, .lvl = 82, .species = SPECIES_ETERNATUS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SLUDGE_BOMB, MOVE_DRAGON_CLAW, MOVE_FLAMETHROWER, MOVE_RECOVER} },
+};
+
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaLight[] = {
     { .iv = 255, .lvl = 78, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SIGNAL_BEAM} },
     { .iv = 255, .lvl = 78, .species = SPECIES_NECROZMA, .heldItem = ITEM_NONE, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_EXTREME_SPEED} },

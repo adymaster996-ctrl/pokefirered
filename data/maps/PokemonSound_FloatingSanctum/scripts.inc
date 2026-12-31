@@ -33,12 +33,6 @@ PokemonSound_FloatingSanctum_EventScript_RayquazaCaught::
 	release
 	end
 
-PokemonSound_FloatingSanctum_EventScript_RayquazaDefeated::
-	setflag FLAG_POKEMON_SOUND_FOUGHT_RAYQUAZA
-	msgbox PokemonSound_FloatingSanctum_Text_RayquazaFled, MSGBOX_DEFAULT
-	release
-	end
-
 PokemonSound_FloatingSanctum_Text_Rayquaza::
 	.string "A powerful presence stirs above the
 "

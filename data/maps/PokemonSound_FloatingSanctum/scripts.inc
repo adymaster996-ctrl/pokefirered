@@ -4,7 +4,115 @@ PokemonSound_FloatingSanctum_MapScripts::
 PokemonSound_FloatingSanctum_EventScript_Archivist::
 	lock
 	faceplayer
-	msgbox PokemonSound_FloatingSanctum_Text_Archivist, MSGBOX_NPC
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_KYOGRE, PokemonSound_FloatingSanctum_EventScript_Kyogre
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_GROUDON, PokemonSound_FloatingSanctum_EventScript_Groudon
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_REGIROCK, PokemonSound_FloatingSanctum_EventScript_Regirock
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_REGICE, PokemonSound_FloatingSanctum_EventScript_Regice
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_REGISTEEL, PokemonSound_FloatingSanctum_EventScript_Registeel
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_LATIAS, PokemonSound_FloatingSanctum_EventScript_Latias
+	msgbox PokemonSound_FloatingSanctum_Text_ArchivistComplete, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_Kyogre::
+	msgbox PokemonSound_FloatingSanctum_Text_Kyogre, MSGBOX_DEFAULT
+	seteventmon SPECIES_KYOGRE, 70
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_KyogreCaught
+	release
+	end
+PokemonSound_FloatingSanctum_EventScript_KyogreCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_KYOGRE
+	msgbox PokemonSound_FloatingSanctum_Text_Caught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_Groudon::
+	msgbox PokemonSound_FloatingSanctum_Text_Groudon, MSGBOX_DEFAULT
+	seteventmon SPECIES_GROUDON, 70
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_GroudonCaught
+	release
+	end
+PokemonSound_FloatingSanctum_EventScript_GroudonCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_GROUDON
+	msgbox PokemonSound_FloatingSanctum_Text_Caught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_Regirock::
+	msgbox PokemonSound_FloatingSanctum_Text_Regirock, MSGBOX_DEFAULT
+	seteventmon SPECIES_REGIROCK, 65
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_RegirockCaught
+	release
+	end
+PokemonSound_FloatingSanctum_EventScript_RegirockCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_REGIROCK
+	msgbox PokemonSound_FloatingSanctum_Text_Caught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_Regice::
+	msgbox PokemonSound_FloatingSanctum_Text_Regice, MSGBOX_DEFAULT
+	seteventmon SPECIES_REGICE, 65
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_RegiceCaught
+	release
+	end
+PokemonSound_FloatingSanctum_EventScript_RegiceCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_REGICE
+	msgbox PokemonSound_FloatingSanctum_Text_Caught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_Registeel::
+	msgbox PokemonSound_FloatingSanctum_Text_Registeel, MSGBOX_DEFAULT
+	seteventmon SPECIES_REGISTEEL, 65
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_RegisteelCaught
+	release
+	end
+PokemonSound_FloatingSanctum_EventScript_RegisteelCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_REGISTEEL
+	msgbox PokemonSound_FloatingSanctum_Text_Caught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_Latias::
+	msgbox PokemonSound_FloatingSanctum_Text_Latias, MSGBOX_DEFAULT
+	seteventmon SPECIES_LATIAS, 70
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_LatiasCaught
+	release
+	end
+PokemonSound_FloatingSanctum_EventScript_LatiasCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_LATIAS
+	msgbox PokemonSound_FloatingSanctum_Text_Caught, MSGBOX_DEFAULT
 	release
 	end
 
@@ -524,3 +632,31 @@ PokemonSound_FloatingSanctum_Text_NECROZMA::
 
 PokemonSound_FloatingSanctum_Text_NECROZMACaught::
 	.string "NECROZMA has joined your team!$"
+
+
+PokemonSound_FloatingSanctum_Text_ArchivistComplete::
+	.string "The six sealed encounters are complete.\n"
+	.string "The sanctum's remaining Legendaries await\n"
+	.string "their own challenges.$"
+
+PokemonSound_FloatingSanctum_Text_Kyogre::
+	.string "The sea answers the sanctum's call...\n"
+	.string "KYOGRE emerges from the deep!$"
+PokemonSound_FloatingSanctum_Text_Groudon::
+	.string "The stone floor trembles... GROUDON\n"
+	.string "rises from beneath the sanctum!$"
+PokemonSound_FloatingSanctum_Text_Regirock::
+	.string "Ancient stone fragments assemble into\n"
+	.string "REGIROCK!$"
+PokemonSound_FloatingSanctum_Text_Regice::
+	.string "A sudden chill fills the chamber...\n"
+	.string "REGICE appears!$"
+PokemonSound_FloatingSanctum_Text_Registeel::
+	.string "Metallic footsteps echo through the hall...\n"
+	.string "REGISTEEL challenges you!$"
+PokemonSound_FloatingSanctum_Text_Latias::
+	.string "A red shape glides through the air...\n"
+	.string "LATIAS descends before you!$"
+PokemonSound_FloatingSanctum_Text_Caught::
+	.string "The Legendary Pokémon has been captured!\n"
+	.string "Its power is recorded by the sanctum.$"

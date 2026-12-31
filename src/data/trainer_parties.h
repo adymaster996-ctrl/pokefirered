@@ -5648,6 +5648,22 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderBrock[] = {
         .species = SPECIES_PONYTA,
         .moves = {MOVE_TACKLE, MOVE_GROWL, MOVE_EMBER, MOVE_FIRE_SPIN},
     },
+    {
+        .iv = 0, .lvl = 15, .species = SPECIES_MAGMAR,
+        .moves = {MOVE_EMBER, MOVE_SMOKESCREEN, MOVE_FIRE_PUNCH, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 0, .lvl = 16, .species = SPECIES_VULPIX,
+        .moves = {MOVE_EMBER, MOVE_QUICK_ATTACK, MOVE_ROAR, MOVE_FIRE_SPIN},
+    },
+    {
+        .iv = 0, .lvl = 17, .species = SPECIES_CHARMELEON,
+        .moves = {MOVE_EMBER, MOVE_SCRATCH, MOVE_SMOKESCREEN, MOVE_DRAGON_RAGE},
+    },
+    {
+        .iv = 0, .lvl = 18, .species = SPECIES_NINETALES,
+        .moves = {MOVE_FLAMETHROWER, MOVE_QUICK_ATTACK, MOVE_CONFUSE_RAY, MOVE_FIRE_SPIN},
+    },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderMisty[] = {
@@ -5662,6 +5678,22 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderMisty[] = {
         .lvl = 21,
         .species = SPECIES_STARMIE,
         .moves = {MOVE_SWIFT, MOVE_RECOVER, MOVE_RAPID_SPIN, MOVE_WATER_PULSE},
+    },
+    {
+        .iv = 0, .lvl = 19, .species = SPECIES_GOLDEEN,
+        .moves = {MOVE_WATER_PULSE, MOVE_HORN_ATTACK, MOVE_TAIL_WHIP, MOVE_SUPERSONIC},
+    },
+    {
+        .iv = 0, .lvl = 20, .species = SPECIES_SEADRA,
+        .moves = {MOVE_WATER_GUN, MOVE_SMOKESCREEN, MOVE_TWISTER, MOVE_BUBBLE_BEAM},
+    },
+    {
+        .iv = 0, .lvl = 22, .species = SPECIES_GYARADOS,
+        .moves = {MOVE_BITE, MOVE_DRAGON_RAGE, MOVE_WATER_PULSE, MOVE_LEER},
+    },
+    {
+        .iv = 0, .lvl = 23, .species = SPECIES_VAPOREON,
+        .moves = {MOVE_WATER_PULSE, MOVE_QUICK_ATTACK, MOVE_ACID_ARMOR, MOVE_BITE},
     },
 };
 
@@ -5684,6 +5716,18 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge[] = {
         .species = SPECIES_DRAGONAIR,
         .moves = {MOVE_SLAM, MOVE_TWISTER, MOVE_DRAGON_RAGE, MOVE_THUNDER_WAVE},
     },
+    {
+        .iv = 0, .lvl = 25, .species = SPECIES_ALTARIA,
+        .moves = {MOVE_DRAGON_BREATH, MOVE_SING, MOVE_AERIAL_ACE, MOVE_TAKE_DOWN},
+    },
+    {
+        .iv = 0, .lvl = 26, .species = SPECIES_KINGDRA,
+        .moves = {MOVE_DRAGON_BREATH, MOVE_WATER_PULSE, MOVE_SMOKESCREEN, MOVE_TWISTER},
+    },
+    {
+        .iv = 0, .lvl = 27, .species = SPECIES_DRAGONAIR,
+        .moves = {MOVE_DRAGON_RAGE, MOVE_THUNDER_WAVE, MOVE_SLAM, MOVE_TWISTER},
+    },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderErika[] = {
@@ -5704,6 +5748,18 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderErika[] = {
         .lvl = 29,
         .species = SPECIES_VILEPLUME,
         .moves = {MOVE_SLEEP_POWDER, MOVE_ACID, MOVE_STUN_SPORE, MOVE_GIGA_DRAIN},
+    },
+    {
+        .iv = 0, .lvl = 27, .species = SPECIES_BELLOSSOM,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_STUN_SPORE, MOVE_MAGICAL_LEAF, MOVE_SWEET_SCENT},
+    },
+    {
+        .iv = 0, .lvl = 28, .species = SPECIES_EXEGGUTOR,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_CONFUSION, MOVE_SLEEP_POWDER, MOVE_LEECH_SEED},
+    },
+    {
+        .iv = 0, .lvl = 30, .species = SPECIES_VENUSAUR,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_RAZOR_LEAF, MOVE_LEECH_SEED},
     },
 };
 
@@ -5732,6 +5788,14 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderKoga[] = {
         .species = SPECIES_WIGGLYTUFF,
         .moves = {MOVE_SING, MOVE_BODY_SLAM, MOVE_METRONOME, MOVE_MOONLIGHT},
     },
+    {
+        .iv = 0, .lvl = 41, .species = SPECIES_TOGETIC,
+        .moves = {MOVE_METRONOME, MOVE_WING_ATTACK, MOVE_ENCORE, MOVE_SAFEGUARD},
+    },
+    {
+        .iv = 0, .lvl = 42, .species = SPECIES_CLEFABLE,
+        .moves = {MOVE_METRONOME, MOVE_MOONLIGHT, MOVE_LIGHT_SCREEN, MOVE_DOUBLE_SLAP},
+    },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderBlaine[] = {
@@ -5759,6 +5823,14 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderBlaine[] = {
         .species = SPECIES_EXPLOUD,
         .moves = {MOVE_HYPER_VOICE, MOVE_STOMP, MOVE_BITE, MOVE_SCREECH},
     },
+    {
+        .iv = 0, .lvl = 45, .species = SPECIES_SONOWL,
+        .moves = {MOVE_UPROAR, MOVE_AERIAL_ACE, MOVE_CONFUSION, MOVE_SCREECH},
+    },
+    {
+        .iv = 0, .lvl = 48, .species = SPECIES_CINDREAD,
+        .moves = {MOVE_UPROAR, MOVE_FLAME_WHEEL, MOVE_BITE, MOVE_SCREECH},
+    },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderSabrina[] = {
@@ -5785,6 +5857,14 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderSabrina[] = {
         .lvl = 43,
         .species = SPECIES_GOLEM,
         .moves = {MOVE_ROCK_BLAST, MOVE_DEFENSE_CURL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 0, .lvl = 42, .species = SPECIES_PRISMITE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_ANCIENT_POWER, MOVE_REFLECT, MOVE_RECOVER},
+    },
+    {
+        .iv = 0, .lvl = 44, .species = SPECIES_GOLEM,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_DEFENSE_CURL, MOVE_EXPLOSION},
     },
 };
 

@@ -5491,6 +5491,13 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourLorelei[] = {
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_ROCK_SLIDE, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
     },
+    {
+        .iv = 250,
+        .lvl = 58,
+        .species = SPECIES_SABLEYE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SHADOW_BALL, MOVE_CRUNCH, MOVE_FAINT_ATTACK, MOVE_RECOVER},
+    },
 };
 
 static const struct TrainerMonItemCustomMoves sParty_EliteFourBruno[] = {
@@ -5528,6 +5535,13 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourBruno[] = {
         .species = SPECIES_DRAGONITE,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_AERIAL_ACE, MOVE_SAFEGUARD, MOVE_THUNDER_WAVE, MOVE_OUTRAGE},
+    },
+    {
+        .iv = 250,
+        .lvl = 58,
+        .species = SPECIES_SERAPHIN,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_AERIAL_ACE, MOVE_SAFEGUARD, MOVE_WISH, MOVE_LIGHT_SCREEN},
     },
 };
 
@@ -5567,6 +5581,13 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourAgatha[] = {
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_LOVELY_KISS, MOVE_PERISH_SONG},
     },
+    {
+        .iv = 250,
+        .lvl = 58,
+        .species = SPECIES_SONOWL,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_HYPER_VOICE, MOVE_UPROAR, MOVE_CALM_MIND, MOVE_REST},
+    },
 };
 
 static const struct TrainerMonItemCustomMoves sParty_EliteFourLance[] = {
@@ -5604,6 +5625,13 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourLance[] = {
         .species = SPECIES_RHYDON,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_MEGAHORN, MOVE_HORN_DRILL},
+    },
+    {
+        .iv = 250,
+        .lvl = 58,
+        .species = SPECIES_PRISMITE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_ANCIENT_POWER, MOVE_REFLECT, MOVE_RECOVER},
     },
 };
 

@@ -129,7 +129,7 @@ PokemonSound_FloatingIsland_EventScript_WarAftermath::
 	end
 
 PokemonSound_FloatingIsland_Text_WarNoMission::
-	.string "The mediator says: "The island leaders are waiting for proof that you completed your faction's intelligence mission. Return to your commander first."$"
+	.string "The mediator says the island leaders are waiting for proof that you completed your faction's intelligence mission. Return to your commander first.$"
 
 PokemonSound_FloatingIsland_Text_WarBeginAngel::
 	.string "The report reaches the island council. Team Demon is moving forces toward the settlements. Team Angel begins evacuating people and Pokémon. The fragile peace is breaking. You must find out who is driving the conflict.$"

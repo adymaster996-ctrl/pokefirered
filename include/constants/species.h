@@ -418,7 +418,14 @@
 #define SPECIES_JIRACHI 409
 #define SPECIES_DEOXYS 410
 #define SPECIES_CHIMECHO 411
-#define SPECIES_EGG 412
+// Pokémon Sound original species. Keep these immediately before SPECIES_EGG.
+#define SPECIES_SONOWL 412
+#define SPECIES_NEBULYN 413
+#define SPECIES_PRISMITE 414
+#define SPECIES_CINDREAD 415
+#define SPECIES_SERAPHIN 416
+#define SPECIES_AURALITH 417
+#define SPECIES_EGG 418
 
 #define NUM_SPECIES SPECIES_EGG
 

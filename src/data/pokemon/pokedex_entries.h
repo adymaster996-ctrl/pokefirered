@@ -5030,4 +5030,147 @@ const struct PokedexEntry gPokedexEntries[] =
         .trainerScale = 337,
         .trainerOffset = 2,
     },
+
+    [NATIONAL_DEX_HUSSHOOT] =
+    {
+        .categoryName = _("NIGHT OWL"),
+        .height = 3,
+        .weight = 25,
+        .description = gHusshootPokedexText,
+        .unusedDescription = gHusshootPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_SONOWL] =
+    {
+        .categoryName = _("ECHO OWL"),
+        .height = 11,
+        .weight = 280,
+        .description = gSonowlPokedexText,
+        .unusedDescription = gSonowlPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_NEBLET] =
+    {
+        .categoryName = _("NEBULA"),
+        .height = 3,
+        .weight = 18,
+        .description = gNebletPokedexText,
+        .unusedDescription = gNebletPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_NEBULYN] =
+    {
+        .categoryName = _("NEBULA"),
+        .height = 12,
+        .weight = 360,
+        .description = gNebulynPokedexText,
+        .unusedDescription = gNebulynPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_SHARDLET] =
+    {
+        .categoryName = _("CRYSTAL"),
+        .height = 3,
+        .weight = 40,
+        .description = gShardletPokedexText,
+        .unusedDescription = gShardletPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_PRISMITE] =
+    {
+        .categoryName = _("PRISM"),
+        .height = 10,
+        .weight = 420,
+        .description = gPrismitePokedexText,
+        .unusedDescription = gPrismitePokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_EMBERIMP] =
+    {
+        .categoryName = _("CINDER"),
+        .height = 4,
+        .weight = 65,
+        .description = gEmberimpPokedexText,
+        .unusedDescription = gEmberimpPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_CINDREAD] =
+    {
+        .categoryName = _("CINDER"),
+        .height = 13,
+        .weight = 390,
+        .description = gCindreadPokedexText,
+        .unusedDescription = gCindreadPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_HALOLET] =
+    {
+        .categoryName = _("HALO"),
+        .height = 3,
+        .weight = 22,
+        .description = gHaloletPokedexText,
+        .unusedDescription = gHaloletPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_SERAPHIN] =
+    {
+        .categoryName = _("HALO"),
+        .height = 12,
+        .weight = 310,
+        .description = gSeraphinPokedexText,
+        .unusedDescription = gSeraphinPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_AURALITH] =
+    {
+        .categoryName = _("CELESTIAL"),
+        .height = 18,
+        .weight = 900,
+        .description = gAuralithPokedexText,
+        .unusedDescription = gAuralithPokedexTextUnused,
+        .pokemonScale = 300,
+        .pokemonOffset = 0,
+        .trainerScale = 300,
+        .trainerOffset = 0,
+    },
 };

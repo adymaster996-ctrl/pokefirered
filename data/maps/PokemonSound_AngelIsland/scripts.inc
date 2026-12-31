@@ -111,7 +111,6 @@ PokemonSound_AngelIsland_EventScript_GROUDON::
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_AngelIsland_EventScript_GROUDONDone
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, PokemonSound_AngelIsland_EventScript_GROUDONDone
 	release
 	end
 

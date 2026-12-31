@@ -240,17 +240,14 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
         CreateMon(&gEnemyParty[0], species, level, USE_RANDOM_IVS, TRUE, personality, FALSE, 0);
     }
 
-    // The open Antimatter Rift causes ordinary wild Pokémon to become
-    // temporarily corrupted. 35% of encounters gain a Cosmic third
-    // type, which changes their battle matchups and remains on a captured
-    // Pokémon. Defeated wild Pokémon are not saved, so the corruption ends.
-    // Corrupted visual variants use the shared purple eye mist plus the
-    // matching third-type accents described in docs/pokemon_sound_corruption_visuals.md.
-    // Sprite overlays and type-specific graphics still need asset integration.
+    // The open Antimatter Rift corrupts 35% of ordinary wild encounters.
+    // The marker is stored separately from the third type so corruption can
+    // be distinguished from naturally assigned Pokémon Sound types.
     if (FlagGet(FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN) && (Random() % 100) < 35)
     {
         corruptionType = TYPE_COSMIC;
         SetMonData(&gEnemyParty[0], MON_DATA_THIRD_TYPE, &corruptionType);
+        SetMonData(&gEnemyParty[0], MON_DATA_IS_CORRUPTED, &(u8){TRUE});
     }
 }
 

@@ -10934,8 +10934,8 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundGiratinaX[] = {
         .moves = {MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_RECOVER},
     },
     {
-        .iv = 255, .lvl = 70, .species = SPECIES_DEOXYS, .heldItem = ITEM_NONE,
-        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_EXTREME_SPEED},
+        .iv = 255, .lvl = 70, .species = SPECIES_ETERNATUS, .heldItem = ITEM_NONE,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_EARTHQUAKE},
     },
     {
         .iv = 255, .lvl = 75, .species = SPECIES_AURALITH, .heldItem = ITEM_SITRUS_BERRY,

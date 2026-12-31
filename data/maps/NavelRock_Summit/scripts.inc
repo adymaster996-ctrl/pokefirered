@@ -72,6 +72,11 @@ NavelRock_Summit_EventScript_HoOh::
 	releaseall
 	end
 
+NavelRock_Summit_EventScript_CaughtHoOh::
+	setflag FLAG_FOUGHT_HO_OH
+	releaseall
+	end
+
 NavelRock_Summit_EventScript_DefeatedHoOh::
 	setflag FLAG_HO_OH_FLEW_AWAY
 	setvar VAR_0x8004, SPECIES_HO_OH

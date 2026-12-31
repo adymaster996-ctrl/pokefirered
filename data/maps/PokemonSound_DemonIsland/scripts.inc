@@ -45,7 +45,34 @@ PokemonSound_DemonIsland_Text_InformantNoAngel::
 	.string "The informant watches you carefully but says nothing.$"
 
 PokemonSound_DemonIsland_Text_InformantNoMission::
-	.string "The informant whispers: "Come back when your commander has given you an assignment."$"
+	.string "The informant whispers: Come back when your commander has given you an assignment.$"
 
 PokemonSound_DemonIsland_Text_AngelIntel::
-	.string "The informant shares a warning about Team Demon's plans to seize control of the islands. "Take this back to your commander. People on both sides could be in danger."$"
+	.string "The informant shares a warning about Team Demon's plans to seize control of the islands. Take this back to your commander. People on both sides could be in danger.$"
+
+PokemonSound_DemonIsland_EventScript_KYOGRE::
+	lock
+	faceplayer
+	msgbox PokemonSound_DemonIsland_Text_KYOGRE, MSGBOX_DEFAULT
+	seteventmon SPECIES_KYOGRE, 70
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_DemonIsland_EventScript_KYOGREDone
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, PokemonSound_DemonIsland_EventScript_KYOGREDone
+	release
+	end
+
+PokemonSound_DemonIsland_EventScript_KYOGREDone::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_KYOGRE
+	msgbox PokemonSound_DemonIsland_Text_KYOGREDone, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_DemonIsland_Text_KYOGRE::
+	.string "A legendary presence stirs... KYOGRE appears!$"
+
+PokemonSound_DemonIsland_Text_KYOGREDone::
+	.string "KYOGRE has returned to the island's depths.$"

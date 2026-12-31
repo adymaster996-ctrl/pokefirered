@@ -306,6 +306,36 @@
       "flag": "FLAG_POKEMON_SOUND_MASTER_BALL_07",
       "quantity": 1,
       "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 9,
+      "y": 17,
+      "elevation": 3,
+      "item": "ITEM_MASTER_BALL",
+      "flag": "FLAG_POKEMON_SOUND_MASTER_BALL_08",
+      "quantity": 1,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 24,
+      "y": 17,
+      "elevation": 3,
+      "item": "ITEM_MASTER_BALL",
+      "flag": "FLAG_POKEMON_SOUND_MASTER_BALL_09",
+      "quantity": 1,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 29,
+      "y": 17,
+      "elevation": 3,
+      "item": "ITEM_MASTER_BALL",
+      "flag": "FLAG_POKEMON_SOUND_MASTER_BALL_10",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

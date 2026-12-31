@@ -136,7 +136,7 @@ PokemonSound_FloatingIsland_Text_NecrozmaFusionIntro::
 PokemonSound_FloatingIsland_Text_NecrozmaFusionDefeat::
 	.string "The combined Mega form is defeated!$"
 PokemonSound_FloatingIsland_Text_NecrozmaComplete::
-	.string "All three forms of NECROZMA have been defeated. Arceus seals the Antimatter Rift, and the corruption across the islands begins to fade!$"
+	.string "All three forms of NECROZMA have been defeated. Arceus seals the Antimatter Rift, stopping the spreading corruption. The ordinary Pokémon corrupted by the rift can recover, but the five permanently corrupted Pokémon and five corrupted Gods remain marked by its power!$"
 
 PokemonSound_FloatingIsland_EventScript_CosmicFinal::
 	setflag FLAG_POKEMON_SOUND_EVENT_3_NECROZMA_CORRUPTED

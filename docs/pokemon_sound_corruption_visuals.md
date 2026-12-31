@@ -40,3 +40,11 @@ When a corrupted Pokémon has a Pokémon Sound third type, add the corresponding
 - Eternatus and Necrozma still need real species data and sprite assets; their existing boss scaffolding does not make them complete species.
 
 This document does not claim the eye-mist graphics or custom type-specific sprite details are already in the ROM.
+
+
+## Remaining integration blockers
+
+- Eternatus and Necrozma are not registered as playable species. The current Necrozma finale trainer parties still use existing species as temporary battle stand-ins; they are not true Necrozma forms.
+- No custom battle sprite sheets, eye-mist overlay graphics, or original cry samples have been integrated into the ROM asset tables.
+- The Necrozma finale now retries each battle after a player loss instead of setting the victory flags and skipping ahead. The Light/Dark double battle must be won before the Combined-form battle can begin, and the Combined battle must be won before the finale completes.
+- A successful ROM build and emulator test are still required before release.

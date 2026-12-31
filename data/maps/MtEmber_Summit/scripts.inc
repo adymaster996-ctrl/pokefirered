@@ -43,8 +43,13 @@ MtEmber_Summit_EventScript_Moltres::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, MtEmber_Summit_EventScript_DefeatedMoltres
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, MtEmber_Summit_EventScript_RanFromMoltres
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, MtEmber_Summit_EventScript_RanFromMoltres
-	setflag FLAG_FOUGHT_MOLTRES
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, MtEmber_Summit_EventScript_CaughtMoltres
 	release
+	end
+
+MtEmber_Summit_EventScript_CaughtMoltres::
+	setflag FLAG_FOUGHT_MOLTRES
+	goto EventScript_RemoveStaticMon
 	end
 
 MtEmber_Summit_EventScript_DefeatedMoltres::

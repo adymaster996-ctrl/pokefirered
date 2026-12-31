@@ -79,6 +79,13 @@
       "elevation": 3,
       "dest_map": "MAP_POKEMON_SOUND_FLOATING_SANCTUM",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 19,
+      "y": 2,
+      "elevation": 3,
+      "dest_map": "MAP_POKEMON_SOUND_CHAMPION_ROOM",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

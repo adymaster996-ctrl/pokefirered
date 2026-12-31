@@ -19,4 +19,4 @@ PokemonSound_AngelIsland_EventScript_Historian::
 	end
 
 PokemonSound_AngelIsland_Text_Historian::
-	.string "The Angel faction fought to protect the islands. Their courage is remembered here, even after the war.$"
+	.string "The Angel faction fought to protect the islands. Their courage is remembered here, even after the war. The path north leads to the Angel Sanctuary.$"

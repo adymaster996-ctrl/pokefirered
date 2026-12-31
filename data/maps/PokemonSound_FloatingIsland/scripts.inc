@@ -144,7 +144,7 @@ PokemonSound_FloatingIsland_Text_CosmicBegin::
 	.string "The researcher studies a wave of dark energy. Team Cosmic has opened the Antimatter Rift! Cosmic Pokémon are appearing across the islands, and ordinary Pokémon are becoming corrupted. Eternatus, the God of Matter, leads the invasion. The crisis has begun!$"
 
 PokemonSound_FloatingIsland_Text_CosmicGodsWaiting::
-	.string "Capture the Legendary Pokémon needed to gather the Gods' power: Kyogre, Groudon, Rayquaza, Regirock, Regice, Registeel, Latias, Latios, Jirachi, Arceus, Dialga, Palkia, Giratina, Mew, Celebi, Raikou, Entei, and Suicune. Their power is needed before the rift can be approached.$"
+	.string "Capture all 20 required Legendary Pokémon to gather the Gods' power: Kyogre, Groudon, Rayquaza, Regirock, Regice, Registeel, Latias, Latios, Jirachi, Arceus, Dialga, Palkia, Giratina, Mew, Celebi, Raikou, Entei, Suicune, Eternatus, and Necrozma. Their power is needed before the rift can be approached.$"
 
 PokemonSound_FloatingIsland_Text_CosmicGods::
 	.string "The researcher explains that the God Pokémon must be found and captured before the corruption reaches them. Five Gods are already corrupted: Eternatus, Kyogre, Groudon, Rayquaza, and Necrozma. Arceus remains uncorrupted. Capture all required Legendary Pokémon, including Eternatus and Necrozma, to gather the Gods' power.$"

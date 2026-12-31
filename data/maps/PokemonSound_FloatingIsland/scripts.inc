@@ -147,7 +147,7 @@ PokemonSound_FloatingIsland_Text_CosmicGodsWaiting::
 	.string "Capture the Legendary Pokémon needed to gather the Gods' power: Kyogre, Groudon, Rayquaza, Regirock, Regice, Registeel, Latias, Latios, Jirachi, Arceus, Dialga, Palkia, Giratina, Mew, Celebi, Raikou, Entei, and Suicune. Their power is needed before the rift can be approached.$"
 
 PokemonSound_FloatingIsland_Text_CosmicGods::
-	.string "The researcher explains that the God Pokémon must be found and captured before the corruption reaches them. Five Gods are already corrupted: Eternatus, Kyogre, Groudon, Rayquaza, and Necrozma. Arceus remains uncorrupted. Search the islands and gather the Gods' power.$"
+	.string "The researcher explains that the God Pokémon must be found and captured before the corruption reaches them. Five Gods are already corrupted: Eternatus, Kyogre, Groudon, Rayquaza, and Necrozma. Arceus remains uncorrupted. Capture all required Legendary Pokémon, including Eternatus and Necrozma, to gather the Gods' power.$"
 
 PokemonSound_FloatingIsland_Text_CosmicRift::
 	.string "The power gathered from the God Pokémon reveals the path to the Antimatter Rift. The rift is unstable, and Necrozma waits within it. Defeat corrupted ordinary Pokémon to restore them, but the five corrupted Gods cannot be restored this way.$"

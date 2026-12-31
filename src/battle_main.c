@@ -1581,6 +1581,7 @@ static void SpriteCB_UnusedDebugSprite_Step(struct Sprite *sprite)
 
 static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 {
+    u8 isCorrupted = TRUE;
     u32 nameHash = 0;
     u32 personalityValue;
     u8 fixedIV;
@@ -1672,6 +1673,22 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
                 break;
             }
             }
+        }
+
+        // Pokemon Sound rift bosses and all Necrozma battle placeholders are
+        // persistently marked as corrupted so battle/UI effects can identify them.
+        if (trainerNum == TRAINER_POKEMON_SOUND_CORRUPTED_KYOGRE
+         || trainerNum == TRAINER_POKEMON_SOUND_CORRUPTED_GROUDON
+         || trainerNum == TRAINER_POKEMON_SOUND_CORRUPTED_RAYQUAZA
+         || trainerNum == TRAINER_POKEMON_SOUND_NECROZMA_LIGHT
+         || trainerNum == TRAINER_POKEMON_SOUND_NECROZMA_DARK
+         || trainerNum == TRAINER_POKEMON_SOUND_NECROZMA_BLACK
+         || trainerNum == TRAINER_POKEMON_SOUND_NECROZMA_WHITE
+         || trainerNum == TRAINER_POKEMON_SOUND_NECROZMA_FUSION
+         || trainerNum == TRAINER_POKEMON_SOUND_NECROZMA_CORRUPTED)
+        {
+            for (i = 0; i < gTrainers[trainerNum].partySize; i++)
+                SetMonData(&party[i], MON_DATA_IS_CORRUPTED, &isCorrupted);
         }
 
         gBattleTypeFlags |= gTrainers[trainerNum].doubleBattle;

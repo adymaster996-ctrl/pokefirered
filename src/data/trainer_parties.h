@@ -10942,3 +10942,31 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundGiratinaX[] = {
         .moves = {MOVE_PSYCHIC, MOVE_AERIAL_ACE, MOVE_CALM_MIND, MOVE_RECOVER},
     },
 };
+
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundWarlord[] = {
+    {
+        .iv = 200, .lvl = 48, .species = SPECIES_HOUNDOOM, .heldItem = ITEM_NONE,
+        .moves = {MOVE_FLAMETHROWER, MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_PROTECT},
+    },
+    {
+        .iv = 200, .lvl = 48, .species = SPECIES_SABLEYE, .heldItem = ITEM_NONE,
+        .moves = {MOVE_SHADOW_BALL, MOVE_FAKE_OUT, MOVE_CONFUSE_RAY, MOVE_RECOVER},
+    },
+    {
+        .iv = 200, .lvl = 49, .species = SPECIES_BANETTE, .heldItem = ITEM_NONE,
+        .moves = {MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_TAUNT, MOVE_RETURN},
+    },
+    {
+        .iv = 200, .lvl = 49, .species = SPECIES_DUSCLOPS, .heldItem = ITEM_NONE,
+        .moves = {MOVE_SHADOW_BALL, MOVE_CONFUSE_RAY, MOVE_PROTECT, MOVE_TOXIC},
+    },
+    {
+        .iv = 200, .lvl = 50, .species = SPECIES_ABSOL, .heldItem = ITEM_NONE,
+        .moves = {MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 200, .lvl = 52, .species = SPECIES_HOUNDOOM, .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FLAMETHROWER, MOVE_CRUNCH, MOVE_WILL_O_WISP, MOVE_PROTECT},
+    },
+};

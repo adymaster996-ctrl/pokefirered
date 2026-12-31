@@ -19,11 +19,12 @@ Eternatus, God of Matter, is already corrupted and leads Team Cosmic. The Antima
 
 When the player and the Gods attempt to close the Antimatter Rift, Necrozma appears as the ultimate corrupted threat. The boss sequence has six stages:
 
-1. **Mega Light Form and Mega Dark Form** — separate forms fought together in a double battle.
-2. **Mega Black Form**.
-3. **Mega White Form**.
-4. **Mega Black-and-White Combined Form**.
-5. **Corrupted Normal Form** — the final stage, after the five Mega-form stages.
+1. **Mega Light Form** — one half of the split-form double battle.
+2. **Mega Dark Form** — the other half, fought alongside Mega Light.
+3. **Mega Black Form**.
+4. **Mega White Form**.
+5. **Mega Black-and-White Combined Form**.
+6. **Corrupted Normal Form** — the final stage, after the five Mega-form stages.
 
 The six-stage sequence is a custom Pokémon Sound concept. These Mega forms are original fan-game forms, not official Pokémon forms. Each stage needs its own battle data, graphics, cries or sound handling, and transitions. The combined form must be treated as one opponent after the separate Light/Dark double battle.
 

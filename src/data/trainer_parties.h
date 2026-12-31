@@ -10988,8 +10988,10 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedEternat
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaLight[] = {
-    { .iv = 255, .lvl = 78, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SIGNAL_BEAM} },
-    { .iv = 255, .lvl = 78, .species = SPECIES_NECROZMA, .heldItem = ITEM_NONE, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_EXTREME_SPEED} },
+    // Mega Light: defensive setup role in the opening double battle.
+    { .iv = 255, .lvl = 84, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SIGNAL_BEAM} },
+    // Mega Dark: fast offensive partner for the same double battle.
+    { .iv = 255, .lvl = 84, .species = SPECIES_NECROZMA, .heldItem = ITEM_NONE, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_EXTREME_SPEED} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaDark[] = {
@@ -10997,7 +10999,8 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaDark[] =
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaFusion[] = {
-    { .iv = 255, .lvl = 82, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
+    // Combined Mega form: final stage after Mega Light and Mega Dark.
+    { .iv = 255, .lvl = 90, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaCorrupted[] = {

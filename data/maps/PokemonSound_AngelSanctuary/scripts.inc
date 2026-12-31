@@ -23,6 +23,7 @@ PokemonSound_AngelSanctuary_EventScript_AngelMissionWaiting::
 	end
 
 PokemonSound_AngelSanctuary_EventScript_AngelMissionComplete::
+	setflag FLAG_POKEMON_SOUND_ANGEL_MISSION_COMPLETE
 	msgbox PokemonSound_AngelSanctuary_Text_AngelComplete, MSGBOX_DEFAULT
 	release
 	end

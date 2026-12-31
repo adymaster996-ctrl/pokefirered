@@ -91,8 +91,100 @@ PokemonSound_FloatingIsland_EventScript_CorruptedRayquazaLost::
 PokemonSound_FloatingIsland_EventScript_CosmicForms::
 	setflag FLAG_POKEMON_SOUND_EVENT_3_NECROZMA_FORMS
 	msgbox PokemonSound_FloatingIsland_Text_CosmicForms, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaLight
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaLight::
+	trainerbattle_single TRAINER_POKEMON_SOUND_NECROZMA_LIGHT, PokemonSound_FloatingIsland_Text_NecrozmaLightIntro, PokemonSound_FloatingIsland_Text_NecrozmaLightDefeat, PokemonSound_FloatingIsland_EventScript_NecrozmaLightLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_NECROZMA_LIGHT_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaDark
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaLightLost::
+	setflag FLAG_POKEMON_SOUND_NECROZMA_LIGHT_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaDark
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaDark::
+	trainerbattle_single TRAINER_POKEMON_SOUND_NECROZMA_DARK, PokemonSound_FloatingIsland_Text_NecrozmaDarkIntro, PokemonSound_FloatingIsland_Text_NecrozmaDarkDefeat, PokemonSound_FloatingIsland_EventScript_NecrozmaDarkLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_NECROZMA_DARK_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaBlack
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaDarkLost::
+	setflag FLAG_POKEMON_SOUND_NECROZMA_DARK_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaBlack
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaBlack::
+	trainerbattle_single TRAINER_POKEMON_SOUND_NECROZMA_BLACK, PokemonSound_FloatingIsland_Text_NecrozmaBlackIntro, PokemonSound_FloatingIsland_Text_NecrozmaBlackDefeat, PokemonSound_FloatingIsland_EventScript_NecrozmaBlackLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_NECROZMA_BLACK_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaWhite
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaBlackLost::
+	setflag FLAG_POKEMON_SOUND_NECROZMA_BLACK_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaWhite
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaWhite::
+	trainerbattle_single TRAINER_POKEMON_SOUND_NECROZMA_WHITE, PokemonSound_FloatingIsland_Text_NecrozmaWhiteIntro, PokemonSound_FloatingIsland_Text_NecrozmaWhiteDefeat, PokemonSound_FloatingIsland_EventScript_NecrozmaWhiteLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_NECROZMA_WHITE_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaFusion
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaWhiteLost::
+	setflag FLAG_POKEMON_SOUND_NECROZMA_WHITE_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaFusion
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaFusion::
+	trainerbattle_single TRAINER_POKEMON_SOUND_NECROZMA_FUSION, PokemonSound_FloatingIsland_Text_NecrozmaFusionIntro, PokemonSound_FloatingIsland_Text_NecrozmaFusionDefeat, PokemonSound_FloatingIsland_EventScript_NecrozmaFusionLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_NECROZMA_FUSION_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaCorrupted
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaFusionLost::
+	setflag FLAG_POKEMON_SOUND_NECROZMA_FUSION_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaCorrupted
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaCorrupted::
+	trainerbattle_single TRAINER_POKEMON_SOUND_NECROZMA_CORRUPTED, PokemonSound_FloatingIsland_Text_NecrozmaCorruptedIntro, PokemonSound_FloatingIsland_Text_NecrozmaCorruptedDefeat, PokemonSound_FloatingIsland_EventScript_NecrozmaCorruptedLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_NECROZMA_CORRUPTED_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaComplete
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaCorruptedLost::
+	setflag FLAG_POKEMON_SOUND_NECROZMA_CORRUPTED_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_NecrozmaComplete
+
+PokemonSound_FloatingIsland_EventScript_NecrozmaComplete::
+	setflag FLAG_POKEMON_SOUND_EVENT_3_FINAL_COMPLETE
+	msgbox PokemonSound_FloatingIsland_Text_NecrozmaComplete, MSGBOX_DEFAULT
 	release
 	end
+
+PokemonSound_FloatingIsland_Text_NecrozmaLightIntro::
+	.string "NECROZMA Light FORM: The Antimatter Rift surges with power!$"
+PokemonSound_FloatingIsland_Text_NecrozmaLightDefeat::
+	.string "The Light form has been driven back!$"
+PokemonSound_FloatingIsland_Text_NecrozmaDarkIntro::
+	.string "NECROZMA Dark FORM: The Antimatter Rift surges with power!$"
+PokemonSound_FloatingIsland_Text_NecrozmaDarkDefeat::
+	.string "The Dark form has been driven back!$"
+PokemonSound_FloatingIsland_Text_NecrozmaBlackIntro::
+	.string "NECROZMA Black FORM: The Antimatter Rift surges with power!$"
+PokemonSound_FloatingIsland_Text_NecrozmaBlackDefeat::
+	.string "The Black form has been driven back!$"
+PokemonSound_FloatingIsland_Text_NecrozmaWhiteIntro::
+	.string "NECROZMA White FORM: The Antimatter Rift surges with power!$"
+PokemonSound_FloatingIsland_Text_NecrozmaWhiteDefeat::
+	.string "The White form has been driven back!$"
+PokemonSound_FloatingIsland_Text_NecrozmaFusionIntro::
+	.string "NECROZMA Black-and-White FORM: The Antimatter Rift surges with power!$"
+PokemonSound_FloatingIsland_Text_NecrozmaFusionDefeat::
+	.string "The Black-and-White form has been driven back!$"
+PokemonSound_FloatingIsland_Text_NecrozmaCorruptedIntro::
+	.string "NECROZMA Corrupted Normal FORM: The Antimatter Rift surges with power!$"
+PokemonSound_FloatingIsland_Text_NecrozmaCorruptedDefeat::
+	.string "The Corrupted Normal form has been driven back!$"
+PokemonSound_FloatingIsland_Text_NecrozmaComplete::
+	.string "The six forms of NECROZMA have been defeated. Arceus seals the Antimatter Rift, and the corruption across the islands begins to fade!$"
 
 PokemonSound_FloatingIsland_EventScript_CosmicFinal::
 	setflag FLAG_POKEMON_SOUND_EVENT_3_NECROZMA_CORRUPTED

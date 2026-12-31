@@ -87,6 +87,7 @@ PokemonSound_ChampionRoom_EventScript_Event2PlayerDefeated::
 	goto PokemonSound_ChampionRoom_EventScript_Event2Arceus
 
 PokemonSound_ChampionRoom_EventScript_Event2PlayerWon::
+	setflag FLAG_POKEMON_SOUND_EVENT_2_PLAYER_DEFEATED
 	msgbox PokemonSound_ChampionRoom_Text_Event2PlayerWon, MSGBOX_DEFAULT
 	goto PokemonSound_ChampionRoom_EventScript_Event2Arceus
 
@@ -127,4 +128,4 @@ PokemonSound_ChampionRoom_Text_GiratinaXDefeat::
 	.string "GIRATINA X: Your strength is meaningless against the rift!$"
 
 PokemonSound_ChampionRoom_Text_Event2PlayerWon::
-	.string "Even as Giratina X is pushed back, the rift surges and traps the battlefield. A brilliant light breaks through... ARCEUS has arrived!$"
+	.string "Your strongest attack strikes Giratina X, but the rift absorbs the impact. Giratina overwhelms you as a brilliant light breaks through... ARCEUS has arrived!$"

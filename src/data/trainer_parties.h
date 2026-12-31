@@ -5704,26 +5704,26 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderBlaine[] = {
     {
         .iv = 0,
         .lvl = 42,
-        .species = SPECIES_GEODUDE,
-        .moves = {MOVE_TACKLE, MOVE_DEFENSE_CURL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
+        .species = SPECIES_WHISMUR,
+        .moves = {MOVE_UPROAR, MOVE_HOWL, MOVE_SCREECH, MOVE_ASTONISH},
     },
     {
         .iv = 0,
         .lvl = 44,
-        .species = SPECIES_GRAVELER,
-        .moves = {MOVE_TACKLE, MOVE_DEFENSE_CURL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
+        .species = SPECIES_LOUDRED,
+        .moves = {MOVE_UPROAR, MOVE_STOMP, MOVE_SUPERSONIC, MOVE_SCREECH},
     },
     {
         .iv = 0,
         .lvl = 46,
-        .species = SPECIES_GOLEM,
-        .moves = {MOVE_ROCK_BLAST, MOVE_DEFENSE_CURL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
+        .species = SPECIES_WIGGLYTUFF,
+        .moves = {MOVE_SING, MOVE_BODY_SLAM, MOVE_METRONOME, MOVE_MOONLIGHT},
     },
     {
         .iv = 0,
         .lvl = 47,
-        .species = SPECIES_GOLEM,
-        .moves = {MOVE_ROCK_BLAST, MOVE_DEFENSE_CURL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
+        .species = SPECIES_EXPLOUD,
+        .moves = {MOVE_HYPER_VOICE, MOVE_STOMP, MOVE_BITE, MOVE_SCREECH},
     },
 };
 
@@ -5731,26 +5731,26 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderSabrina[] = {
     {
         .iv = 0,
         .lvl = 38,
-        .species = SPECIES_WHISMUR,
-        .moves = {MOVE_UPROAR, MOVE_HOWL, MOVE_SCREECH, MOVE_ASTONISH},
+        .species = SPECIES_ONIX,
+        .moves = {MOVE_ROCK_THROW, MOVE_ROCK_TOMB, MOVE_SANDSTORM, MOVE_BIND},
     },
     {
         .iv = 0,
         .lvl = 40,
-        .species = SPECIES_LOUDRED,
-        .moves = {MOVE_UPROAR, MOVE_STOMP, MOVE_SUPERSONIC, MOVE_SCREECH},
+        .species = SPECIES_KABUTOPS,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_SLASH, MOVE_SURF, MOVE_SWORDS_DANCE},
     },
     {
         .iv = 0,
         .lvl = 41,
-        .species = SPECIES_LOUDRED,
-        .moves = {MOVE_UPROAR, MOVE_STOMP, MOVE_BITE, MOVE_SCREECH},
+        .species = SPECIES_OMASTAR,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_SURF, MOVE_SPIKES, MOVE_PROTECT},
     },
     {
         .iv = 0,
         .lvl = 43,
-        .species = SPECIES_EXPLOUD,
-        .moves = {MOVE_HYPER_VOICE, MOVE_STOMP, MOVE_BITE, MOVE_SCREECH},
+        .species = SPECIES_GOLEM,
+        .moves = {MOVE_ROCK_BLAST, MOVE_DEFENSE_CURL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
     },
 };
 

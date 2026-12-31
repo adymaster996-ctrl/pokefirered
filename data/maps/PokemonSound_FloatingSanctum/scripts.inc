@@ -340,3 +340,32 @@ PokemonSound_FloatingSanctum_Text_SUICUNE::
 
 PokemonSound_FloatingSanctum_Text_SUICUNEGot::
 	.string "SUICUNE has joined your team!$"
+
+
+PokemonSound_FloatingSanctum_EventScript_ETERNATUS::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_ETERNATUS, MSGBOX_DEFAULT
+	playmoncry SPECIES_ETERNATUS, CRY_MODE_ENCOUNTER
+	waitmoncry
+	seteventmon SPECIES_ETERNATUS, 80
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_ETERNATUSCaught
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_ETERNATUSCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_ETERNATUS
+	msgbox PokemonSound_FloatingSanctum_Text_ETERNATUSCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_ETERNATUS::
+	.string "A terrible force gathers... ETERNATUS, the God of Matter, appears!$"
+
+PokemonSound_FloatingSanctum_Text_ETERNATUSCaught::
+	.string "ETERNATUS has joined your team!$"

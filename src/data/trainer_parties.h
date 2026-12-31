@@ -10918,7 +10918,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundGiratinaX[] = {
     {
-        .iv = 255, .lvl = 85, .species = SPECIES_GIRATINA, .heldItem = ITEM_SITRUS_BERRY,
+        .iv = 255, .lvl = 88, .species = SPECIES_GIRATINA, .heldItem = ITEM_DRAGON_FANG,
         .moves = {MOVE_SHADOW_BALL, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_CALM_MIND},
     },
 };

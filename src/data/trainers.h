@@ -7424,7 +7424,7 @@ const struct Trainer gTrainers[] = {
     },
     [TRAINER_POKEMON_SOUND_GIRATINA_X] = {
         .trainerClass = TRAINER_CLASS_CHAMPION,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_LEGENDARY,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_ELITE_FOUR,
         .trainerPic = TRAINER_PIC_CHAMPION_RIVAL,
         .trainerName = _("GIRATINA X"),
         .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE, ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},

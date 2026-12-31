@@ -133,10 +133,18 @@ PokemonSound_FloatingIsland_EventScript_WarBeginDemon::
 	end
 
 PokemonSound_FloatingIsland_EventScript_WarBetrayal::
+	trainerbattle_single TRAINER_POKEMON_SOUND_WARLORD, PokemonSound_FloatingIsland_Text_WarlordIntro, PokemonSound_FloatingIsland_Text_WarlordDefeat, PokemonSound_FloatingIsland_EventScript_WarWarlordLost, NO_MUSIC
+	goto PokemonSound_FloatingIsland_EventScript_WarWarlordWon
+
+PokemonSound_FloatingIsland_EventScript_WarWarlordLost::
 	setflag FLAG_POKEMON_SOUND_EVENT_1_BETRAYAL_REVEALED
 	msgbox PokemonSound_FloatingIsland_Text_WarBetrayal, MSGBOX_DEFAULT
-	release
-	end
+	goto PokemonSound_FloatingIsland_EventScript_WarGodsArrive
+
+PokemonSound_FloatingIsland_EventScript_WarWarlordWon::
+	setflag FLAG_POKEMON_SOUND_EVENT_1_BETRAYAL_REVEALED
+	msgbox PokemonSound_FloatingIsland_Text_WarBetrayal, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_WarGodsArrive
 
 PokemonSound_FloatingIsland_EventScript_WarGodsArrive::
 	setflag FLAG_POKEMON_SOUND_EVENT_1_DIVINE_INTERVENTION
@@ -176,3 +184,10 @@ PokemonSound_FloatingIsland_Text_WarFinale::
 PokemonSound_FloatingIsland_Text_WarAftermath::
 	.string "The Angel and Demon lands remain part of the world. Their people are rebuilding, and the war will not begin again.$"
 
+
+
+PokemonSound_FloatingIsland_Text_WarlordIntro::
+	.string "You have uncovered my plan. If I control the islands, both factions will answer to me!$"
+
+PokemonSound_FloatingIsland_Text_WarlordDefeat::
+	.string "This cannot be... my plan was flawless!$"

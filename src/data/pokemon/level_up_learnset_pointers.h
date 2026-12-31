@@ -423,4 +423,9 @@ const u16 *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_HALOLET] = sHaloletLevelUpLearnset,
     [SPECIES_SERAPHIN] = sSeraphinLevelUpLearnset,
     [SPECIES_AURALITH] = sAuralithLevelUpLearnset,
+    [SPECIES_ARCEUS] = sArceusLevelUpLearnset,
+    [SPECIES_DIALGA] = sDialgaLevelUpLearnset,
+    [SPECIES_PALKIA] = sPalkiaLevelUpLearnset,
+    [SPECIES_GIRATINA] = sGiratinaLevelUpLearnset,
+
 };

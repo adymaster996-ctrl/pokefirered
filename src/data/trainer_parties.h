@@ -10970,3 +10970,30 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundWarlord[] = {
         .moves = {MOVE_FLAMETHROWER, MOVE_CRUNCH, MOVE_WILL_O_WISP, MOVE_PROTECT},
     },
 };
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedKyogre[] = {
+    { .iv = 255, .lvl = 68, .species = SPECIES_KYOGRE, .heldItem = ITEM_MYSTIC_WATER, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_THUNDER, MOVE_CALM_MIND} },
+    { .iv = 255, .lvl = 66, .species = SPECIES_WAILORD, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_BODY_SLAM, MOVE_PROTECT} },
+    { .iv = 255, .lvl = 66, .species = SPECIES_MILOTIC, .heldItem = ITEM_SITRUS_BERRY, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC} },
+    { .iv = 255, .lvl = 67, .species = SPECIES_LANTURN, .heldItem = ITEM_NONE, .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_CONFUSE_RAY} },
+    { .iv = 255, .lvl = 67, .species = SPECIES_GYARADOS, .heldItem = ITEM_NONE, .moves = {MOVE_SURF, MOVE_EARTHQUAKE, MOVE_ICE_BEAM, MOVE_DRAGON_DANCE} },
+    { .iv = 255, .lvl = 70, .species = SPECIES_KYOGRE, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_THUNDER, MOVE_CALM_MIND} },
+};
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedGroudon[] = {
+    { .iv = 255, .lvl = 68, .species = SPECIES_GROUDON, .heldItem = ITEM_SOFT_SAND, .moves = {MOVE_EARTHQUAKE, MOVE_FIRE_BLAST, MOVE_SOLAR_BEAM, MOVE_SWORDS_DANCE} },
+    { .iv = 255, .lvl = 66, .species = SPECIES_CAMERUPT, .heldItem = ITEM_NONE, .moves = {MOVE_EARTHQUAKE, MOVE_FLAMETHROWER, MOVE_ROCK_SLIDE, MOVE_PROTECT} },
+    { .iv = 255, .lvl = 66, .species = SPECIES_TORKOAL, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_FLAMETHROWER, MOVE_BODY_SLAM, MOVE_PROTECT, MOVE_TOXIC} },
+    { .iv = 255, .lvl = 67, .species = SPECIES_AGGRON, .heldItem = ITEM_NONE, .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_IRON_TAIL, MOVE_PROTECT} },
+    { .iv = 255, .lvl = 67, .species = SPECIES_NINETALES, .heldItem = ITEM_NONE, .moves = {MOVE_FLAMETHROWER, MOVE_CONFUSE_RAY, MOVE_WILL_O_WISP, MOVE_PROTECT} },
+    { .iv = 255, .lvl = 70, .species = SPECIES_GROUDON, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_EARTHQUAKE, MOVE_FIRE_BLAST, MOVE_SOLAR_BEAM, MOVE_SWORDS_DANCE} },
+};
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedRayquaza[] = {
+    { .iv = 255, .lvl = 70, .species = SPECIES_RAYQUAZA, .heldItem = ITEM_DRAGON_FANG, .moves = {MOVE_DRAGON_CLAW, MOVE_FLY, MOVE_EXTREME_SPEED, MOVE_EARTHQUAKE} },
+    { .iv = 255, .lvl = 67, .species = SPECIES_SALAMENCE, .heldItem = ITEM_NONE, .moves = {MOVE_DRAGON_CLAW, MOVE_FLY, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE} },
+    { .iv = 255, .lvl = 67, .species = SPECIES_ALTARIA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_DRAGON_CLAW, MOVE_FLY, MOVE_EARTHQUAKE, MOVE_SING} },
+    { .iv = 255, .lvl = 68, .species = SPECIES_FLYGON, .heldItem = ITEM_NONE, .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_ROCK_SLIDE, MOVE_FLY} },
+    { .iv = 255, .lvl = 68, .species = SPECIES_DRAGONITE, .heldItem = ITEM_NONE, .moves = {MOVE_DRAGON_CLAW, MOVE_FLY, MOVE_THUNDERBOLT, MOVE_EARTHQUAKE} },
+    { .iv = 255, .lvl = 72, .species = SPECIES_RAYQUAZA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_DRAGON_CLAW, MOVE_FLY, MOVE_EXTREME_SPEED, MOVE_EARTHQUAKE} },
+};

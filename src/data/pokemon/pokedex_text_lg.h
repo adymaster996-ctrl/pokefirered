@@ -2709,3 +2709,13 @@ const u8 gDeoxysPokedexText[] = _(
     "cellular structure.");
 
 const u8 gDeoxysPokedexTextUnused[] = _("");
+
+
+const u8 gEternatusPokedexText[] = _(
+    "It absorbs energy from the world around it.\n"
+    "Ancient records call it the God of Matter.");
+const u8 gEternatusPokedexTextUnused[] = _("");
+const u8 gNecrozmaPokedexText[] = _(
+    "It gathers light to sustain itself.\n"
+    "Legends call it the God of Light.");
+const u8 gNecrozmaPokedexTextUnused[] = _("");

@@ -19,8 +19,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - God classification is distinct from Angel, Demon, and Cosmic.
 
 ## God roster and story
-- Core Gods: Arceus, Dialga, Palkia, Giratina, Eternatus.
-- Additional proposed God roster: Mew, Mewtwo, Ho-Oh, Lugia, Rayquaza, Kyogre, Groudon, Zygarde, Necrozma, Solgaleo, Lunala, Xerneas, Yveltal, Terapagos. These are original game classifications, not claims about official canon.
+- Core story Gods: Arceus (God of All Pokémon), Dialga (God of Time), Palkia (God of Space), Giratina (God of Antimatter), and Eternatus (God of Matter). Necrozma is the additional God of Light and the ultimate Event 3 boss. Kyogre, Groudon, and Rayquaza are also treated as Gods in the Event 3 corruption conflict. Keep other Legendary/Mythical encounter decisions separate from this story-God list.
 - Angel & Demon War: introduce Team Angel and Team Demon; player chooses a faction with story consequences and benefits.
   - Angel path: the player joins Team Angel and fights to protect the peaceful Pokemon world.
   - Demon path: the player initially joins Team Demon, later recognizes its goal of allowing demons to take over, and betrays the faction to try to stop it. The betrayal comes too late: the Demons are already winning.
@@ -45,7 +44,8 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 ## Implementation status
 - [x] Create isolated `pokemon-sound-development` branch.
 - [x] Add identifiers for 24 types in `include/constants/pokemon.h`.
-- [ ] Audit and update all type-name tables, palettes, icons, type charts, move data, battle calculations, AI, summaries, and Pokédex UI.\n- [x] Apply third-type effectiveness checks in the main battle type-calculation paths (`Cmd_typecalc`, `Cmd_typecalc2`, `CheckWonderGuardAndLevitate`, and `TypeCalc`); full type-chart data for the six new types and AI/UI integration remain pending.
+- [ ] Audit and update all type-name tables, palettes, icons, type charts, move data, battle calculations, AI, summaries, and Pokédex UI.
+- [x] Apply third-type effectiveness checks in the main battle type-calculation paths (`Cmd_typecalc`, `Cmd_typecalc2`, `CheckWonderGuardAndLevitate`, and `TypeCalc`); full type-chart data for the six new types and AI/UI integration remain pending.
 - [ ] Implement persistent third-type storage and migration-safe save handling.
 - [ ] Complete the curated approximately 160-Pokemon roster with valid species data, learnsets, evolutions/forms where needed, cries, front/back sprites, palettes, and Pokédex records. Do not claim a species is playable until all required data and graphics are present.
 - [ ] Add original Pokemon species representing each of the six new types; each needs a species entry, stats, abilities, moves, evolution data where applicable, cries, front/back sprites, palettes, and Pokédex text.
@@ -59,7 +59,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - [ ] Verify the complete offspring move/trait inheritance rules in-game.
 - [ ] Implement Mega Evolution data, forms, abilities, and battle flow.
 - [ ] Implement God roster, encounters, story events, maps, dialogue, and faction branches.
-- [ ] Replace the original FireRed Kanto/Sevii overworld with the connected Pokémon Sound island region defined in `docs/POKEMON_SOUND_ISLAND_REGION_MAP.md`; this includes eight towns, seven Gyms (Gym 4 Grass), a floating-island League, four Elite Four rooms each with a healing centre, and the Champion's Room.
+- [ ] Replace the original FireRed Kanto/Sevii overworld with the connected Pokémon Sound island region defined in `docs/POKEMON_SOUND_ISLAND_REGION_MAP.md`; this includes eight towns, eight Gyms (Fire, Water, Dragon, Grass, Fairy, Sound, Crystal, Cosmic), a floating-island League, four Elite Four rooms each with a healing centre, and the Champion's Room.
 - [ ] Implement the postgame Antimatter Realm expedition: capture Giratina and all other God Pokémon to close the rift between realms.
 - [ ] Build and test the ROM with the matching legally obtained FireRed Rev 1 base; distribute patch/source only, not a full ROM.
 

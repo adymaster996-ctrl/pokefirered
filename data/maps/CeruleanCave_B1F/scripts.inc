@@ -43,8 +43,13 @@ CeruleanCave_B1F_EventScript_Mewtwo::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, CeruleanCave_B1F_EventScript_DefeatedMewtwo
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, CeruleanCave_B1F_EventScript_RanFromMewtwo
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, CeruleanCave_B1F_EventScript_RanFromMewtwo
-	setflag FLAG_FOUGHT_MEWTWO
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, CeruleanCave_B1F_EventScript_CaughtMewtwo
 	release
+	end
+
+CeruleanCave_B1F_EventScript_CaughtMewtwo::
+	setflag FLAG_FOUGHT_MEWTWO
+	goto EventScript_RemoveStaticMon
 	end
 
 CeruleanCave_B1F_EventScript_DefeatedMewtwo::

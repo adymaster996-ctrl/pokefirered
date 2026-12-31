@@ -11016,7 +11016,9 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaWhite[] 
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaFusion[] = {
-    { .iv = 255, .lvl = 76, .species = SPECIES_GIRATINA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SHADOW_BALL, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_RECOVER} },
+    { .iv = 255, .lvl = 80, .species = SPECIES_DEOXYS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
+    { .iv = 255, .lvl = 78, .species = SPECIES_GIRATINA, .heldItem = ITEM_NONE, .moves = {MOVE_SHADOW_BALL, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_RECOVER} },
+    { .iv = 255, .lvl = 78, .species = SPECIES_AURALITH, .heldItem = ITEM_NONE, .moves = {MOVE_PSYCHIC, MOVE_AERIAL_ACE, MOVE_CALM_MIND, MOVE_RECOVER} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaCorrupted[] = {

@@ -1798,6 +1798,8 @@ static u8 GetPokemonSoundStarterThirdType(u16 species)
     case SPECIES_HOUNDOUR:
     case SPECIES_HOUNDOOM:
         return TYPE_DEMON;
+    case SPECIES_SABLEYE:
+        return TYPE_DEMON;
     case SPECIES_TOGEPI:
     case SPECIES_TOGETIC:
         return TYPE_ANGEL;

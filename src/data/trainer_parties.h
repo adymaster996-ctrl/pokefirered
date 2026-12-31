@@ -10918,28 +10918,8 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundGiratinaX[] = {
     {
-        .iv = 255, .lvl = 72, .species = SPECIES_GIRATINA, .heldItem = ITEM_SITRUS_BERRY,
+        .iv = 255, .lvl = 85, .species = SPECIES_GIRATINA, .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_SHADOW_BALL, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_CALM_MIND},
-    },
-    {
-        .iv = 255, .lvl = 70, .species = SPECIES_DIALGA, .heldItem = ITEM_NONE,
-        .moves = {MOVE_DRAGON_CLAW, MOVE_IRON_TAIL, MOVE_THUNDERBOLT, MOVE_PROTECT},
-    },
-    {
-        .iv = 255, .lvl = 70, .species = SPECIES_PALKIA, .heldItem = ITEM_NONE,
-        .moves = {MOVE_SURF, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_EARTHQUAKE},
-    },
-    {
-        .iv = 255, .lvl = 71, .species = SPECIES_ARCEUS, .heldItem = ITEM_NONE,
-        .moves = {MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_RECOVER},
-    },
-    {
-        .iv = 255, .lvl = 70, .species = SPECIES_ETERNATUS, .heldItem = ITEM_NONE,
-        .moves = {MOVE_SLUDGE_BOMB, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_EARTHQUAKE},
-    },
-    {
-        .iv = 255, .lvl = 75, .species = SPECIES_AURALITH, .heldItem = ITEM_SITRUS_BERRY,
-        .moves = {MOVE_PSYCHIC, MOVE_AERIAL_ACE, MOVE_CALM_MIND, MOVE_RECOVER},
     },
 };
 

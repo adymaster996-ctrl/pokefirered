@@ -244,6 +244,9 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
     // temporarily corrupted. 35% of encounters gain a Cosmic third
     // type, which changes their battle matchups and remains on a captured
     // Pokémon. Defeated wild Pokémon are not saved, so the corruption ends.
+    // Corrupted visual variants use the shared purple eye mist plus the
+    // matching third-type accents described in docs/pokemon_sound_corruption_visuals.md.
+    // Sprite overlays and type-specific graphics still need asset integration.
     if (FlagGet(FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN) && (Random() % 100) < 35)
     {
         corruptionType = TYPE_COSMIC;

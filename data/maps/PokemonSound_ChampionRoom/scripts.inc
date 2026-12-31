@@ -28,7 +28,9 @@ PokemonSound_ChampionRoom_EventScript_AfterBattle::
 PokemonSound_ChampionRoom_EventScript_Defeated::
 	setflag FLAG_DEFEATED_CHAMP
 	setflag FLAG_SYS_GAME_CLEAR
+	setflag FLAG_POKEMON_SOUND_EVENT_2_STARTED
 	msgbox PokemonSound_ChampionRoom_Text_After, MSGBOX_DEFAULT
+	msgbox PokemonSound_ChampionRoom_Text_Event2Begins, MSGBOX_DEFAULT
 	release
 	end
 
@@ -43,3 +45,10 @@ PokemonSound_ChampionRoom_Text_Defeat::
 
 PokemonSound_ChampionRoom_Text_After::
 	.string "Congratulations! You are the new Champion!$"
+
+
+PokemonSound_ChampionRoom_Text_Event2Begins::
+	.string "But the celebration is cut short...\p"
+	.string "The sky twists as a strange rift tears open above the League.\p"
+	.string "A Pokémon emerges from the distortion... GIRATINA, in its Altered Forme!\p"
+	.string "The Fall of the Gods has begun!$"

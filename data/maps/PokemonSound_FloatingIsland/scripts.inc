@@ -157,10 +157,10 @@ PokemonSound_FloatingIsland_Text_CosmicRift::
 	.string "The power gathered from the God Pokémon reveals the path to the Antimatter Rift. The rift is unstable, and Necrozma waits within it. Defeat corrupted ordinary Pokémon to restore them, but the five corrupted Gods cannot be restored this way.$"
 
 PokemonSound_FloatingIsland_Text_CosmicForms::
-	.string "Necrozma emerges as the God of Light, twisted by corruption. Its six forms await: Mega Light and Mega Dark together, Mega Black, Mega White, the combined Mega Black-and-White form, and Corrupted Normal Necrozma. The final confrontation begins!$"
+	.string "NECROZMA, the God of Light, emerges corrupted. It splits into MEGA LIGHT and MEGA DARK, which attack together. After they fall, both halves reunite as the single COMBINED MEGA FORM. The final confrontation begins!$"
 
 PokemonSound_FloatingIsland_Text_CosmicFinal::
-	.string "The light of Necrozma is consumed by the rift. The corruption spreads through the battlefield, and the final form is revealed: Corrupted Normal Necrozma. The fate of the islands rests on the Gods and the player.$"
+	.string "The light of NECROZMA is consumed by the rift. Its MEGA LIGHT and MEGA DARK forms have merged into the COMBINED MEGA FORM. The fate of the islands rests on the Gods and the player.$"
 
 PokemonSound_FloatingIsland_Text_CosmicAftermath::
 	.string "The Cosmic Collapse is over. The Antimatter Rift is sealed, and the islands begin to recover. The God Pokémon's power has restored balance to the world.$"

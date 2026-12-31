@@ -8,7 +8,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - Keep the build lightweight and preserve original FireRed save data compatibility only where explicitly validated.
 
 ## Pokemon and types
-- Include all 1,025 Pokemon species from Generations I-IX, plus applicable regional/alternate forms.
+- Target a curated roster of approximately 160 Pokemon, not the full 1,025-species national roster. Prioritize the user's selected existing species, the five story Gods, and the approved original Pokemon; do not expand the roster just to reach the national-dex count.
 - 24 battle types: the 18 official types (Normal, Fire, Water, Electric, Grass, Ice, Fighting, Poison, Ground, Flying, Psychic, Bug, Rock, Ghost, Dragon, Dark, Steel, Fairy) and Sound, Cosmic, Crystal, Demon, Angel, God.
 - Every Pokemon has base, secondary, and third type slots.
 - Ordinary Pokemon: the first 15% roll determines whether the Pokemon receives a third type; if it succeeds, a selection roll chooses one of Sound, Cosmic, Crystal, Demon, Angel, or God for that third slot. This replaces the earlier reversed description. The exact second-roll probability/selection implementation must be verified against the user's intended rule before coding.
@@ -47,7 +47,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - [x] Add identifiers for 24 types in `include/constants/pokemon.h`.
 - [ ] Audit and update all type-name tables, palettes, icons, type charts, move data, battle calculations, AI, summaries, and Pokédex UI.\n- [x] Apply third-type effectiveness checks in the main battle type-calculation paths (`Cmd_typecalc`, `Cmd_typecalc2`, `CheckWonderGuardAndLevitate`, and `TypeCalc`); full type-chart data for the six new types and AI/UI integration remain pending.
 - [ ] Implement persistent third-type storage and migration-safe save handling.
-- [ ] Expand species constants/data, learnsets, evolutions, forms, cries, front/back sprites, palettes, and Pokédex records to all 1,025 existing species.
+- [ ] Complete the curated approximately 160-Pokemon roster with valid species data, learnsets, evolutions/forms where needed, cries, front/back sprites, palettes, and Pokédex records. Do not claim a species is playable until all required data and graphics are present.
 - [ ] Add original Pokemon species representing each of the six new types; each needs a species entry, stats, abilities, moves, evolution data where applicable, cries, front/back sprites, palettes, and Pokédex text.
 - [ ] Add selected new-type variants to existing Pokemon. Per-species decisions may add a new type in an available slot or replace an existing type when deliberately specified; never change every Pokemon of an official type globally.
 - [x] Assign fixed third types to all three starter evolution lines (Bulbasaur=Sound, Charmander=Cosmic, Squirtle=Crystal).
@@ -136,3 +136,18 @@ These are proposed assignments for the Pokemon Sound version only. Existing offi
 ## Cave lighting
 - Rock Tunnel (1F and B1F) is fully lit by default and does not require Flash. The map metadata sets `requires_flash` to false on both floors.
 - Other caves should retain their existing lighting unless separately changed; do not remove Flash requirements globally without checking each map.
+
+
+## Current remaining development scope
+
+Only these eight workstreams are active for the remaining Pokémon Sound development:
+1. Champion's custom team.
+2. All four Elite Four battles and teams.
+3. Custom teams for all eight Gym Leaders.
+4. Actual custom island maps and layouts, including the Main, Floating, Angel, and Demon islands.
+5. New Pokemon sprites and cries for approved original Pokemon and required story forms.
+6. Ten Master Ball pickups.
+7. Legendary encounter locations, including every required story God being obtainable.
+8. Events 1, 2, and 3, including their required story battles, flags, encounters, and persistent world changes.
+
+Do not restart work on unrelated features from earlier planning. Existing work must still be audited and tested in-game; documentation or encounter-table entries alone do not count as completed gameplay.

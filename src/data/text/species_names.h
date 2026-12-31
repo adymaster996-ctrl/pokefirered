@@ -422,4 +422,9 @@ const u8 gSpeciesNames[][POKEMON_NAME_LENGTH + 1] = {
     [SPECIES_HALOLET] = _("HALOLET"),
     [SPECIES_SERAPHIN] = _("SERAPHIN"),
     [SPECIES_AURALITH] = _("AURALITH"),
+    [SPECIES_ARCEUS] = _("ARCEUS"),
+    [SPECIES_DIALGA] = _("DIALGA"),
+    [SPECIES_PALKIA] = _("PALKIA"),
+    [SPECIES_GIRATINA] = _("GIRATINA"),
+
 };

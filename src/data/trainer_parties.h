@@ -10999,12 +10999,11 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedRayquaz
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaLight[] = {
-    { .iv = 255, .lvl = 72, .species = SPECIES_DEOXYS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SIGNAL_BEAM} },
-    { .iv = 255, .lvl = 72, .species = SPECIES_ABSOL, .heldItem = ITEM_NONE, .moves = {MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE} },
+    { .iv = 255, .lvl = 78, .species = SPECIES_DEOXYS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SIGNAL_BEAM} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaDark[] = {
-    { .iv = 255, .lvl = 72, .species = SPECIES_ABSOL, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE} },
+    { .iv = 255, .lvl = 78, .species = SPECIES_DEOXYS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_EXTREME_SPEED} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaBlack[] = {
@@ -11016,9 +11015,7 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaWhite[] 
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaFusion[] = {
-    { .iv = 255, .lvl = 80, .species = SPECIES_DEOXYS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
-    { .iv = 255, .lvl = 78, .species = SPECIES_GIRATINA, .heldItem = ITEM_NONE, .moves = {MOVE_SHADOW_BALL, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_RECOVER} },
-    { .iv = 255, .lvl = 78, .species = SPECIES_AURALITH, .heldItem = ITEM_NONE, .moves = {MOVE_PSYCHIC, MOVE_AERIAL_ACE, MOVE_CALM_MIND, MOVE_RECOVER} },
+    { .iv = 255, .lvl = 82, .species = SPECIES_DEOXYS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaCorrupted[] = {

@@ -202,3 +202,56 @@ PokemonSound_FloatingSanctum_Text_GIRATINA::
 PokemonSound_FloatingSanctum_Text_GIRATINACaught::
 	.string "GIRATINA has joined your team!$"
 
+
+PokemonSound_FloatingSanctum_EventScript_MEW::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_MEW, MSGBOX_DEFAULT
+	seteventmon SPECIES_MEW, 50
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_MEWCaught
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_MEWCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_MEW
+	msgbox PokemonSound_FloatingSanctum_Text_MEWCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_MEW::
+	.string "A mythical presence appears... MEW!$"
+
+PokemonSound_FloatingSanctum_Text_MEWCaught::
+	.string "MEW has joined your team!$"
+
+PokemonSound_FloatingSanctum_EventScript_CELEBI::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_CELEBI, MSGBOX_DEFAULT
+	seteventmon SPECIES_CELEBI, 50
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_CELEBICaught
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_CELEBICaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_CELEBI
+	msgbox PokemonSound_FloatingSanctum_Text_CELEBICaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_CELEBI::
+	.string "A mythical presence appears... CELEBI!$"
+
+PokemonSound_FloatingSanctum_Text_CELEBICaught::
+	.string "CELEBI has joined your team!$"
+

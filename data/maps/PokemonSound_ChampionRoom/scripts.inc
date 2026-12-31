@@ -125,7 +125,7 @@ PokemonSound_ChampionRoom_Text_GiratinaXIntro::
 	.string "GIRATINA X: The Gods have fallen. Now face my power!$"
 
 PokemonSound_ChampionRoom_Text_GiratinaXDefeat::
-	.string "GIRATINA X: Your strength is meaningless against the rift!$"
+	.string "GIRATINA X: You have struck me, but the rift still feeds my power!$"
 
 PokemonSound_ChampionRoom_Text_Event2PlayerWon::
 	.string "Your strongest attack strikes Giratina X, but the rift absorbs the impact. Giratina overwhelms you as a brilliant light breaks through... ARCEUS has arrived!$"

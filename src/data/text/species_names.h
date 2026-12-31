@@ -426,5 +426,7 @@ const u8 gSpeciesNames[][POKEMON_NAME_LENGTH + 1] = {
     [SPECIES_DIALGA] = _("DIALGA"),
     [SPECIES_PALKIA] = _("PALKIA"),
     [SPECIES_GIRATINA] = _("GIRATINA"),
+    [SPECIES_ETERNATUS] = _("ETERNATUS"),
+    [SPECIES_NECROZMA] = _("NECROZMA"),
 
 };

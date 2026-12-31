@@ -227,6 +227,7 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
 {
     u32 personality;
     u8 corruptionType;
+    u8 isCorrupted;
     s8 chamber;
     ZeroEnemyPartyMons();
     if (species != SPECIES_UNOWN)
@@ -247,7 +248,8 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
     {
         corruptionType = TYPE_COSMIC;
         SetMonData(&gEnemyParty[0], MON_DATA_THIRD_TYPE, &corruptionType);
-        SetMonData(&gEnemyParty[0], MON_DATA_IS_CORRUPTED, &(u8){TRUE});
+        isCorrupted = TRUE;
+        SetMonData(&gEnemyParty[0], MON_DATA_IS_CORRUPTED, &isCorrupted);
     }
 }
 

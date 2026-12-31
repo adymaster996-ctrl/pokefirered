@@ -6281,9 +6281,9 @@ static const struct TrainerMonItemCustomMoves sParty_ChampionFirstSquirtle[] = {
     {
         .iv = 255,
         .lvl = 60,
-        .species = SPECIES_PIDGEOT,
+        .species = SPECIES_SONOWL,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_DOUBLE_EDGE},
+        .moves = {MOVE_AERIAL_ACE, MOVE_UPROAR, MOVE_STEEL_WING, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 255,
@@ -6326,9 +6326,9 @@ static const struct TrainerMonItemCustomMoves sParty_ChampionFirstBulbasaur[] = 
     {
         .iv = 255,
         .lvl = 60,
-        .species = SPECIES_PIDGEOT,
+        .species = SPECIES_SONOWL,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_DOUBLE_EDGE},
+        .moves = {MOVE_AERIAL_ACE, MOVE_UPROAR, MOVE_STEEL_WING, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 255,
@@ -6371,9 +6371,9 @@ static const struct TrainerMonItemCustomMoves sParty_ChampionFirstCharmander[] =
     {
         .iv = 255,
         .lvl = 60,
-        .species = SPECIES_PIDGEOT,
+        .species = SPECIES_SONOWL,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_DOUBLE_EDGE},
+        .moves = {MOVE_AERIAL_ACE, MOVE_UPROAR, MOVE_STEEL_WING, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 255,

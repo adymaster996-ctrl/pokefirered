@@ -30,4 +30,10 @@ When a corrupted Pokémon has a Pokémon Sound third type, add the corresponding
 
 ## Current implementation status
 
-The Event 3 wild encounter code currently assigns a Cosmic third type to 35% of wild encounters while the Antimatter Rift is open. The eye mist and the type-specific art described above are a specification; sprite overlays and variant graphics still need to be produced and connected to the GBA sprite/palette tables. This document does not claim those graphics are already in the ROM.
+- A persistent corruption bit is stored separately from the third type in the Pokémon's existing filler data.
+- While the Antimatter Rift is open, 35% of ordinary wild encounters receive both the Cosmic third type and the corruption marker.
+- Houndoom, Banette, Dusclops, Sableye, and Absol are marked permanently corrupted when created.
+- The eye mist and type-specific art described above remain a specification. Sprite overlays and variant graphics still need to be produced and connected to the GBA sprite/palette tables.
+- Eternatus and Necrozma still need real species data and sprite assets; their existing boss scaffolding does not make them complete species.
+
+This document does not claim the eye-mist graphics are already in the ROM.

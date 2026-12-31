@@ -369,3 +369,32 @@ PokemonSound_FloatingSanctum_Text_ETERNATUS::
 
 PokemonSound_FloatingSanctum_Text_ETERNATUSCaught::
 	.string "ETERNATUS has joined your team!$"
+
+
+PokemonSound_FloatingSanctum_EventScript_NECROZMA::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_NECROZMA, MSGBOX_DEFAULT
+	playmoncry SPECIES_NECROZMA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	seteventmon SPECIES_NECROZMA, 80
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_NECROZMACaught
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_NECROZMACaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_NECROZMA
+	msgbox PokemonSound_FloatingSanctum_Text_NECROZMACaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_NECROZMA::
+	.string "The light fractures into darkness... NECROZMA, the God of Light, appears!$"
+
+PokemonSound_FloatingSanctum_Text_NECROZMACaught::
+	.string "NECROZMA has joined your team!$"

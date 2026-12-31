@@ -316,6 +316,43 @@ bool8 IsBattleSEPlaying(u8 battlerId)
     }
 }
 
+// Pokémon Sound: give corrupted battlers a visible corruption/type palette.
+static void ApplyPokemonSoundCorruptionPalette(struct Pokemon *mon, u16 paletteOffset)
+{
+    u8 thirdType;
+
+    if (GetMonData(mon, MON_DATA_IS_CORRUPTED) == FALSE)
+        return;
+
+    // The violet base tint is the visual corruption marker.
+    BlendPalette(paletteOffset, 16, 6, RGB(20, 0, 24));
+
+    // A second, lighter tint distinguishes the Pokémon's added type.
+    thirdType = GetMonData(mon, MON_DATA_THIRD_TYPE);
+    switch (thirdType)
+    {
+    case TYPE_SOUND:
+        BlendPalette(paletteOffset, 16, 3, RGB(0, 20, 24));
+        break;
+    case TYPE_COSMIC:
+        BlendPalette(paletteOffset, 16, 3, RGB(12, 0, 28));
+        break;
+    case TYPE_CRYSTAL:
+        BlendPalette(paletteOffset, 16, 3, RGB(0, 22, 28));
+        break;
+    case TYPE_DEMON:
+        BlendPalette(paletteOffset, 16, 3, RGB(28, 0, 0));
+        break;
+    case TYPE_ANGEL:
+        BlendPalette(paletteOffset, 16, 3, RGB(28, 24, 8));
+        break;
+    case TYPE_GOD:
+        BlendPalette(paletteOffset, 16, 3, RGB(24, 20, 28));
+        break;
+    }
+    CpuCopy32(&gPlttBufferFaded[paletteOffset], &gPlttBufferUnfaded[paletteOffset], PLTT_SIZE_4BPP);
+}
+
 void BattleLoadOpponentMonSpriteGfx(struct Pokemon *mon, u8 battlerId)
 {
     u32 monsPersonality, currentPersonality, otId;
@@ -362,6 +399,10 @@ void BattleLoadOpponentMonSpriteGfx(struct Pokemon *mon, u8 battlerId)
     {
         BlendPalette(paletteOffset, 16, 6, RGB_WHITE);
         CpuCopy32(&gPlttBufferFaded[paletteOffset], &gPlttBufferUnfaded[paletteOffset], PLTT_SIZE_4BPP);
+    }
+    else
+    {
+        ApplyPokemonSoundCorruptionPalette(mon, paletteOffset);
     }
 }
 
@@ -416,6 +457,10 @@ void BattleLoadPlayerMonSpriteGfx(struct Pokemon *mon, u8 battlerId)
     {
         BlendPalette(paletteOffset, 16, 6, RGB_WHITE);
         CpuCopy32(&gPlttBufferFaded[paletteOffset], &gPlttBufferUnfaded[paletteOffset], PLTT_SIZE_4BPP);
+    }
+    else
+    {
+        ApplyPokemonSoundCorruptionPalette(mon, paletteOffset);
     }
 }
 

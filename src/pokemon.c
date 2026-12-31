@@ -1758,12 +1758,16 @@ void CreateMon(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 hasFix
     u8 isCorrupted = FALSE;
     ZeroMonData(mon);
     CreateBoxMon(&mon->box, species, level, fixedIV, hasFixedPersonality, fixedPersonality, otIdType, fixedOtId);
-    // These five Pokémon are permanently corrupted in Pokémon Sound.
+    // These Pokémon are permanently corrupted in Pokémon Sound.
+    // Eternatus and Necrozma will be added when their species data is integrated.
     if (species == SPECIES_HOUNDOOM
      || species == SPECIES_BANETTE
      || species == SPECIES_DUSCLOPS
      || species == SPECIES_SABLEYE
-     || species == SPECIES_ABSOL)
+     || species == SPECIES_ABSOL
+     || species == SPECIES_KYOGRE
+     || species == SPECIES_GROUDON
+     || species == SPECIES_RAYQUAZA)
     {
         isCorrupted = TRUE;
         SetMonData(mon, MON_DATA_IS_CORRUPTED, &isCorrupted);

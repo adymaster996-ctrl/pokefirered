@@ -244,7 +244,7 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
     // temporarily corrupted. A quarter of encounters gain a Cosmic third
     // type, which changes their battle matchups and remains on a captured
     // Pokémon. Defeated wild Pokémon are not saved, so the corruption ends.
-    if (FlagGet(FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN) && (Random() % 100) < 25)
+    if (FlagGet(FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN) && (Random() % 100) < 35)
     {
         corruptionType = TYPE_COSMIC;
         SetMonData(&gEnemyParty[0], MON_DATA_THIRD_TYPE, &corruptionType);

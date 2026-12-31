@@ -34,9 +34,9 @@ When a corrupted Pokémon has a Pokémon Sound third type, add the corresponding
 - While the Antimatter Rift is open, 35% of ordinary wild encounters receive both the Cosmic third type and the corruption marker.
 - Houndoom, Banette, Dusclops, Sableye, Absol, Kyogre, Groudon, and Rayquaza are marked permanently corrupted when created.
 - The Pokémon summary screen displays a CORRUPTED label for Pokémon carrying the marker.
-- Battle front and back sprites now receive a violet corruption palette tint; when a third type is present, a second type-colour tint is layered over it (Sound teal, Cosmic indigo, Crystal cyan, Demon red, Angel gold, God pale gold-white). This is a palette effect, not a custom sprite redraw.
+- Battle sprite corruption visuals are NOT implemented yet. The intended treatment is a violet tint plus a third-type accent (Sound teal, Cosmic indigo, Crystal cyan, Demon red, Angel gold, God pale gold-white).
 - All ten planned Master Balls now have hidden-item placements across the Floating Sanctum, Floating Island, Angel Island, and Demon Island.
-- The purple eye mist is not yet drawn over the eyes, and the type-specific crystal/wave/feather/energy details are not custom sprite art. Sprite overlays and variant graphics still need to be produced and connected to the GBA sprite/palette tables.
+- The purple eye mist is not yet drawn over the eyes. Type-specific crystal/wave/feather/energy details are not custom sprite art. Sprite overlays and variant graphics still need to be produced and connected to the GBA sprite/palette tables.
 - Eternatus and Necrozma still need real species data and sprite assets; their existing boss scaffolding does not make them complete species.
 
 This document does not claim the eye-mist graphics or custom type-specific sprite details are already in the ROM.

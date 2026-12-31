@@ -1,5 +1,6 @@
 name: Pokemon Sound FireRed build
 # Build workflow remains enabled for the development branch.
+# Build validates the expanded species roster and custom encounter scripts.
 
 on:
   push:

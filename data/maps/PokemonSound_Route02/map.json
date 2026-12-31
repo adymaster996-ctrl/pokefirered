@@ -47,5 +47,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 17,
+      "y": 22,
+      "elevation": 3,
+      "item": "ITEM_GREAT_BALL",
+      "flag": "FLAG_POKEMON_SOUND_ROUTE_02_ITEM_FOUND",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

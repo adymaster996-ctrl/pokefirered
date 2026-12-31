@@ -78,10 +78,17 @@ PokemonSound_ChampionRoom_EventScript_Event2GiratinaX::
 	end
 
 PokemonSound_ChampionRoom_EventScript_Event2PlayerChallenge::
-	msgbox PokemonSound_ChampionRoom_Text_Event2PlayerChallenge, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_POKEMON_SOUND_GIRATINA_X, PokemonSound_ChampionRoom_Text_GiratinaXIntro, PokemonSound_ChampionRoom_Text_GiratinaXDefeat, PokemonSound_ChampionRoom_EventScript_Event2PlayerDefeated, NO_MUSIC
+	goto PokemonSound_ChampionRoom_EventScript_Event2PlayerWon
+
+PokemonSound_ChampionRoom_EventScript_Event2PlayerDefeated::
 	setflag FLAG_POKEMON_SOUND_EVENT_2_PLAYER_DEFEATED
-	release
-	end
+	msgbox PokemonSound_ChampionRoom_Text_Event2PlayerChallenge, MSGBOX_DEFAULT
+	goto PokemonSound_ChampionRoom_EventScript_Event2Arceus
+
+PokemonSound_ChampionRoom_EventScript_Event2PlayerWon::
+	msgbox PokemonSound_ChampionRoom_Text_Event2PlayerWon, MSGBOX_DEFAULT
+	goto PokemonSound_ChampionRoom_EventScript_Event2Arceus
 
 PokemonSound_ChampionRoom_EventScript_Event2Arceus::
 	setflag FLAG_POKEMON_SOUND_EVENT_2_ARCEUS_RESCUE
@@ -111,3 +118,13 @@ PokemonSound_ChampionRoom_Text_Event2Arceus::
 
 PokemonSound_ChampionRoom_Text_Event2Aftermath::
 	.string "The Fall of the Gods has ended. Arceus watches over the restored League, and Giratina is free. The Champion's reign is over.$"
+
+
+PokemonSound_ChampionRoom_Text_GiratinaXIntro::
+	.string "GIRATINA X: The Gods have fallen. Now face my power!$"
+
+PokemonSound_ChampionRoom_Text_GiratinaXDefeat::
+	.string "GIRATINA X: Your strength is meaningless against the rift!$"
+
+PokemonSound_ChampionRoom_Text_Event2PlayerWon::
+	.string "Even as Giratina X is pushed back, the rift surges and traps the battlefield. A brilliant light breaks through... ARCEUS has arrived!$"

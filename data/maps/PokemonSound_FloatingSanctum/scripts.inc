@@ -53,7 +53,7 @@ PokemonSound_FloatingSanctum_EventScript_RayquazaAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_RayquazaAlreadyCaught::
-	.string "Rayquaza is already safely in your party!$"
+	.string "Rayquaza has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_LATIOS::
 	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_LATIOS, PokemonSound_FloatingSanctum_EventScript_LATIOSAlreadyCaught
@@ -76,7 +76,7 @@ PokemonSound_FloatingSanctum_EventScript_LATIOSAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_LATIOSAlreadyCaught::
-	.string "LATIOS is already safely in your party!$"
+	.string "LATIOS has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_LATIOSCaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_LATIOS
@@ -111,7 +111,7 @@ PokemonSound_FloatingSanctum_EventScript_JIRACHIAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_JIRACHIAlreadyCaught::
-	.string "JIRACHI is already safely in your party!$"
+	.string "JIRACHI has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_JIRACHICaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_JIRACHI
@@ -146,7 +146,7 @@ PokemonSound_FloatingSanctum_EventScript_ARCEUSAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_ARCEUSAlreadyCaught::
-	.string "ARCEUS is already safely in your party!$"
+	.string "ARCEUS has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_ARCEUSCaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_ARCEUS
@@ -181,7 +181,7 @@ PokemonSound_FloatingSanctum_EventScript_DIALGAAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_DIALGAAlreadyCaught::
-	.string "DIALGA is already safely in your party!$"
+	.string "DIALGA has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_DIALGACaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_DIALGA
@@ -216,7 +216,7 @@ PokemonSound_FloatingSanctum_EventScript_PALKIAAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_PALKIAAlreadyCaught::
-	.string "PALKIA is already safely in your party!$"
+	.string "PALKIA has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_PALKIACaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_PALKIA
@@ -251,7 +251,7 @@ PokemonSound_FloatingSanctum_EventScript_GIRATINAAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_GIRATINAAlreadyCaught::
-	.string "GIRATINA is already safely in your party!$"
+	.string "GIRATINA has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_GIRATINACaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_GIRATINA
@@ -287,7 +287,7 @@ PokemonSound_FloatingSanctum_EventScript_MEWAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_MEWAlreadyCaught::
-	.string "MEW is already safely in your party!$"
+	.string "MEW has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_MEWCaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_MEW
@@ -322,7 +322,7 @@ PokemonSound_FloatingSanctum_EventScript_CELEBIAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_CELEBIAlreadyCaught::
-	.string "CELEBI is already safely in your party!$"
+	.string "CELEBI has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_CELEBICaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_CELEBI
@@ -361,7 +361,7 @@ PokemonSound_FloatingSanctum_EventScript_RAIKOUAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_RAIKOUAlreadyCaught::
-	.string "RAIKOU is already safely in your party!$"
+	.string "RAIKOU has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_RAIKOUGot::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_RAIKOU
@@ -398,7 +398,7 @@ PokemonSound_FloatingSanctum_EventScript_ENTEIAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_ENTEIAlreadyCaught::
-	.string "ENTEI is already safely in your party!$"
+	.string "ENTEI has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_ENTEIGot::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_ENTEI
@@ -435,7 +435,7 @@ PokemonSound_FloatingSanctum_EventScript_SUICUNEAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_SUICUNEAlreadyCaught::
-	.string "SUICUNE is already safely in your party!$"
+	.string "SUICUNE has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_SUICUNEGot::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_SUICUNE
@@ -473,7 +473,7 @@ PokemonSound_FloatingSanctum_EventScript_ETERNATUSAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_ETERNATUSAlreadyCaught::
-	.string "ETERNATUS is already safely in your party!$"
+	.string "ETERNATUS has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_ETERNATUSCaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_ETERNATUS
@@ -511,7 +511,7 @@ PokemonSound_FloatingSanctum_EventScript_NECROZMAAlreadyCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_NECROZMAAlreadyCaught::
-	.string "NECROZMA is already safely in your party!$"
+	.string "NECROZMA has already been captured!$"
 
 PokemonSound_FloatingSanctum_EventScript_NECROZMACaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_NECROZMA

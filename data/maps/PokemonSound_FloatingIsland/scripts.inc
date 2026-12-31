@@ -53,6 +53,7 @@ PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting::
 
 PokemonSound_FloatingIsland_EventScript_CosmicRift::
 	setflag FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN
+	goto_if_unset FLAG_POKEMON_SOUND_CORRUPTED_ETERNATUS_DEFEATED, PokemonSound_FloatingIsland_EventScript_CorruptedEternatus
 	goto_if_unset FLAG_POKEMON_SOUND_CORRUPTED_KYOGRE_DEFEATED, PokemonSound_FloatingIsland_EventScript_CorruptedKyogre
 	goto_if_unset FLAG_POKEMON_SOUND_CORRUPTED_GROUDON_DEFEATED, PokemonSound_FloatingIsland_EventScript_CorruptedGroudon
 	goto_if_unset FLAG_POKEMON_SOUND_CORRUPTED_RAYQUAZA_DEFEATED, PokemonSound_FloatingIsland_EventScript_CorruptedRayquaza
@@ -259,6 +260,12 @@ PokemonSound_FloatingIsland_Text_WarlordIntro::
 PokemonSound_FloatingIsland_Text_WarlordDefeat::
 	.string "This cannot be... my plan was flawless!$"
 
+
+PokemonSound_FloatingIsland_Text_CorruptedEternatusIntro::
+	.string "ETERNATUS, the GOD OF MATTER, is consumed by the rift! The leader of TEAM COSMIC challenges you!$"
+
+PokemonSound_FloatingIsland_Text_CorruptedEternatusDefeat::
+	.string "ETERNATUS's corruption weakens, but the rift still holds its grip...$"
 
 PokemonSound_FloatingIsland_Text_CorruptedKyogreIntro::
 	.string "Corrupted KYOGRE roars as the rift floods the arena with dark energy!$"

@@ -47,6 +47,7 @@ PokemonSound_FloatingSanctum_Text_RayquazaFled::
 	.string "Rayquaza has returned to the skies.$"
 
 PokemonSound_FloatingSanctum_EventScript_LATIOS::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_LATIOS, PokemonSound_FloatingSanctum_EventScript_LATIOSAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_LATIOS, MSGBOX_DEFAULT
@@ -59,6 +60,14 @@ PokemonSound_FloatingSanctum_EventScript_LATIOS::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_LATIOSCaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_LATIOSAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_LATIOSAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_LATIOSAlreadyCaught::
+	.string "LATIOS is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_LATIOSCaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_LATIOS
@@ -73,6 +82,7 @@ PokemonSound_FloatingSanctum_Text_LATIOSCaught::
 	.string "LATIOS has joined your team!$"
 
 PokemonSound_FloatingSanctum_EventScript_JIRACHI::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_JIRACHI, PokemonSound_FloatingSanctum_EventScript_JIRACHIAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_JIRACHI, MSGBOX_DEFAULT
@@ -85,6 +95,14 @@ PokemonSound_FloatingSanctum_EventScript_JIRACHI::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_JIRACHICaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_JIRACHIAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_JIRACHIAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_JIRACHIAlreadyCaught::
+	.string "JIRACHI is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_JIRACHICaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_JIRACHI
@@ -99,6 +117,7 @@ PokemonSound_FloatingSanctum_Text_JIRACHICaught::
 	.string "JIRACHI has joined your team!$"
 
 PokemonSound_FloatingSanctum_EventScript_ARCEUS::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_ARCEUS, PokemonSound_FloatingSanctum_EventScript_ARCEUSAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_ARCEUS, MSGBOX_DEFAULT
@@ -111,6 +130,14 @@ PokemonSound_FloatingSanctum_EventScript_ARCEUS::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_ARCEUSCaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_ARCEUSAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_ARCEUSAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_ARCEUSAlreadyCaught::
+	.string "ARCEUS is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_ARCEUSCaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_ARCEUS
@@ -125,6 +152,7 @@ PokemonSound_FloatingSanctum_Text_ARCEUSCaught::
 	.string "ARCEUS has joined your team!$"
 
 PokemonSound_FloatingSanctum_EventScript_DIALGA::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_DIALGA, PokemonSound_FloatingSanctum_EventScript_DIALGAAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_DIALGA, MSGBOX_DEFAULT
@@ -137,6 +165,14 @@ PokemonSound_FloatingSanctum_EventScript_DIALGA::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_DIALGACaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_DIALGAAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_DIALGAAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_DIALGAAlreadyCaught::
+	.string "DIALGA is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_DIALGACaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_DIALGA
@@ -151,6 +187,7 @@ PokemonSound_FloatingSanctum_Text_DIALGACaught::
 	.string "DIALGA has joined your team!$"
 
 PokemonSound_FloatingSanctum_EventScript_PALKIA::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_PALKIA, PokemonSound_FloatingSanctum_EventScript_PALKIAAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_PALKIA, MSGBOX_DEFAULT
@@ -163,6 +200,14 @@ PokemonSound_FloatingSanctum_EventScript_PALKIA::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_PALKIACaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_PALKIAAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_PALKIAAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_PALKIAAlreadyCaught::
+	.string "PALKIA is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_PALKIACaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_PALKIA
@@ -177,6 +222,7 @@ PokemonSound_FloatingSanctum_Text_PALKIACaught::
 	.string "PALKIA has joined your team!$"
 
 PokemonSound_FloatingSanctum_EventScript_GIRATINA::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_GIRATINA, PokemonSound_FloatingSanctum_EventScript_GIRATINAAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_GIRATINA, MSGBOX_DEFAULT
@@ -189,6 +235,14 @@ PokemonSound_FloatingSanctum_EventScript_GIRATINA::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_GIRATINACaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_GIRATINAAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_GIRATINAAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_GIRATINAAlreadyCaught::
+	.string "GIRATINA is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_GIRATINACaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_GIRATINA
@@ -204,6 +258,7 @@ PokemonSound_FloatingSanctum_Text_GIRATINACaught::
 
 
 PokemonSound_FloatingSanctum_EventScript_MEW::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_MEW, PokemonSound_FloatingSanctum_EventScript_MEWAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_MEW, MSGBOX_DEFAULT
@@ -216,6 +271,14 @@ PokemonSound_FloatingSanctum_EventScript_MEW::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_MEWCaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_MEWAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_MEWAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_MEWAlreadyCaught::
+	.string "MEW is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_MEWCaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_MEW
@@ -230,6 +293,7 @@ PokemonSound_FloatingSanctum_Text_MEWCaught::
 	.string "MEW has joined your team!$"
 
 PokemonSound_FloatingSanctum_EventScript_CELEBI::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_CELEBI, PokemonSound_FloatingSanctum_EventScript_CELEBIAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_CELEBI, MSGBOX_DEFAULT
@@ -242,6 +306,14 @@ PokemonSound_FloatingSanctum_EventScript_CELEBI::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_CELEBICaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_CELEBIAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_CELEBIAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_CELEBIAlreadyCaught::
+	.string "CELEBI is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_CELEBICaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_CELEBI
@@ -258,6 +330,7 @@ PokemonSound_FloatingSanctum_Text_CELEBICaught::
 
 
 PokemonSound_FloatingSanctum_EventScript_RAIKOU::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_RAIKOU, PokemonSound_FloatingSanctum_EventScript_RAIKOUAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_RAIKOU, MSGBOX_DEFAULT
@@ -273,6 +346,14 @@ PokemonSound_FloatingSanctum_EventScript_RAIKOU::
 	release
 	end
 
+PokemonSound_FloatingSanctum_EventScript_RAIKOUAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_RAIKOUAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_RAIKOUAlreadyCaught::
+	.string "RAIKOU is already safely in your party!$"
+
 PokemonSound_FloatingSanctum_EventScript_RAIKOUGot::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_RAIKOU
 	msgbox PokemonSound_FloatingSanctum_Text_RAIKOUGot, MSGBOX_DEFAULT
@@ -286,6 +367,7 @@ PokemonSound_FloatingSanctum_Text_RAIKOUGot::
 	.string "RAIKOU has joined your team!$"
 
 PokemonSound_FloatingSanctum_EventScript_ENTEI::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_ENTEI, PokemonSound_FloatingSanctum_EventScript_ENTEIAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_ENTEI, MSGBOX_DEFAULT
@@ -301,6 +383,14 @@ PokemonSound_FloatingSanctum_EventScript_ENTEI::
 	release
 	end
 
+PokemonSound_FloatingSanctum_EventScript_ENTEIAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_ENTEIAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_ENTEIAlreadyCaught::
+	.string "ENTEI is already safely in your party!$"
+
 PokemonSound_FloatingSanctum_EventScript_ENTEIGot::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_ENTEI
 	msgbox PokemonSound_FloatingSanctum_Text_ENTEIGot, MSGBOX_DEFAULT
@@ -314,6 +404,7 @@ PokemonSound_FloatingSanctum_Text_ENTEIGot::
 	.string "ENTEI has joined your team!$"
 
 PokemonSound_FloatingSanctum_EventScript_SUICUNE::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_SUICUNE, PokemonSound_FloatingSanctum_EventScript_SUICUNEAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_SUICUNE, MSGBOX_DEFAULT
@@ -329,6 +420,14 @@ PokemonSound_FloatingSanctum_EventScript_SUICUNE::
 	release
 	end
 
+PokemonSound_FloatingSanctum_EventScript_SUICUNEAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_SUICUNEAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_SUICUNEAlreadyCaught::
+	.string "SUICUNE is already safely in your party!$"
+
 PokemonSound_FloatingSanctum_EventScript_SUICUNEGot::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_SUICUNE
 	msgbox PokemonSound_FloatingSanctum_Text_SUICUNEGot, MSGBOX_DEFAULT
@@ -343,6 +442,7 @@ PokemonSound_FloatingSanctum_Text_SUICUNEGot::
 
 
 PokemonSound_FloatingSanctum_EventScript_ETERNATUS::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_ETERNATUS, PokemonSound_FloatingSanctum_EventScript_ETERNATUSAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_ETERNATUS, MSGBOX_DEFAULT
@@ -358,6 +458,14 @@ PokemonSound_FloatingSanctum_EventScript_ETERNATUS::
 	release
 	end
 
+PokemonSound_FloatingSanctum_EventScript_ETERNATUSAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_ETERNATUSAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_ETERNATUSAlreadyCaught::
+	.string "ETERNATUS is already safely in your party!$"
+
 PokemonSound_FloatingSanctum_EventScript_ETERNATUSCaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_ETERNATUS
 	msgbox PokemonSound_FloatingSanctum_Text_ETERNATUSCaught, MSGBOX_DEFAULT
@@ -372,6 +480,7 @@ PokemonSound_FloatingSanctum_Text_ETERNATUSCaught::
 
 
 PokemonSound_FloatingSanctum_EventScript_NECROZMA::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_NECROZMA, PokemonSound_FloatingSanctum_EventScript_NECROZMAAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_NECROZMA, MSGBOX_DEFAULT
@@ -386,6 +495,14 @@ PokemonSound_FloatingSanctum_EventScript_NECROZMA::
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_NECROZMACaught
 	release
 	end
+
+PokemonSound_FloatingSanctum_EventScript_NECROZMAAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_NECROZMAAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_NECROZMAAlreadyCaught::
+	.string "NECROZMA is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_NECROZMACaught::
 	setflag FLAG_POKEMON_SOUND_FOUGHT_NECROZMA

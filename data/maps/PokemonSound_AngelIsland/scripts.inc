@@ -125,3 +125,55 @@ PokemonSound_AngelIsland_Text_GROUDON::
 
 PokemonSound_AngelIsland_Text_GROUDONDone::
 	.string "GROUDON has returned to the island's depths.$"
+
+PokemonSound_AngelIsland_EventScript_REGIROCK::
+	lock
+	faceplayer
+	msgbox PokemonSound_AngelIsland_Text_REGIROCK, MSGBOX_DEFAULT
+	seteventmon SPECIES_REGIROCK, 55
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_AngelIsland_EventScript_REGIROCKCaught
+	release
+	end
+
+PokemonSound_AngelIsland_EventScript_REGIROCKCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_REGIROCK
+	msgbox PokemonSound_AngelIsland_Text_REGIROCKCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_AngelIsland_Text_REGIROCK::
+	.string "A legendary presence stirs... REGIROCK appears!$"
+
+PokemonSound_AngelIsland_Text_REGIROCKCaught::
+	.string "REGIROCK has joined your team!$"
+
+PokemonSound_AngelIsland_EventScript_REGICE::
+	lock
+	faceplayer
+	msgbox PokemonSound_AngelIsland_Text_REGICE, MSGBOX_DEFAULT
+	seteventmon SPECIES_REGICE, 55
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_AngelIsland_EventScript_REGICECaught
+	release
+	end
+
+PokemonSound_AngelIsland_EventScript_REGICECaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_REGICE
+	msgbox PokemonSound_AngelIsland_Text_REGICECaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_AngelIsland_Text_REGICE::
+	.string "A legendary presence stirs... REGICE appears!$"
+
+PokemonSound_AngelIsland_Text_REGICECaught::
+	.string "REGICE has joined your team!$"

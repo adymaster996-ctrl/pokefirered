@@ -1,4 +1,5 @@
 name: Pokemon Sound FireRed build
+# Build workflow remains enabled for the development branch.
 
 on:
   push:

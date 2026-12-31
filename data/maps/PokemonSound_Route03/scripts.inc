@@ -9,6 +9,6 @@ PokemonSound_Route03_EventScript_Traveller::
 	end
 
 PokemonSound_Route03_Text_Traveller::
-	.string "This is Canopy Way.\p"
-	.string "Stay on the trail beneath the tall trees. Watch for wild Pokémon.\p"
-	.string "Keep exploring the island!$"
+	.string "This is Canopy Way, the forest road between Volcano Town and Crystal Town.\p"
+	.string "Stay on the trail beneath the tall trees. Grass- and Bug-type Pokémon are often seen in this woodland.\p"
+	.string "Continue north to reach Crystal Town. Its Gym is waiting for skilled Trainers!$"

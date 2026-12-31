@@ -2278,69 +2278,69 @@
         },
         {
           "map": "MAP_CERULEAN_CAVE_2F",
-          "base_label": "sCeruleanCave2F_FireRed",
+          "base_label": "sPokemonSoundCave_FireRed",
           "land_mons": {
-            "encounter_rate": 7,
+            "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 49,
-                "max_level": 49,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 28,
+                "max_level": 42,
+                "species": "SPECIES_BULBASAUR"
               },
               {
-                "min_level": 49,
-                "max_level": 49,
-                "species": "SPECIES_MACHOKE"
+                "min_level": 28,
+                "max_level": 42,
+                "species": "SPECIES_CHARMANDER"
               },
               {
-                "min_level": 52,
-                "max_level": 52,
-                "species": "SPECIES_MAGNETON"
+                "min_level": 30,
+                "max_level": 42,
+                "species": "SPECIES_SQUIRTLE"
               },
               {
-                "min_level": 52,
-                "max_level": 52,
-                "species": "SPECIES_PARASECT"
+                "min_level": 30,
+                "max_level": 42,
+                "species": "SPECIES_BUTTERFREE"
               },
               {
-                "min_level": 55,
-                "max_level": 55,
-                "species": "SPECIES_KADABRA"
+                "min_level": 32,
+                "max_level": 42,
+                "species": "SPECIES_BEEDRILL"
               },
               {
-                "min_level": 55,
-                "max_level": 55,
-                "species": "SPECIES_DITTO"
+                "min_level": 32,
+                "max_level": 42,
+                "species": "SPECIES_SANDSLASH"
               },
               {
-                "min_level": 58,
-                "max_level": 58,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 34,
+                "max_level": 42,
+                "species": "SPECIES_DUGTRIO"
               },
               {
-                "min_level": 58,
-                "max_level": 58,
-                "species": "SPECIES_WOBBUFFET"
+                "min_level": 34,
+                "max_level": 42,
+                "species": "SPECIES_GOLEM"
               },
               {
-                "min_level": 61,
-                "max_level": 61,
-                "species": "SPECIES_ELECTRODE"
+                "min_level": 36,
+                "max_level": 42,
+                "species": "SPECIES_STEELIX"
               },
               {
-                "min_level": 61,
-                "max_level": 61,
-                "species": "SPECIES_PARASECT"
+                "min_level": 36,
+                "max_level": 42,
+                "species": "SPECIES_AERODACTYL"
               },
               {
-                "min_level": 64,
-                "max_level": 64,
-                "species": "SPECIES_KADABRA"
+                "min_level": 36,
+                "max_level": 42,
+                "species": "SPECIES_BULBASAUR"
               },
               {
-                "min_level": 64,
-                "max_level": 64,
-                "species": "SPECIES_DITTO"
+                "min_level": 36,
+                "max_level": 42,
+                "species": "SPECIES_CHARMANDER"
               }
             ]
           },
@@ -2729,7 +2729,7 @@
         },
         {
           "map": "MAP_SEAFOAM_ISLANDS_1F",
-          "base_label": "sSeafoamIslands1F_FireRed",
+          "base_label": "sPokemonSoundWater_FireRed",
           "land_mons": {
             "encounter_rate": 7,
             "mons": [
@@ -2792,6 +2792,71 @@
                 "min_level": 30,
                 "max_level": 30,
                 "species": "SPECIES_GOLBAT"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 1,
+            "mons": [
+              {
+                "min_level": 25,
+                "max_level": 42,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 25,
+                "max_level": 42,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 27,
+                "max_level": 42,
+                "species": "SPECIES_SEADRA"
+              },
+              {
+                "min_level": 27,
+                "max_level": 42,
+                "species": "SPECIES_SEAKING"
+              },
+              {
+                "min_level": 29,
+                "max_level": 42,
+                "species": "SPECIES_STARMIE"
+              },
+              {
+                "min_level": 29,
+                "max_level": 42,
+                "species": "SPECIES_GYARADOS"
+              },
+              {
+                "min_level": 31,
+                "max_level": 42,
+                "species": "SPECIES_KINGDRA"
+              },
+              {
+                "min_level": 31,
+                "max_level": 42,
+                "species": "SPECIES_LANTURN"
+              },
+              {
+                "min_level": 33,
+                "max_level": 42,
+                "species": "SPECIES_AZUMARILL"
+              },
+              {
+                "min_level": 33,
+                "max_level": 42,
+                "species": "SPECIES_MANTINE"
+              },
+              {
+                "min_level": 33,
+                "max_level": 42,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 33,
+                "max_level": 42,
+                "species": "SPECIES_TENTACRUEL"
               }
             ]
           }
@@ -25761,6 +25826,144 @@
                 "min_level": 22,
                 "max_level": 30,
                 "species": "SPECIES_SWABLU"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_POKEMON_SOUND_FLOATING_ISLAND",
+          "base_label": "sPokemonSoundCosmic_FireRed",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 35,
+                "max_level": 55,
+                "species": "SPECIES_ESPEON"
+              },
+              {
+                "min_level": 35,
+                "max_level": 55,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 37,
+                "max_level": 55,
+                "species": "SPECIES_LUNATONE"
+              },
+              {
+                "min_level": 37,
+                "max_level": 55,
+                "species": "SPECIES_SOLROCK"
+              },
+              {
+                "min_level": 39,
+                "max_level": 55,
+                "species": "SPECIES_METAGROSS"
+              },
+              {
+                "min_level": 39,
+                "max_level": 55,
+                "species": "SPECIES_CLAYDOL"
+              },
+              {
+                "min_level": 41,
+                "max_level": 55,
+                "species": "SPECIES_ALTARIA"
+              },
+              {
+                "min_level": 41,
+                "max_level": 55,
+                "species": "SPECIES_SALAMENCE"
+              },
+              {
+                "min_level": 43,
+                "max_level": 55,
+                "species": "SPECIES_LATIAS"
+              },
+              {
+                "min_level": 43,
+                "max_level": 55,
+                "species": "SPECIES_LATIOS"
+              },
+              {
+                "min_level": 43,
+                "max_level": 55,
+                "species": "SPECIES_ESPEON"
+              },
+              {
+                "min_level": 43,
+                "max_level": 55,
+                "species": "SPECIES_XATU"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_POKEMON_SOUND_DEMON_LAIR",
+          "base_label": "sPokemonSoundCorrupted_FireRed",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 35,
+                "max_level": 55,
+                "species": "SPECIES_HOUNDOOM"
+              },
+              {
+                "min_level": 35,
+                "max_level": 55,
+                "species": "SPECIES_BANETTE"
+              },
+              {
+                "min_level": 37,
+                "max_level": 55,
+                "species": "SPECIES_DUSCLOPS"
+              },
+              {
+                "min_level": 37,
+                "max_level": 55,
+                "species": "SPECIES_SHUPPET"
+              },
+              {
+                "min_level": 39,
+                "max_level": 55,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 55,
+                "species": "SPECIES_SEVIPER"
+              },
+              {
+                "min_level": 41,
+                "max_level": 55,
+                "species": "SPECIES_ZANGOOSE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 55,
+                "species": "SPECIES_ABSOL"
+              },
+              {
+                "min_level": 43,
+                "max_level": 55,
+                "species": "SPECIES_MIGHTYENA"
+              },
+              {
+                "min_level": 43,
+                "max_level": 55,
+                "species": "SPECIES_CACTURNE"
+              },
+              {
+                "min_level": 43,
+                "max_level": 55,
+                "species": "SPECIES_HOUNDOOM"
+              },
+              {
+                "min_level": 43,
+                "max_level": 55,
+                "species": "SPECIES_BANETTE"
               }
             ]
           }

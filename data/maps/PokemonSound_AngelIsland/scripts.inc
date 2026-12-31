@@ -70,3 +70,32 @@ PokemonSound_AngelIsland_Text_AngelReminder::
 
 PokemonSound_AngelIsland_Text_DemonReminder::
 	.string "You stand with Team Demon. Stay alert and learn what the faction truly plans.$"
+
+PokemonSound_AngelIsland_EventScript_DemonInformant::
+	lock
+	faceplayer
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_1_DEMON, PokemonSound_AngelIsland_EventScript_DemonInformantChosen
+	msgbox PokemonSound_AngelIsland_Text_InformantNoDemon, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_AngelIsland_EventScript_DemonInformantChosen::
+	goto_if_set FLAG_POKEMON_SOUND_DEMON_MISSION_STARTED, PokemonSound_AngelIsland_EventScript_DemonIntelReady
+	msgbox PokemonSound_AngelIsland_Text_InformantNoMission, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_AngelIsland_EventScript_DemonIntelReady::
+	setflag FLAG_POKEMON_SOUND_DEMON_INTEL_FOUND
+	msgbox PokemonSound_AngelIsland_Text_DemonIntel, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_AngelIsland_Text_InformantNoDemon::
+	.string "The informant keeps their distance. They are not looking for you.$"
+
+PokemonSound_AngelIsland_Text_InformantNoMission::
+	.string "The informant whispers: "Come back when your commander has given you an assignment."$"
+
+PokemonSound_AngelIsland_Text_DemonIntel::
+	.string "The informant quietly shares Team Angel's defensive preparations. "Take this information back to your commander. I hope you understand what your faction intends to do with it."$"

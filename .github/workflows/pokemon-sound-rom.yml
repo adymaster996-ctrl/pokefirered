@@ -28,7 +28,7 @@ jobs:
 
       - name: Build FireRed Rev 1 ROM from current branch
         run: |
-          make -j$(nproc) all MODERN=1 GAME_VERSION=FIRERED GAME_LANGUAGE=ENGLISH GAME_REVISION=1
+          make -j$(nproc) firered_rev1_modern
           test -s pokefirered_rev1_modern.gba
 
       - name: Upload Pokémon Sound ROM

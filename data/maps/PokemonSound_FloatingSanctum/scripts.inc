@@ -24,7 +24,6 @@ PokemonSound_FloatingSanctum_EventScript_Rayquaza::
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_RayquazaCaught
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, PokemonSound_FloatingSanctum_EventScript_RayquazaDefeated
 	release
 	end
 

@@ -1781,7 +1781,26 @@ static u8 GetPokemonSoundStarterThirdType(u16 species)
     case SPECIES_BLASTOISE:
         return TYPE_CRYSTAL;
 
-    // Pokemon Sound species with a fixed third type. Their original
+    // Pokemon Sound original species and their pre-evolutions.
+    case SPECIES_HUSSHOOT:
+    case SPECIES_SONOWL:
+        return TYPE_SOUND;
+    case SPECIES_NEBLET:
+    case SPECIES_NEBULYN:
+        return TYPE_COSMIC;
+    case SPECIES_SHARDLET:
+    case SPECIES_PRISMITE:
+        return TYPE_CRYSTAL;
+    case SPECIES_EMBERIMP:
+    case SPECIES_CINDREAD:
+        return TYPE_DEMON;
+    case SPECIES_HALOLET:
+    case SPECIES_SERAPHIN:
+        return TYPE_ANGEL;
+    case SPECIES_AURALITH:
+        return TYPE_GOD;
+
+    // Existing Pokemon Sound species with a fixed third type. Their original
     // primary and secondary types remain unchanged.
     case SPECIES_WHISMUR:
     case SPECIES_LOUDRED:

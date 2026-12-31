@@ -1755,8 +1755,19 @@ void ZeroEnemyPartyMons(void)
 void CreateMon(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 hasFixedPersonality, u32 fixedPersonality, u8 otIdType, u32 fixedOtId)
 {
     u32 arg;
+    u8 isCorrupted = FALSE;
     ZeroMonData(mon);
     CreateBoxMon(&mon->box, species, level, fixedIV, hasFixedPersonality, fixedPersonality, otIdType, fixedOtId);
+    // These five Pokémon are permanently corrupted in Pokémon Sound.
+    if (species == SPECIES_HOUNDOOM
+     || species == SPECIES_BANETTE
+     || species == SPECIES_DUSCLOPS
+     || species == SPECIES_SABLEYE
+     || species == SPECIES_ABSOL)
+    {
+        isCorrupted = TRUE;
+        SetMonData(mon, MON_DATA_IS_CORRUPTED, &isCorrupted);
+    }
     SetMonData(mon, MON_DATA_LEVEL, &level);
     arg = MAIL_NONE;
     SetMonData(mon, MON_DATA_MAIL, &arg);

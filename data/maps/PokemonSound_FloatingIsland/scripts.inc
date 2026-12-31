@@ -51,9 +51,42 @@ PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting::
 
 PokemonSound_FloatingIsland_EventScript_CosmicRift::
 	setflag FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN
+	goto_if_unset FLAG_POKEMON_SOUND_CORRUPTED_KYOGRE_DEFEATED, PokemonSound_FloatingIsland_EventScript_CorruptedKyogre
+	goto_if_unset FLAG_POKEMON_SOUND_CORRUPTED_GROUDON_DEFEATED, PokemonSound_FloatingIsland_EventScript_CorruptedGroudon
+	goto_if_unset FLAG_POKEMON_SOUND_CORRUPTED_RAYQUAZA_DEFEATED, PokemonSound_FloatingIsland_EventScript_CorruptedRayquaza
 	msgbox PokemonSound_FloatingIsland_Text_CosmicRift, MSGBOX_DEFAULT
 	release
 	end
+
+PokemonSound_FloatingIsland_EventScript_CorruptedKyogre::
+	trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_KYOGRE, PokemonSound_FloatingIsland_Text_CorruptedKyogreIntro, PokemonSound_FloatingIsland_Text_CorruptedKyogreDefeat, PokemonSound_FloatingIsland_EventScript_CorruptedKyogreLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_CORRUPTED_KYOGRE_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_CosmicRift
+
+PokemonSound_FloatingIsland_EventScript_CorruptedKyogreLost::
+	setflag FLAG_POKEMON_SOUND_CORRUPTED_KYOGRE_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_CorruptedGroudon
+
+PokemonSound_FloatingIsland_EventScript_CorruptedGroudon::
+	trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_GROUDON, PokemonSound_FloatingIsland_Text_CorruptedGroudonIntro, PokemonSound_FloatingIsland_Text_CorruptedGroudonDefeat, PokemonSound_FloatingIsland_EventScript_CorruptedGroudonLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_CORRUPTED_GROUDON_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_CosmicRift
+
+PokemonSound_FloatingIsland_EventScript_CorruptedGroudonLost::
+	setflag FLAG_POKEMON_SOUND_CORRUPTED_GROUDON_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_CorruptedRayquaza
+
+PokemonSound_FloatingIsland_EventScript_CorruptedRayquaza::
+	trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_RAYQUAZA, PokemonSound_FloatingIsland_Text_CorruptedRayquazaIntro, PokemonSound_FloatingIsland_Text_CorruptedRayquazaDefeat, PokemonSound_FloatingIsland_EventScript_CorruptedRayquazaLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_CORRUPTED_RAYQUAZA_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_CosmicRift
+
+PokemonSound_FloatingIsland_EventScript_CorruptedRayquazaLost::
+	setflag FLAG_POKEMON_SOUND_CORRUPTED_RAYQUAZA_DEFEATED
+	msgbox PokemonSound_FloatingIsland_Text_ArceusProtects, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_CosmicRift
 
 PokemonSound_FloatingIsland_EventScript_CosmicForms::
 	setflag FLAG_POKEMON_SOUND_EVENT_3_NECROZMA_FORMS
@@ -191,3 +224,19 @@ PokemonSound_FloatingIsland_Text_WarlordIntro::
 
 PokemonSound_FloatingIsland_Text_WarlordDefeat::
 	.string "This cannot be... my plan was flawless!$"
+
+
+PokemonSound_FloatingIsland_Text_CorruptedKyogreIntro::
+	.string "Corrupted KYOGRE roars as the rift floods the arena with dark energy!$"
+PokemonSound_FloatingIsland_Text_CorruptedKyogreDefeat::
+	.string "KYOGRE's corruption weakens, but the rift still holds it!$"
+PokemonSound_FloatingIsland_Text_CorruptedGroudonIntro::
+	.string "Corrupted GROUDON rises from the cracked ground, burning with rift energy!$"
+PokemonSound_FloatingIsland_Text_CorruptedGroudonDefeat::
+	.string "GROUDON's corruption weakens, but the rift still holds it!$"
+PokemonSound_FloatingIsland_Text_CorruptedRayquazaIntro::
+	.string "Corrupted RAYQUAZA descends from the rift, shaking the sky!$"
+PokemonSound_FloatingIsland_Text_CorruptedRayquazaDefeat::
+	.string "RAYQUAZA's corruption weakens, and the rift begins to lose its grip!$"
+PokemonSound_FloatingIsland_Text_ArceusProtects::
+	.string "ARCEUS shields you from the rift and weakens the corruption. The battle can continue!$"

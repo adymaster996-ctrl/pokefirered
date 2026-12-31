@@ -26092,6 +26092,56 @@
                 "min_level": 60,
                 "max_level": 70,
                 "species": "SPECIES_RAYQUAZA"
+              },
+              {
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_RAIKOU"
+              },
+              {
+                "min_level": 57,
+                "max_level": 70,
+                "species": "SPECIES_ENTEI"
+              },
+              {
+                "min_level": 59,
+                "max_level": 70,
+                "species": "SPECIES_SUICUNE"
+              },
+              {
+                "min_level": 61,
+                "max_level": 70,
+                "species": "SPECIES_LUGIA"
+              },
+              {
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_HO_OH"
+              },
+              {
+                "min_level": 57,
+                "max_level": 70,
+                "species": "SPECIES_REGIROCK"
+              },
+              {
+                "min_level": 59,
+                "max_level": 70,
+                "species": "SPECIES_REGICE"
+              },
+              {
+                "min_level": 61,
+                "max_level": 70,
+                "species": "SPECIES_REGISTEEL"
+              },
+              {
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_JIRACHI"
+              },
+              {
+                "min_level": 57,
+                "max_level": 70,
+                "species": "SPECIES_DEOXYS"
               }
             ]
           }

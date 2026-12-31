@@ -11007,14 +11007,6 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaDark[] =
     { .iv = 255, .lvl = 78, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_EXTREME_SPEED} },
 };
 
-static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaBlack[] = {
-    { .iv = 255, .lvl = 74, .species = SPECIES_BANETTE, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_TAUNT, MOVE_RETURN} },
-};
-
-static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaWhite[] = {
-    { .iv = 255, .lvl = 74, .species = SPECIES_AURALITH, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_AERIAL_ACE, MOVE_CALM_MIND, MOVE_RECOVER} },
-};
-
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaFusion[] = {
     { .iv = 255, .lvl = 82, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
 };

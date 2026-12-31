@@ -11000,6 +11000,7 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedRayquaz
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaLight[] = {
     { .iv = 255, .lvl = 78, .species = SPECIES_DEOXYS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SIGNAL_BEAM} },
+    { .iv = 255, .lvl = 78, .species = SPECIES_DEOXYS, .heldItem = ITEM_NONE, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_EXTREME_SPEED} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaDark[] = {

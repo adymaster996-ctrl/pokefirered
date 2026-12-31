@@ -26026,6 +26026,75 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_POKEMON_SOUND_FLOATING_SANCTUM",
+          "base_label": "sPokemonSoundGods_FireRed",
+          "land_mons": {
+            "encounter_rate": 5,
+            "mons": [
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_KYOGRE"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_GROUDON"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_RAYQUAZA"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_KYOGRE"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_GROUDON"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_RAYQUAZA"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_KYOGRE"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_GROUDON"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_RAYQUAZA"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_KYOGRE"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_GROUDON"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
+                "species": "SPECIES_RAYQUAZA"
+              }
+            ]
+          }
         }
       ]
     }

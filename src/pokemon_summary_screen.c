@@ -326,6 +326,7 @@ static EWRAM_DATA u8 sLastViewedMonIndex = 0;
 static EWRAM_DATA u8 sMoveSelectionCursorPos = 0;
 static EWRAM_DATA u8 sMoveSwapCursorPos = 0;
 static EWRAM_DATA u8 sMonSummaryThirdType = TYPE_NONE;
+static const u8 sTextPokemonSoundCorrupted[] = _("CORRUPTED");
 static EWRAM_DATA struct MonPicBounceState * sMonPicBounceState = NULL;
 
 extern const u32 gSummaryScreen_PageSkills_Tilemap[];
@@ -3372,6 +3373,8 @@ static void PokeSum_PrintMonTypeIcons(void)
              && sMonSummaryThirdType != sMonSummaryScreen->monTypes[0]
              && sMonSummaryThirdType != sMonSummaryScreen->monTypes[1])
                 BlitMenuInfoIcon(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], sMonSummaryThirdType + 1, 119, 35);
+            if (GetMonData(&sMonSummaryScreen->currentMon, MON_DATA_IS_CORRUPTED))
+                AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_SMALL, 80, 48, sLevelNickTextColors[1], 0, sTextPokemonSoundCorrupted);
         }
         break;
     case PSS_PAGE_SKILLS:

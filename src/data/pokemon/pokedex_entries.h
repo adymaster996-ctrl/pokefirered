@@ -5173,4 +5173,40 @@ const struct PokedexEntry gPokedexEntries[] =
         .trainerScale = 300,
         .trainerOffset = 0,
     },
+    [NATIONAL_DEX_ARCEUS] =
+    {
+        .categoryName = _("ALPHA"), .height = 32, .weight = 3200,
+        .description = gArceusPokedexText,
+        .unusedDescription = gArceusPokedexTextUnused,
+        .pokemonScale = 300, .pokemonOffset = 0,
+        .trainerScale = 300, .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_DIALGA] =
+    {
+        .categoryName = _("TEMPORAL"), .height = 54, .weight = 6830,
+        .description = gDialgaPokedexText,
+        .unusedDescription = gDialgaPokedexTextUnused,
+        .pokemonScale = 300, .pokemonOffset = 0,
+        .trainerScale = 300, .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_PALKIA] =
+    {
+        .categoryName = _("SPATIAL"), .height = 42, .weight = 3360,
+        .description = gPalkiaPokedexText,
+        .unusedDescription = gPalkiaPokedexTextUnused,
+        .pokemonScale = 300, .pokemonOffset = 0,
+        .trainerScale = 300, .trainerOffset = 0,
+    },
+
+    [NATIONAL_DEX_GIRATINA] =
+    {
+        .categoryName = _("RENEGADE"), .height = 45, .weight = 7500,
+        .description = gGiratinaPokedexText,
+        .unusedDescription = gGiratinaPokedexTextUnused,
+        .pokemonScale = 300, .pokemonOffset = 0,
+        .trainerScale = 300, .trainerOffset = 0,
+    },
+
 };

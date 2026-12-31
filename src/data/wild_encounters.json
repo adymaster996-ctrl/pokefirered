@@ -26000,29 +26000,39 @@
                 "species": "SPECIES_MEW"
               },
               {
-                "min_level": 49,
-                "max_level": 65,
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_RAIKOU"
+              },
+              {
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_ENTEI"
+              },
+              {
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_SUICUNE"
+              },
+              {
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_CELEBI"
+              },
+              {
+                "min_level": 60,
+                "max_level": 70,
                 "species": "SPECIES_ARTICUNO"
               },
               {
-                "min_level": 51,
-                "max_level": 65,
+                "min_level": 60,
+                "max_level": 70,
                 "species": "SPECIES_ZAPDOS"
               },
               {
-                "min_level": 51,
-                "max_level": 65,
+                "min_level": 60,
+                "max_level": 70,
                 "species": "SPECIES_MOLTRES"
-              },
-              {
-                "min_level": 53,
-                "max_level": 65,
-                "species": "SPECIES_MEWTWO"
-              },
-              {
-                "min_level": 53,
-                "max_level": 65,
-                "species": "SPECIES_MEW"
               }
             ]
           }
@@ -26049,67 +26059,7 @@
                 "species": "SPECIES_RAYQUAZA"
               },
               {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_KYOGRE"
-              },
-              {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_GROUDON"
-              },
-              {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_RAYQUAZA"
-              },
-              {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_KYOGRE"
-              },
-              {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_GROUDON"
-              },
-              {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_RAYQUAZA"
-              },
-              {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_KYOGRE"
-              },
-              {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_GROUDON"
-              },
-              {
-                "min_level": 60,
-                "max_level": 70,
-                "species": "SPECIES_RAYQUAZA"
-              },
-              {
                 "min_level": 55,
-                "max_level": 70,
-                "species": "SPECIES_RAIKOU"
-              },
-              {
-                "min_level": 57,
-                "max_level": 70,
-                "species": "SPECIES_ENTEI"
-              },
-              {
-                "min_level": 59,
-                "max_level": 70,
-                "species": "SPECIES_SUICUNE"
-              },
-              {
-                "min_level": 61,
                 "max_level": 70,
                 "species": "SPECIES_LUGIA"
               },
@@ -26119,17 +26069,17 @@
                 "species": "SPECIES_HO_OH"
               },
               {
-                "min_level": 57,
+                "min_level": 55,
                 "max_level": 70,
                 "species": "SPECIES_REGIROCK"
               },
               {
-                "min_level": 59,
+                "min_level": 55,
                 "max_level": 70,
                 "species": "SPECIES_REGICE"
               },
               {
-                "min_level": 61,
+                "min_level": 55,
                 "max_level": 70,
                 "species": "SPECIES_REGISTEEL"
               },
@@ -26139,9 +26089,19 @@
                 "species": "SPECIES_JIRACHI"
               },
               {
-                "min_level": 57,
+                "min_level": 55,
                 "max_level": 70,
                 "species": "SPECIES_DEOXYS"
+              },
+              {
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_LATIAS"
+              },
+              {
+                "min_level": 55,
+                "max_level": 70,
+                "species": "SPECIES_LATIOS"
               }
             ]
           }

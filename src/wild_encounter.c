@@ -226,6 +226,7 @@ static bool8 UnlockedTanobyOrAreNotInTanoby(void)
 static void GenerateWildMon(u16 species, u8 level, u8 slot)
 {
     u32 personality;
+    u8 corruptionType;
     s8 chamber;
     ZeroEnemyPartyMons();
     if (species != SPECIES_UNOWN)
@@ -237,6 +238,16 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
         chamber = gSaveBlock1Ptr->location.mapNum - MAP_NUM(MAP_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER);
         personality = GenerateUnownPersonalityByLetter(sUnownLetterSlots[chamber][slot]);
         CreateMon(&gEnemyParty[0], species, level, USE_RANDOM_IVS, TRUE, personality, FALSE, 0);
+    }
+
+    // The open Antimatter Rift causes ordinary wild Pokémon to become
+    // temporarily corrupted. A quarter of encounters gain a Cosmic third
+    // type, which changes their battle matchups and remains on a captured
+    // Pokémon. Defeated wild Pokémon are not saved, so the corruption ends.
+    if (FlagGet(FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN) && (Random() % 100) < 25)
+    {
+        corruptionType = TYPE_COSMIC;
+        SetMonData(&gEnemyParty[0], MON_DATA_THIRD_TYPE, &corruptionType);
     }
 }
 
@@ -308,6 +319,10 @@ static bool8 DoWildEncounterRateDiceRoll(u16 encounterRate)
 
 static bool8 DoWildEncounterRateTest(u32 encounterRate, bool8 ignoreAbility)
 {
+    // The Antimatter Rift destabilizes the wild areas and draws more
+    // Pokémon into encounters while Event 3 is active.
+    if (FlagGet(FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN))
+        encounterRate = encounterRate * 3 / 2;
     encounterRate *= 16;
     if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE))
         encounterRate = encounterRate * 80 / 100;

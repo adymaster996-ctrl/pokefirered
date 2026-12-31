@@ -11020,5 +11020,5 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaFusion[]
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaCorrupted[] = {
-    { .iv = 255, .lvl = 80, .species = SPECIES_DEOXYS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_EXTREME_SPEED} },
+    { .iv = 255, .lvl = 80, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
 };

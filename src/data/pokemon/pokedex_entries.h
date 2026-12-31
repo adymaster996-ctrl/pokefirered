@@ -5209,4 +5209,20 @@ const struct PokedexEntry gPokedexEntries[] =
         .trainerScale = 300, .trainerOffset = 0,
     },
 
+    [NATIONAL_DEX_ETERNATUS] =
+    {
+        .categoryName = _("GIGANTIC"), .height = 200, .weight = 9500,
+        .description = gEternatusPokedexText,
+        .unusedDescription = gEternatusPokedexTextUnused,
+        .pokemonScale = 300, .pokemonOffset = 0,
+        .trainerScale = 300, .trainerOffset = 0,
+    },
+    [NATIONAL_DEX_NECROZMA] =
+    {
+        .categoryName = _("PRISM"), .height = 24, .weight = 2300,
+        .description = gNecrozmaPokedexText,
+        .unusedDescription = gNecrozmaPokedexTextUnused,
+        .pokemonScale = 300, .pokemonOffset = 0,
+        .trainerScale = 300, .trainerOffset = 0,
+    },
 };

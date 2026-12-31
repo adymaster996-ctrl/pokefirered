@@ -97,3 +97,108 @@ PokemonSound_FloatingSanctum_Text_JIRACHI::
 
 PokemonSound_FloatingSanctum_Text_JIRACHICaught::
 	.string "JIRACHI has joined your team!$"
+
+PokemonSound_FloatingSanctum_EventScript_ARCEUS::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_ARCEUS, MSGBOX_DEFAULT
+	seteventmon SPECIES_ARCEUS, 80
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_ARCEUSCaught
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_ARCEUSCaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_ARCEUS
+	msgbox PokemonSound_FloatingSanctum_Text_ARCEUSCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_ARCEUS::
+	.string "A divine presence gathers... ARCEUS appears!$"
+
+PokemonSound_FloatingSanctum_Text_ARCEUSCaught::
+	.string "ARCEUS has joined your team!$"
+
+PokemonSound_FloatingSanctum_EventScript_DIALGA::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_DIALGA, MSGBOX_DEFAULT
+	seteventmon SPECIES_DIALGA, 75
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_DIALGACaught
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_DIALGACaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_DIALGA
+	msgbox PokemonSound_FloatingSanctum_Text_DIALGACaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_DIALGA::
+	.string "A divine presence gathers... DIALGA appears!$"
+
+PokemonSound_FloatingSanctum_Text_DIALGACaught::
+	.string "DIALGA has joined your team!$"
+
+PokemonSound_FloatingSanctum_EventScript_PALKIA::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_PALKIA, MSGBOX_DEFAULT
+	seteventmon SPECIES_PALKIA, 75
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_PALKIACaught
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_PALKIACaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_PALKIA
+	msgbox PokemonSound_FloatingSanctum_Text_PALKIACaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_PALKIA::
+	.string "A divine presence gathers... PALKIA appears!$"
+
+PokemonSound_FloatingSanctum_Text_PALKIACaught::
+	.string "PALKIA has joined your team!$"
+
+PokemonSound_FloatingSanctum_EventScript_GIRATINA::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_GIRATINA, MSGBOX_DEFAULT
+	seteventmon SPECIES_GIRATINA, 75
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_GIRATINACaught
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_GIRATINACaught::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_GIRATINA
+	msgbox PokemonSound_FloatingSanctum_Text_GIRATINACaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_GIRATINA::
+	.string "A divine presence gathers... GIRATINA appears!$"
+
+PokemonSound_FloatingSanctum_Text_GIRATINACaught::
+	.string "GIRATINA has joined your team!$"
+

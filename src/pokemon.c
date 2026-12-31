@@ -3200,6 +3200,10 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
         else
             retVal = TYPE_NONE;
         break;
+    case MON_DATA_IS_CORRUPTED:
+        // The upper filler byte stores the persistent corruption marker.
+        retVal = (substruct0->filler & 0x0100) != 0;
+        break;
     case MON_DATA_MOVE1:
     case MON_DATA_MOVE2:
     case MON_DATA_MOVE3:
@@ -3603,6 +3607,13 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
     case MON_DATA_THIRD_TYPE:
         // Preserve the upper filler byte; low byte stores type + 1.
         substruct0->filler = (substruct0->filler & 0xFF00) | ((u8)(*data + 1));
+        break;
+    case MON_DATA_IS_CORRUPTED:
+        // Keep the third type and all other filler bits intact.
+        if (*data)
+            substruct0->filler |= 0x0100;
+        else
+            substruct0->filler &= ~0x0100;
         break;
     case MON_DATA_MOVE1:
     case MON_DATA_MOVE2:

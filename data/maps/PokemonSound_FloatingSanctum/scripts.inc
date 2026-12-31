@@ -119,7 +119,10 @@ PokemonSound_FloatingSanctum_EventScript_LatiasCaught::
 PokemonSound_FloatingSanctum_Text_Archivist::
 	.string "This sanctum remembers the five great\n"
 	.string "Gods: Arceus, Dialga, Palkia, Giratina,\n"
-	.string "and Eternatus.$"
+	.string "and Eternatus. I can call the sealed\n"
+	.string "Legendaries one at a time. Return and\n"
+	.string "speak to me after each capture; a failed\n"
+	.string "attempt will not count toward the rift.$"
 
 PokemonSound_FloatingSanctum_EventScript_Rayquaza::
 	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_RAYQUAZA, PokemonSound_FloatingSanctum_EventScript_RayquazaAlreadyCaught

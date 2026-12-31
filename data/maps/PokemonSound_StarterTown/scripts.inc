@@ -17,5 +17,5 @@ PokemonSound_StarterTown_EventScript_TownGuide::
 
 PokemonSound_StarterTown_Text_TownGuide::
 	.string "Welcome to Starter Town!\p"
-	.string "Your journey begins here. The island's seven routes lead to seven other towns.\p"
+	.string "Your journey begins here. The island's routes connect eight towns, eight Gyms, and the Floating Island League.\p"
 	.string "Explore the island and enjoy your journey!$"

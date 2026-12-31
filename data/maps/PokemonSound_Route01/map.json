@@ -47,5 +47,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 8,
+      "y": 14,
+      "elevation": 3,
+      "item": "ITEM_POTION",
+      "flag": "FLAG_POKEMON_SOUND_ROUTE_01_ITEM_FOUND",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

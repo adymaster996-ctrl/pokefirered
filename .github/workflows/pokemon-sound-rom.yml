@@ -1,0 +1,40 @@
+name: Pokémon Sound ROM Build
+
+on:
+  push:
+    branches:
+      - pokemon-sound-development
+    paths:
+      - '**'
+      - '.github/workflows/pokemon-sound-rom.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-fire-red-rev1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Pokémon Sound development branch
+        uses: actions/checkout@v4
+        with:
+          ref: pokemon-sound-development
+
+      - name: Install GBA build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential gcc-arm-none-eabi binutils-arm-none-eabi libpng-dev
+
+      - name: Build FireRed Rev 1 ROM from current branch
+        run: |
+          make -j$(nproc) all MODERN=1 GAME_VERSION=FIRERED GAME_LANGUAGE=ENGLISH GAME_REVISION=1
+          test -s pokefirered_rev1_modern.gba
+
+      - name: Upload Pokémon Sound ROM
+        uses: actions/upload-artifact@v4
+        with:
+          name: Pokemon-Sound-latest-298-commits
+          path: pokefirered_rev1_modern.gba
+          if-no-files-found: error
+          retention-days: 30

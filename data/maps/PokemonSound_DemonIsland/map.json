@@ -127,6 +127,16 @@
       "flag": "FLAG_POKEMON_SOUND_MASTER_BALL_10",
       "quantity": 1,
       "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 17,
+      "y": 15,
+      "elevation": 3,
+      "item": "ITEM_MAX_REVIVE",
+      "flag": "FLAG_POKEMON_SOUND_DEMON_ISLAND_ITEM_FOUND",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

@@ -32,7 +32,9 @@ When a corrupted Pokémon has a Pokémon Sound third type, add the corresponding
 
 - A persistent corruption bit is stored separately from the third type in the Pokémon's existing filler data.
 - While the Antimatter Rift is open, 35% of ordinary wild encounters receive both the Cosmic third type and the corruption marker.
-- Houndoom, Banette, Dusclops, Sableye, and Absol are marked permanently corrupted when created.
+- Houndoom, Banette, Dusclops, Sableye, Absol, Kyogre, Groudon, and Rayquaza are marked permanently corrupted when created.
+- The Pokémon summary screen displays a CORRUPTED label for Pokémon carrying the marker.
+- All ten planned Master Balls now have hidden-item placements across the Floating Sanctum, Floating Island, Angel Island, and Demon Island.
 - The eye mist and type-specific art described above remain a specification. Sprite overlays and variant graphics still need to be produced and connected to the GBA sprite/palette tables.
 - Eternatus and Necrozma still need real species data and sprite assets; their existing boss scaffolding does not make them complete species.
 

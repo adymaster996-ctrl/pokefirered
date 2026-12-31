@@ -141,6 +141,16 @@
       "flag": "FLAG_POKEMON_SOUND_MASTER_BALL_09",
       "quantity": 1,
       "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 17,
+      "y": 15,
+      "elevation": 3,
+      "item": "ITEM_FULL_RESTORE",
+      "flag": "FLAG_POKEMON_SOUND_ANGEL_ISLAND_ITEM_FOUND",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

@@ -154,6 +154,48 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_FloatingSanctum_EventScript_CELEBI",
       "flag": "FLAG_POKEMON_SOUND_FOUGHT_CELEBI"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_RAIKOU",
+      "x": 12,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "PokemonSound_FloatingSanctum_EventScript_RAIKOU",
+      "flag": "FLAG_POKEMON_SOUND_FOUGHT_RAIKOU"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_ENTEI",
+      "x": 16,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "PokemonSound_FloatingSanctum_EventScript_ENTEI",
+      "flag": "FLAG_POKEMON_SOUND_FOUGHT_ENTEI"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SUICUNE",
+      "x": 20,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "PokemonSound_FloatingSanctum_EventScript_SUICUNE",
+      "flag": "FLAG_POKEMON_SOUND_FOUGHT_SUICUNE"
     }
   ],
   "warp_events": [

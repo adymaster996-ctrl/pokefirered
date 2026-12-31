@@ -2762,3 +2762,21 @@ const u8 gSeraphinPokedexTextUnused[] = _("");
 const u8 gAuralithPokedexText[] = _(
     "Its presence can calm wild storms.");
 const u8 gAuralithPokedexTextUnused[] = _("");
+
+const u8 gArceusPokedexText[] = _(
+    "It is said to have shaped the world. Ancient records describe it as the source of all creation.");
+const u8 gArceusPokedexTextUnused[] = _("");
+
+const u8 gDialgaPokedexText[] = _(
+    "It controls the flow of time. Legends say time moves forward whenever DIALGA's heart beats.");
+const u8 gDialgaPokedexTextUnused[] = _("");
+
+const u8 gPalkiaPokedexText[] = _(
+    "It has the ability to warp space. Legends describe it as living in a dimension parallel to ours.");
+const u8 gPalkiaPokedexTextUnused[] = _("");
+
+const u8 gGiratinaPokedexText[] = _(
+    "It was banished for its violence. It watches the world from a strange dimension beyond ordinary space.");
+const u8 gGiratinaPokedexTextUnused[] = _("");
+
+

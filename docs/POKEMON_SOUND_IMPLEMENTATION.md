@@ -29,6 +29,36 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - Cosmic Collapse: cosmic invaders arrive; capture the Gods at their story locations to close the rift.
 - Reserve three later major events without inventing their story content.
 
+### Original Pokemon design pack (Update 3)
+These six entries are approved implementation drafts. They are not playable species until their species constants, National Dex IDs, stats, abilities, learnsets, evolutions, cries, front/back sprites, palettes, and Pokédex records are integrated and the ROM builds.
+
+| Species | Type | Category and concept | Ability draft | Base stat total |
+|---|---|---|---|---:|
+| Sonowl | Sound/Flying | Echo Owl; a nocturnal owl that sends sonar-like sound rings through forests. | Keen Eye / Soundproof | 390 |
+| Nebulyn | Cosmic/Psychic | Nebula Pokémon; a small floating creature surrounded by orbiting star-lights. | Levitate / Synchronize | 420 |
+| Prismite | Crystal/Rock | Prism Pokémon; a compact mineral creature protected by faceted crystal plates. | Sturdy / Clear Body | 400 |
+| Cindread | Demon/Fire | Cinder Pokémon; a mischievous shadow creature with a smoky ember mane. | Flash Fire / Intimidate | 420 |
+| Seraphin | Angel/Flying | Halo Pokémon; a gentle sky guardian with luminous feather patterns. | Serene Grace / Natural Cure | 430 |
+| Auralith | God/Psychic | Celestial Pokémon; a rare guardian said to hear and preserve the world's balance. | Pressure / Synchronize | 500 |
+
+Proposed stat spreads (HP / Attack / Defense / Sp. Atk / Sp. Def / Speed):
+- Sonowl: 70 / 55 / 55 / 75 / 65 / 70.
+- Nebulyn: 65 / 45 / 60 / 90 / 80 / 80.
+- Prismite: 65 / 70 / 100 / 45 / 85 / 40.
+- Cindread: 70 / 85 / 55 / 80 / 55 / 75.
+- Seraphin: 75 / 55 / 70 / 80 / 85 / 65.
+- Auralith: 90 / 70 / 90 / 110 / 100 / 40.
+
+Evolution drafts:
+- Sonowl evolves from a small pre-evolution, Hushhoot, at level  twenties (provisional level 24).
+- Nebulyn evolves from a small pre-evolution, Neblet, at level 28.
+- Prismite evolves from a small pre-evolution, Shardlet, using a Moon Stone (provisional).
+- Cindread evolves from a small pre-evolution, Emberimp, at level 30.
+- Seraphin evolves from a small pre-evolution, Halolet, with high friendship during daytime (provisional).
+- Auralith is a standalone rare Mythical-style species; no evolution planned.
+
+The pre-evolution names and methods are proposals, not final assets. Keep this pack lightweight and suitable for the GBA's sprite and memory limits. Final type effectiveness, move pools, and stat balance still require battle testing.
+
 ## Player character customization
 - Character creation is required at the start of a new game; the player must customize their character before beginning the adventure.
 - The player can reopen character customization at any time during the game, rather than being locked to the initial choices.

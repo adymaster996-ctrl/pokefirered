@@ -1799,6 +1799,12 @@ static u8 GetPokemonSoundStarterThirdType(u16 species)
         return TYPE_ANGEL;
     case SPECIES_AURALITH:
         return TYPE_GOD;
+    case SPECIES_AURALITH:
+    case SPECIES_ARCEUS:
+    case SPECIES_DIALGA:
+    case SPECIES_PALKIA:
+    case SPECIES_GIRATINA:
+        return TYPE_GOD;
 
     // Existing Pokemon Sound species with a fixed third type. Their original
     // primary and secondary types remain unchanged.

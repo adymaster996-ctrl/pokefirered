@@ -11000,9 +11000,10 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaDark[] =
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaFusion[] = {
     // Combined Mega form: final stage after Mega Light and Mega Dark.
-    { .iv = 255, .lvl = 90, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
+    { .iv = 255, .lvl = 95, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaCorrupted[] = {
-    { .iv = 255, .lvl = 80, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_RECOVER} },
+    // Corrupted Necrozma remains a separate encounter party for later story use.
+    { .iv = 255, .lvl = 92, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_CALM_MIND} },
 };

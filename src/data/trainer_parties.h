@@ -4142,32 +4142,38 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BossGiovanni2[] = {
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderGiovanni[] = {
     {
-        .iv = 0,
-        .lvl = 45,
+        .iv = 100,
+        .lvl = 48,
         .species = SPECIES_LUNATONE,
         .moves = {MOVE_PSYCHIC, MOVE_ROCK_SLIDE, MOVE_COSMIC_POWER, MOVE_LIGHT_SCREEN},
     },
     {
-        .iv = 0,
-        .lvl = 44,
+        .iv = 100,
+        .lvl = 49,
         .species = SPECIES_SOLROCK,
         .moves = {MOVE_PSYCHIC, MOVE_ROCK_SLIDE, MOVE_COSMIC_POWER, MOVE_SUNNY_DAY},
     },
     {
-        .iv = 0,
-        .lvl = 46,
+        .iv = 100,
+        .lvl = 50,
         .species = SPECIES_DEOXYS,
         .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_COSMIC_POWER, MOVE_ROCK_SLIDE},
     },
     {
-        .iv = 0,
-        .lvl = 47,
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_NEBULYN,
+        .moves = {MOVE_PSYCHIC, MOVE_CONFUSION, MOVE_CALM_MIND, MOVE_RECOVER},
+    },
+    {
+        .iv = 100,
+        .lvl = 51,
         .species = SPECIES_LUNATONE,
         .moves = {MOVE_PSYCHIC, MOVE_ROCK_SLIDE, MOVE_COSMIC_POWER, MOVE_HYPNOSIS},
     },
     {
-        .iv = 0,
-        .lvl = 50,
+        .iv = 100,
+        .lvl = 53,
         .species = SPECIES_SOLROCK,
         .moves = {MOVE_PSYCHIC, MOVE_ROCK_SLIDE, MOVE_COSMIC_POWER, MOVE_SOLAR_BEAM},
     },

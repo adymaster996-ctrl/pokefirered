@@ -35,7 +35,6 @@
 #include "constants/pokemon.h"
 #include "constants/trainers.h"
 #include "constants/flags.h"
-#include "constants/types.h"
 
 enum {
     TRANSITION_TYPE_NORMAL,

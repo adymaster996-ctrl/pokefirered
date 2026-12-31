@@ -427,5 +427,7 @@ const u16 *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_DIALGA] = sDialgaLevelUpLearnset,
     [SPECIES_PALKIA] = sPalkiaLevelUpLearnset,
     [SPECIES_GIRATINA] = sGiratinaLevelUpLearnset,
+    [SPECIES_ETERNATUS] = sEternatusLevelUpLearnset,
+    [SPECIES_NECROZMA] = sNecrozmaLevelUpLearnset,
 
 };

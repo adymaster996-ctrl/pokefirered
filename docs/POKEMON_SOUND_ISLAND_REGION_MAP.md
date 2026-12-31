@@ -62,7 +62,7 @@ Do not move Giratina into Origin Forme before Arceus defeats him. The Origin For
 
 - [x] Record the eight-town island layout and floating-island League concept.
 - [x] Record Gym 4 as Grass-type.
-- [x] Record the seven-Gym, four Elite Four room, Champion progression and healing centres.
+- [x] Record the eight-Gym, four Elite Four room, Champion progression and healing centres.
 - [x] Record the corrected Mega Giratina / Origin Forme / Arceus sequence and Antimatter Realm postgame.
 - [ ] Create and connect the actual island overworld maps and town interiors.
 - [ ] Build the floating-island League, four healing-equipped Elite Four rooms, and Champion's Room.

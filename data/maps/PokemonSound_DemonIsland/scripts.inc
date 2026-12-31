@@ -61,7 +61,6 @@ PokemonSound_DemonIsland_EventScript_KYOGRE::
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_DemonIsland_EventScript_KYOGREDone
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, PokemonSound_DemonIsland_EventScript_KYOGREDone
 	release
 	end
 

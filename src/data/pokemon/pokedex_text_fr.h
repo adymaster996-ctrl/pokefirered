@@ -2718,3 +2718,47 @@ const u8 gDeoxysPokedexText[] = _(
     "altering its appearance.");
 
 const u8 gDeoxysPokedexTextUnused[] = _("");
+
+const u8 gHusshootPokedexText[] = _(
+    "uide lost Pokémon through forests.");
+const u8 gHusshootPokedexTextUnused[] = _("");
+
+const u8 gSonowlPokedexText[] = _(
+    "rning calls through the night sky.");
+const u8 gSonowlPokedexTextUnused[] = _("");
+
+const u8 gNebletPokedexText[] = _(
+    "thering energy from the night sky.");
+const u8 gNebletPokedexTextUnused[] = _("");
+
+const u8 gNebulynPokedexText[] = _(
+    "e cosmic energy to protect itself.");
+const u8 gNebulynPokedexTextUnused[] = _("");
+
+const u8 gShardletPokedexText[] = _(
+    "ne brightly when it senses danger.");
+const u8 gShardletPokedexTextUnused[] = _("");
+
+const u8 gPrismitePokedexText[] = _(
+    "armor grows stronger as it trains.");
+const u8 gPrismitePokedexTextUnused[] = _("");
+
+const u8 gEmberimpPokedexText[] = _(
+    "tail whenever it becomes excited.");
+const u8 gEmberimpPokedexTextUnused[] = _("");
+
+const u8 gCindreadPokedexText[] = _(
+    "glowing embers wherever it walks.");
+const u8 gCindreadPokedexTextUnused[] = _("");
+
+const u8 gHaloletPokedexText[] = _(
+    "t gently calms frightened Pokémon.");
+const u8 gHaloletPokedexTextUnused[] = _("");
+
+const u8 gSeraphinPokedexText[] = _(
+    "okémon and restores their courage.");
+const u8 gSeraphinPokedexTextUnused[] = _("");
+
+const u8 gAuralithPokedexText[] = _(
+    "Its presence can calm wild storms.");
+const u8 gAuralithPokedexTextUnused[] = _("");

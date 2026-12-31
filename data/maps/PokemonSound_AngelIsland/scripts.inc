@@ -95,7 +95,34 @@ PokemonSound_AngelIsland_Text_InformantNoDemon::
 	.string "The informant keeps their distance. They are not looking for you.$"
 
 PokemonSound_AngelIsland_Text_InformantNoMission::
-	.string "The informant whispers: "Come back when your commander has given you an assignment."$"
+	.string "The informant whispers: Come back when your commander has given you an assignment.$"
 
 PokemonSound_AngelIsland_Text_DemonIntel::
-	.string "The informant quietly shares Team Angel's defensive preparations. "Take this information back to your commander. I hope you understand what your faction intends to do with it."$"
+	.string "The informant quietly shares Team Angel's defensive preparations. Take this information back to your commander. I hope you understand what your faction intends to do with it.$"
+
+PokemonSound_AngelIsland_EventScript_GROUDON::
+	lock
+	faceplayer
+	msgbox PokemonSound_AngelIsland_Text_GROUDON, MSGBOX_DEFAULT
+	seteventmon SPECIES_GROUDON, 70
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_AngelIsland_EventScript_GROUDONDone
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, PokemonSound_AngelIsland_EventScript_GROUDONDone
+	release
+	end
+
+PokemonSound_AngelIsland_EventScript_GROUDONDone::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_GROUDON
+	msgbox PokemonSound_AngelIsland_Text_GROUDONDone, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_AngelIsland_Text_GROUDON::
+	.string "A legendary presence stirs... GROUDON appears!$"
+
+PokemonSound_AngelIsland_Text_GROUDONDone::
+	.string "GROUDON has returned to the island's depths.$"

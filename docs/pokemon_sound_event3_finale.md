@@ -9,7 +9,7 @@ This document records the approved Event 3 finale design. It is a development sp
 - Ten Pokémon are permanently corrupted and cannot be cured.
 - The five permanently corrupted Gods are Eternatus, Kyogre, Groudon, Rayquaza, and Necrozma.
 - Arceus, God of All Pokémon, remains uncorrupted and is the only uncorrupted God in the final conflict.
-- Five additional ordinary Pokémon are permanently corrupted. Their identities must be finalized separately; do not silently treat the existing ten-species encounter table as the final permanent-corruption roster.
+- Five additional ordinary Pokémon are permanently corrupted: Houndoom, Banette, Dusclops, Sableye, and Absol. They cannot be cured.
 
 ## Event 3: Cosmic Collapse
 

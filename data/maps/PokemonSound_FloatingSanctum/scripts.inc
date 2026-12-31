@@ -255,3 +255,88 @@ PokemonSound_FloatingSanctum_Text_CELEBI::
 PokemonSound_FloatingSanctum_Text_CELEBICaught::
 	.string "CELEBI has joined your team!$"
 
+
+
+PokemonSound_FloatingSanctum_EventScript_RAIKOU::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_RAIKOU, MSGBOX_DEFAULT
+	playmoncry SPECIES_RAIKOU, CRY_MODE_ENCOUNTER
+	waitmoncry
+	seteventmon SPECIES_RAIKOU, 60
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_RAIKOUGot
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_RAIKOUGot::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_RAIKOU
+	msgbox PokemonSound_FloatingSanctum_Text_RAIKOUGot, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_RAIKOU::
+	.string "A flash of lightning crosses the sky... RAIKOU appears!$"
+
+PokemonSound_FloatingSanctum_Text_RAIKOUGot::
+	.string "RAIKOU has joined your team!$"
+
+PokemonSound_FloatingSanctum_EventScript_ENTEI::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_ENTEI, MSGBOX_DEFAULT
+	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER
+	waitmoncry
+	seteventmon SPECIES_ENTEI, 60
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_ENTEIGot
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_ENTEIGot::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_ENTEI
+	msgbox PokemonSound_FloatingSanctum_Text_ENTEIGot, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_ENTEI::
+	.string "A roar echoes across the sanctum... ENTEI appears!$"
+
+PokemonSound_FloatingSanctum_Text_ENTEIGot::
+	.string "ENTEI has joined your team!$"
+
+PokemonSound_FloatingSanctum_EventScript_SUICUNE::
+	lock
+	faceplayer
+	msgbox PokemonSound_FloatingSanctum_Text_SUICUNE, MSGBOX_DEFAULT
+	playmoncry SPECIES_SUICUNE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	seteventmon SPECIES_SUICUNE, 60
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, PokemonSound_FloatingSanctum_EventScript_SUICUNEGot
+	release
+	end
+
+PokemonSound_FloatingSanctum_EventScript_SUICUNEGot::
+	setflag FLAG_POKEMON_SOUND_FOUGHT_SUICUNE
+	msgbox PokemonSound_FloatingSanctum_Text_SUICUNEGot, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_SUICUNE::
+	.string "A cool mist gathers... SUICUNE appears!$"
+
+PokemonSound_FloatingSanctum_Text_SUICUNEGot::
+	.string "SUICUNE has joined your team!$"

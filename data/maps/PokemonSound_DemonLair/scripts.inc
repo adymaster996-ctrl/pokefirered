@@ -23,6 +23,7 @@ PokemonSound_DemonLair_EventScript_DemonMissionWaiting::
 	end
 
 PokemonSound_DemonLair_EventScript_DemonMissionComplete::
+	setflag FLAG_POKEMON_SOUND_DEMON_MISSION_COMPLETE
 	msgbox PokemonSound_DemonLair_Text_DemonComplete, MSGBOX_DEFAULT
 	release
 	end

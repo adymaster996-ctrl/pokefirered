@@ -151,3 +151,23 @@ Only these eight workstreams are active for the remaining Pokémon Sound develop
 8. Events 1, 2, and 3, including their required story battles, flags, encounters, and persistent world changes.
 
 Do not restart work on unrelated features from earlier planning. Existing work must still be audited and tested in-game; documentation or encounter-table entries alone do not count as completed gameplay.
+
+
+## Existing battle-team source audit (2026-12-31)
+
+The current source tree already contains the following custom trainer-party mappings; these are implemented in source but still require in-game balance and progression testing:
+
+| Battle | Trainer mapping / theme | Source status |
+|---|---|---|
+| Gym 1 | Brock trainer slot — Fire | Custom party present |
+| Gym 2 | Misty trainer slot — Water | Custom party present |
+| Gym 3 | Lt. Surge trainer slot — Dragon | Custom party present |
+| Gym 4 | Erika trainer slot — Grass | Custom party present |
+| Gym 5 | Koga trainer slot — Fairy | Custom party present |
+| Gym 6 | Sabrina trainer slot — Sound | Custom party present |
+| Gym 7 | Blaine trainer slot — Crystal | Custom party present |
+| Gym 8 | Giovanni trainer slot — Cosmic | Custom party present |
+| Elite Four | Lorelei slot — Demon; Bruno slot — Angel; Agatha slot — Sound; Lance slot — Crystal | Five-member custom parties present |
+| Champion | Three six-member first-champion parties, one per starter choice | Starter-dependent parties present |
+
+The custom Gym map scripts call the matching trainer slots. The Elite Four room objects point to the existing League battle scripts and their corresponding trainer slots. This audit confirms source definitions and references only; it does not certify that the battles are balanced or that the complete League progression has been tested in-game.

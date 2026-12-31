@@ -1,4 +1,5 @@
 #include "global.h"
+#include "random.h"
 #include "task.h"
 #include "help_system.h"
 #include "overworld.h"
@@ -33,6 +34,8 @@
 #include "constants/songs.h"
 #include "constants/pokemon.h"
 #include "constants/trainers.h"
+#include "constants/flags.h"
+#include "constants/types.h"
 
 enum {
     TRANSITION_TYPE_NORMAL,
@@ -246,6 +249,31 @@ void StartWildBattle(void)
 
 static void DoStandardWildBattle(void)
 {
+    u16 species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
+    u8 isCorrupted = FALSE;
+
+    // While the Antimatter Rift is open, ordinary wild encounters have a
+    // 35% chance to become temporarily corrupted. Permanent corrupted species
+    // are already marked in CreateMon and are not rerolled here.
+    if (FlagGet(FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN)
+     && species != SPECIES_HOUNDOOM
+     && species != SPECIES_BANETTE
+     && species != SPECIES_DUSCLOPS
+     && species != SPECIES_SABLEYE
+     && species != SPECIES_ABSOL
+     && species != SPECIES_KYOGRE
+     && species != SPECIES_GROUDON
+     && species != SPECIES_RAYQUAZA
+     && species != SPECIES_ETERNATUS
+     && species != SPECIES_NECROZMA
+     && Random() % 100 < 35)
+    {
+        u16 thirdType = TYPE_COSMIC;
+        isCorrupted = TRUE;
+        SetMonData(&gEnemyParty[0], MON_DATA_THIRD_TYPE, &thirdType);
+        SetMonData(&gEnemyParty[0], MON_DATA_IS_CORRUPTED, &isCorrupted);
+    }
+
     LockPlayerFieldControls();
     FreezeObjectEvents();
     StopPlayerAvatar();

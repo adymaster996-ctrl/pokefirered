@@ -53,6 +53,7 @@ PokemonSound_FloatingIsland_EventScript_CosmicFinal::
 	end
 
 PokemonSound_FloatingIsland_EventScript_CosmicAftermath::
+	setflag FLAG_POKEMON_SOUND_EVENT_3_FINAL_COMPLETE
 	msgbox PokemonSound_FloatingIsland_Text_CosmicAftermath, MSGBOX_DEFAULT
 	release
 	end

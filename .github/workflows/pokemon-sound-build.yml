@@ -30,12 +30,12 @@ jobs:
           sudo apt-get install -y gcc-arm-none-eabi binutils-arm-none-eabi libpng-dev libyaml-dev
 
       - name: Build FireRed ROM
-        run: make -j2 all
+        run: make -j2 firered_rev1_modern
 
       - name: Upload ROM build artifact
         uses: actions/upload-artifact@v4
         with:
           name: pokemon-sound-firered-rev1
-          path: poke*.gba
+          path: pokefirered_rev1_modern.gba
           if-no-files-found: error
           retention-days: 14

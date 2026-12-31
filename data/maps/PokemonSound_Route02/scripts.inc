@@ -9,6 +9,6 @@ PokemonSound_Route02_EventScript_Traveller::
 	end
 
 PokemonSound_Route02_Text_Traveller::
-	.string "This is Ember Pass.\p"
-	.string "Warm air rises from the rocks. Volcano Town lies beyond this route.\p"
-	.string "Keep exploring the island!$"
+	.string "This is Ember Pass, the rocky road between Forest Town and Volcano Town.\p"
+	.string "The warm air comes from the volcanic hills ahead. Watch for Rock- and Fire-type Pokémon in the tall grass.\p"
+	.string "Follow the path south to reach Volcano Town and its Gym!$"

@@ -14,6 +14,7 @@ PokemonSound_FloatingSanctum_Text_Archivist::
 	.string "and Eternatus.$"
 
 PokemonSound_FloatingSanctum_EventScript_Rayquaza::
+	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_RAYQUAZA, PokemonSound_FloatingSanctum_EventScript_RayquazaAlreadyCaught
 	lock
 	faceplayer
 	msgbox PokemonSound_FloatingSanctum_Text_Rayquaza, MSGBOX_DEFAULT
@@ -45,6 +46,14 @@ PokemonSound_FloatingSanctum_Text_RayquazaCaught::
 
 PokemonSound_FloatingSanctum_Text_RayquazaFled::
 	.string "Rayquaza has returned to the skies.$"
+
+PokemonSound_FloatingSanctum_EventScript_RayquazaAlreadyCaught::
+	msgbox PokemonSound_FloatingSanctum_Text_RayquazaAlreadyCaught, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingSanctum_Text_RayquazaAlreadyCaught::
+	.string "Rayquaza is already safely in your party!$"
 
 PokemonSound_FloatingSanctum_EventScript_LATIOS::
 	goto_if_set FLAG_POKEMON_SOUND_FOUGHT_LATIOS, PokemonSound_FloatingSanctum_EventScript_LATIOSAlreadyCaught

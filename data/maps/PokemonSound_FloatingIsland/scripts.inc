@@ -24,6 +24,12 @@ PokemonSound_FloatingIsland_EventScript_CosmicGods::
 	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_KYOGRE, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
 	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_GROUDON, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
 	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_RAYQUAZA, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_REGIROCK, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_REGICE, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_REGISTEEL, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_LATIAS, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_LATIOS, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
+	goto_if_unset FLAG_POKEMON_SOUND_FOUGHT_JIRACHI, PokemonSound_FloatingIsland_EventScript_CosmicGodsWaiting
 	setflag FLAG_POKEMON_SOUND_EVENT_3_GODS_GATHERED
 	msgbox PokemonSound_FloatingIsland_Text_CosmicGods, MSGBOX_DEFAULT
 	release
@@ -62,7 +68,7 @@ PokemonSound_FloatingIsland_Text_CosmicBegin::
 	.string "The researcher studies a wave of dark energy. Team Cosmic has opened the Antimatter Rift! Cosmic Pokémon are appearing across the islands, and ordinary Pokémon are becoming corrupted. Eternatus, the God of Matter, leads the invasion. The crisis has begun!$"
 
 PokemonSound_FloatingIsland_Text_CosmicGodsWaiting::
-	.string "The researcher says three corrupted Gods must be found and captured first: Kyogre, Groudon, and Rayquaza. Search Demon Island, Angel Island, and the Floating Sanctum.$"
+	.string "Capture the nine available Legendary Pokémon on the islands: Kyogre, Groudon, Rayquaza, Regirock, Regice, Registeel, Latias, Latios, and Jirachi. Their power is needed before the rift can be approached.$"
 
 PokemonSound_FloatingIsland_Text_CosmicGods::
 	.string "The researcher explains that the God Pokémon must be found and captured before the corruption reaches them. Five Gods are already corrupted: Eternatus, Kyogre, Groudon, Rayquaza, and Necrozma. Arceus remains uncorrupted. Search the islands and gather the Gods' power.$"

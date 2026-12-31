@@ -4,9 +4,68 @@ PokemonSound_FloatingIsland_MapScripts::
 PokemonSound_FloatingIsland_EventScript_Researcher::
 	lock
 	faceplayer
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_3_FINAL_COMPLETE, PokemonSound_FloatingIsland_EventScript_CosmicAftermath
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_3_NECROZMA_CORRUPTED, PokemonSound_FloatingIsland_EventScript_CosmicFinal
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_3_NECROZMA_FORMS, PokemonSound_FloatingIsland_EventScript_CosmicForms
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN, PokemonSound_FloatingIsland_EventScript_CosmicRift
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_3_GODS_GATHERED, PokemonSound_FloatingIsland_EventScript_CosmicGods
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_2_ARCEUS_RESCUE, PokemonSound_FloatingIsland_EventScript_CosmicBegin
 	msgbox PokemonSound_FloatingIsland_Text_Researcher, MSGBOX_NPC
 	release
 	end
+
+PokemonSound_FloatingIsland_EventScript_CosmicBegin::
+	setflag FLAG_POKEMON_SOUND_EVENT_3_STARTED
+	msgbox PokemonSound_FloatingIsland_Text_CosmicBegin, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingIsland_EventScript_CosmicGods::
+	setflag FLAG_POKEMON_SOUND_EVENT_3_GODS_GATHERED
+	msgbox PokemonSound_FloatingIsland_Text_CosmicGods, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingIsland_EventScript_CosmicRift::
+	setflag FLAG_POKEMON_SOUND_EVENT_3_RIFT_OPEN
+	msgbox PokemonSound_FloatingIsland_Text_CosmicRift, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingIsland_EventScript_CosmicForms::
+	setflag FLAG_POKEMON_SOUND_EVENT_3_NECROZMA_FORMS
+	msgbox PokemonSound_FloatingIsland_Text_CosmicForms, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingIsland_EventScript_CosmicFinal::
+	setflag FLAG_POKEMON_SOUND_EVENT_3_NECROZMA_CORRUPTED
+	msgbox PokemonSound_FloatingIsland_Text_CosmicFinal, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingIsland_EventScript_CosmicAftermath::
+	msgbox PokemonSound_FloatingIsland_Text_CosmicAftermath, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingIsland_Text_CosmicBegin::
+	.string "The researcher studies a wave of dark energy. Team Cosmic has opened the Antimatter Rift! Cosmic Pokémon are appearing across the islands, and ordinary Pokémon are becoming corrupted. Eternatus, the God of Matter, leads the invasion. The crisis has begun!$"
+
+PokemonSound_FloatingIsland_Text_CosmicGods::
+	.string "The researcher explains that the God Pokémon must be found and captured before the corruption reaches them. Five Gods are already corrupted: Eternatus, Kyogre, Groudon, Rayquaza, and Necrozma. Arceus remains uncorrupted. Search the islands and gather the Gods' power.$"
+
+PokemonSound_FloatingIsland_Text_CosmicRift::
+	.string "The power gathered from the God Pokémon reveals the path to the Antimatter Rift. The rift is unstable, and Necrozma waits within it. Defeat corrupted ordinary Pokémon to restore them, but the five corrupted Gods cannot be restored this way.$"
+
+PokemonSound_FloatingIsland_Text_CosmicForms::
+	.string "Necrozma emerges as the God of Light, twisted by corruption. Its six forms await: Mega Light and Mega Dark together, Mega Black, Mega White, the combined Mega Black-and-White form, and Corrupted Normal Necrozma. The final confrontation begins!$"
+
+PokemonSound_FloatingIsland_Text_CosmicFinal::
+	.string "The light of Necrozma is consumed by the rift. The corruption spreads through the battlefield, and the final form is revealed: Corrupted Normal Necrozma. The fate of the islands rests on the Gods and the player.$"
+
+PokemonSound_FloatingIsland_Text_CosmicAftermath::
+	.string "The Cosmic Collapse is over. The Antimatter Rift is sealed, and the islands begin to recover. The God Pokémon's power has restored balance to the world.$"
 
 PokemonSound_FloatingIsland_EventScript_Pilgrim::
 	lock
@@ -89,3 +148,4 @@ PokemonSound_FloatingIsland_Text_WarFinale::
 
 PokemonSound_FloatingIsland_Text_WarAftermath::
 	.string "The Angel and Demon lands remain part of the world. Their people are rebuilding, and the war will not begin again.$"
+

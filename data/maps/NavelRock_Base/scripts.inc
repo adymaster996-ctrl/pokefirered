@@ -67,6 +67,11 @@ NavelRock_Base_EventScript_Lugia::
 	release
 	end
 
+NavelRock_Base_EventScript_CaughtLugia::
+	setflag FLAG_FOUGHT_LUGIA
+	release
+	end
+
 NavelRock_Base_EventScript_DefeatedLugia::
 	setflag FLAG_LUGIA_FLEW_AWAY
 	setvar VAR_0x8004, SPECIES_LUGIA

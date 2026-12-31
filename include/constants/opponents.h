@@ -756,6 +756,7 @@
 //       only space for 25 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
+#define TRAINER_POKEMON_SOUND_CORRUPTED_ETERNATUS    754
 #define TRAINER_POKEMON_SOUND_NECROZMA_LIGHT             748
 #define TRAINER_POKEMON_SOUND_NECROZMA_DARK              749
 #define TRAINER_POKEMON_SOUND_NECROZMA_BLACK             750
@@ -763,7 +764,7 @@
 #define TRAINER_POKEMON_SOUND_NECROZMA_FUSION            752
 #define TRAINER_POKEMON_SOUND_NECROZMA_CORRUPTED         753
 
-#define NUM_TRAINERS                             754
+#define NUM_TRAINERS                             755
 #define MAX_TRAINERS_COUNT                       768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

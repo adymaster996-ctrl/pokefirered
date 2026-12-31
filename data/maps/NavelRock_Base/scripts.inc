@@ -59,7 +59,7 @@ NavelRock_Base_EventScript_Lugia::
 	waitstate
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, NavelRock_Base_EventScript_DefeatedLugia
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_ReleaseEnd
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, NavelRock_Base_EventScript_RanFromLugia
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, NavelRock_Base_EventScript_RanFromLugia
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, NavelRock_Base_EventScript_CaughtLugia

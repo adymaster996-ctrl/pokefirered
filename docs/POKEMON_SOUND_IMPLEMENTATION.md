@@ -50,7 +50,7 @@ This branch is the FireRed-based implementation workspace. The upstream FireRed 
 - [ ] Implement persistent third-type storage and migration-safe save handling.
 - [ ] Complete the curated approximately 160-Pokemon roster with valid species data, learnsets, evolutions/forms where needed, cries, front/back sprites, palettes, and Pokédex records. Do not claim a species is playable until all required data and graphics are present.
 - [ ] Add original Pokemon species representing each of the six new types; each needs a species entry, stats, abilities, moves, evolution data where applicable, cries, front/back sprites, palettes, and Pokédex text.
-- [ ] Add selected new-type variants to existing Pokemon. Per-species decisions may add a new type in an available slot or replace an existing type when deliberately specified; never change every Pokemon of an official type globally.
+- [x] Add an initial set of selected new-type variants to existing Pokemon: Whismur, Loudred, Exploud (Normal/Sound); Lunatone and Solrock (Rock/Cosmic); Geodude, Graveler, Golem (Rock/Crystal); Sableye (Ghost/Demon); Togepi and Togetic (Normal/Angel); Mew and Mewtwo (Psychic/God). These are individual species assignments, not global type replacements. Additional variants and the six original species remain pending.
 - [x] Assign fixed third types to all three starter evolution lines (Bulbasaur=Sound, Charmander=Cosmic, Squirtle=Crystal).
 - [x] Add a 15% third-type roll for ordinary Pokemon, selecting uniformly from Sound, Cosmic, Crystal, Demon, Angel, and God.
 - [x] Preserve a Pokemon's stored third type through normal evolution; evolution changes the species field without clearing the third-type data.

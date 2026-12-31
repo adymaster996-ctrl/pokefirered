@@ -32,10 +32,18 @@ jobs:
       - name: Build FireRed ROM
         run: make -j2 firered_rev1_modern
 
+      - name: Verify ROM output and record source revision
+        run: |
+          test -s pokefirered_rev1_modern.gba
+          printf 'Source commit: %s\\n' "$(git rev-parse HEAD)" > pokemon_sound_build_info.txt
+          sha256sum pokefirered_rev1_modern.gba >> pokemon_sound_build_info.txt
+
       - name: Upload ROM build artifact
         uses: actions/upload-artifact@v4
         with:
           name: pokemon-sound-firered-rev1
-          path: pokefirered_rev1_modern.gba
+          path: |
+            pokefirered_rev1_modern.gba
+            pokemon_sound_build_info.txt
           if-no-files-found: error
           retention-days: 14

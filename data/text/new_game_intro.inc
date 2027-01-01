@@ -190,7 +190,7 @@ gOakSpeech_Text_WelcomeToTheWorld::
     .string "Welcome, Trainer!\n"
     .string "Glad to meet you!\p"
     .string "Welcome to the world of POKéMON SOUND!\p"
-    .string "My name is DAX.\p"
+    .string "My name is ROHAN.\p"
     .string "I am the Pokémon researcher\n"
     .string "of the Sound Region.\p$"
 

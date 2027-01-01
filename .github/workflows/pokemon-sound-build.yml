@@ -35,7 +35,7 @@ jobs:
       - name: Verify ROM output and record source revision
         run: |
           test -s pokefirered_rev1_modern.gba
-          printf 'Source commit: %s\\n' "$(git rev-parse HEAD)" > pokemon_sound_build_info.txt
+          printf 'Source commit: %s\n' "$(git rev-parse HEAD)" > pokemon_sound_build_info.txt
           sha256sum pokefirered_rev1_modern.gba >> pokemon_sound_build_info.txt
 
       - name: Upload ROM build artifact

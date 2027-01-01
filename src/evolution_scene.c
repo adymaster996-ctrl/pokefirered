@@ -777,6 +777,11 @@ static void Task_EvolutionScene(u8 taskId)
             PlayBGM(MUS_EVOLVED);
             gTasks[taskId].tState++;
             SetMonData(mon, MON_DATA_SPECIES, (void *)(&gTasks[taskId].tPostEvoSpecies));
+            {
+                u8 thirdType = GetPokemonSoundStarterThirdType(gTasks[taskId].tPostEvoSpecies);
+                if (thirdType != TYPE_NONE)
+                    SetMonData(mon, MON_DATA_THIRD_TYPE, &thirdType);
+            }
             CalculateMonStats(mon);
             EvolutionRenameMon(mon, gTasks[taskId].tPreEvoSpecies, gTasks[taskId].tPostEvoSpecies);
             GetSetPokedexFlag(SpeciesToNationalPokedexNum(gTasks[taskId].tPostEvoSpecies), FLAG_SET_SEEN);
@@ -1211,6 +1216,11 @@ static void Task_TradeEvolutionScene(u8 taskId)
             PlayFanfare(MUS_EVOLVED);
             gTasks[taskId].tState++;
             SetMonData(mon, MON_DATA_SPECIES, (&gTasks[taskId].tPostEvoSpecies));
+            {
+                u8 thirdType = GetPokemonSoundStarterThirdType(gTasks[taskId].tPostEvoSpecies);
+                if (thirdType != TYPE_NONE)
+                    SetMonData(mon, MON_DATA_THIRD_TYPE, &thirdType);
+            }
             CalculateMonStats(mon);
             EvolutionRenameMon(mon, gTasks[taskId].tPreEvoSpecies, gTasks[taskId].tPostEvoSpecies);
             GetSetPokedexFlag(SpeciesToNationalPokedexNum(gTasks[taskId].tPostEvoSpecies), FLAG_SET_SEEN);

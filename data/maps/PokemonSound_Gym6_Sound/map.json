@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_GYM6_SOUND",
-  "name": "Sound Gym",
+  "name": "PokemonSound_Gym6_Sound",
   "layout": "LAYOUT_SAFFRON_CITY_GYM",
   "music": "MUS_GYM",
   "region_map_section": "MAPSEC_NONE",

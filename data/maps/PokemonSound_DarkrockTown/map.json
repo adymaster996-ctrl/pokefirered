@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_DARKROCK_TOWN",
-  "name": "Darkrock Town",
+  "name": "PokemonSound_DarkrockTown",
   "layout": "LAYOUT_FUCHSIA_CITY",
   "music": "MUS_FUCHSIA",
   "region_map_section": "MAPSEC_FUCHSIA_CITY",

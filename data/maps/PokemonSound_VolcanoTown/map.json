@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_VOLCANO_TOWN",
-  "name": "Volcano Town",
+  "name": "PokemonSound_VolcanoTown",
   "layout": "LAYOUT_VERMILION_CITY",
   "music": "MUS_VERMILLION",
   "region_map_section": "MAPSEC_VERMILION_CITY",

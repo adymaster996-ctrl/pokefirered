@@ -455,4 +455,6 @@ const struct CompressedSpritePalette gMonPaletteTable[] =
     SPECIES_PAL(DIALGA, gMonPalette_Dragonite),
     SPECIES_PAL(PALKIA, gMonPalette_Kyogre),
     SPECIES_PAL(GIRATINA, gMonPalette_Gengar),
+    SPECIES_PAL(ETERNATUS, gMonPalette_Rayquaza),
+    SPECIES_PAL(NECROZMA, gMonPalette_Deoxys),
 };

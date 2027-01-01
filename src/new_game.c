@@ -81,8 +81,9 @@ static void ClearBattleTower(void)
 
 static void WarpToPlayersRoom(void)
 {
-    // Pokémon Sound begins in Starter Town, not the original FireRed bedroom.
-    SetWarpDestination(MAP_GROUP(MAP_POKEMON_SOUND_STARTER_TOWN), MAP_NUM(MAP_POKEMON_SOUND_STARTER_TOWN), -1, 15, 25);
+    // Begin directly in Professor Rohan's lab and run the custom starter scene.
+    VarSet(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1);
+    SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), -1, 6, 12);
     WarpIntoMap();
 }
 

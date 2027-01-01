@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_ROUTE06",
-  "name": "Route 06",
+  "name": "PokemonSound_Route06",
   "layout": "LAYOUT_FIVE_ISLAND_MEADOW",
   "music": "MUS_ROUTE1",
   "region_map_section": "MAPSEC_CAPE_BRINK",

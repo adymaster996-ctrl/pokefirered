@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_GYM1_FIRE",
-  "name": "PokemonSound_Gym1_Fire",
+  "name": "Fire Gym",
   "layout": "LAYOUT_PEWTER_CITY_GYM",
   "music": "MUS_GYM",
   "region_map_section": "MAPSEC_NONE",

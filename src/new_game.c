@@ -81,7 +81,8 @@ static void ClearBattleTower(void)
 
 static void WarpToPlayersRoom(void)
 {
-    SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), MAP_NUM(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), -1, 6, 6);
+    // Pokémon Sound begins in Starter Town, not the original FireRed bedroom.
+    SetWarpDestination(MAP_GROUP(MAP_POKEMON_SOUND_STARTER_TOWN), MAP_NUM(MAP_POKEMON_SOUND_STARTER_TOWN), -1, 15, 25);
     WarpIntoMap();
 }
 

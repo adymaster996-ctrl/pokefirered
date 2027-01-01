@@ -1781,20 +1781,14 @@ void CreateMon(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 hasFix
 }
 
 // Return the fixed third type for the three Pokemon Sound starter lines.
-static u8 GetPokemonSoundStarterThirdType(u16 species)
+u8 GetPokemonSoundStarterThirdType(u16 species)
 {
     switch (species)
     {
-    case SPECIES_BULBASAUR:
-    case SPECIES_IVYSAUR:
     case SPECIES_VENUSAUR:
         return TYPE_SOUND;
-    case SPECIES_CHARMANDER:
-    case SPECIES_CHARMELEON:
     case SPECIES_CHARIZARD:
         return TYPE_COSMIC;
-    case SPECIES_SQUIRTLE:
-    case SPECIES_WARTORTLE:
     case SPECIES_BLASTOISE:
         return TYPE_CRYSTAL;
 
@@ -1919,10 +1913,13 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
     SetBoxMonData(boxMon, MON_DATA_LANGUAGE, &gGameLanguage);
     SetBoxMonData(boxMon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
     SetBoxMonData(boxMon, MON_DATA_SPECIES, &species);
-    // Starters always receive their fixed third type. Other species get
-    // an independent 15% chance to receive one of the six Pokemon Sound types.
+    // Starter lines gain their custom third type only at the final evolution.
+    // Other species retain the independent 15% chance for a custom third type.
     value = GetPokemonSoundStarterThirdType(species);
-    if (value == TYPE_NONE)
+    if (value == TYPE_NONE
+     && species != SPECIES_BULBASAUR && species != SPECIES_IVYSAUR
+     && species != SPECIES_CHARMANDER && species != SPECIES_CHARMELEON
+     && species != SPECIES_SQUIRTLE && species != SPECIES_WARTORTLE)
         value = TryAssignRandomThirdType();
     SetBoxMonData(boxMon, MON_DATA_THIRD_TYPE, &value);
     SetBoxMonData(boxMon, MON_DATA_EXP, &gExperienceTables[gSpeciesInfo[species].growthRate][level]);

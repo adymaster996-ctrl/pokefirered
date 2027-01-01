@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_STARTER_TOWN",
-  "name": "PokemonSound_StarterTown",
+  "name": "Starter Town",
   "layout": "LAYOUT_PEWTER_CITY",
   "music": "MUS_PEWTER",
   "region_map_section": "MAPSEC_PEWTER_CITY",

@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_ROUTE01",
-  "name": "PokemonSound_Route01",
+  "name": "Route 01",
   "layout": "LAYOUT_ROUTE1",
   "music": "MUS_ROUTE1",
   "region_map_section": "MAPSEC_ROUTE_1",

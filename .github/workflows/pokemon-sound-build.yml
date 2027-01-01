@@ -24,6 +24,9 @@ jobs:
       - name: Checkout Pokemon Sound
         uses: actions/checkout@v4
 
+      - name: Validate Pokémon Sound map warps
+        run: python3 tools/validate_pokemon_sound_warps.py
+
       - name: Install GBA build dependencies
         run: |
           sudo apt-get update

@@ -427,6 +427,8 @@ const struct CompressedSpriteSheet gMonFrontPicTable[] =
     SPECIES_SPRITE(DIALGA, gMonFrontPic_Dragonite),
     SPECIES_SPRITE(PALKIA, gMonFrontPic_Kyogre),
     SPECIES_SPRITE(GIRATINA, gMonFrontPic_Gengar),
+    SPECIES_SPRITE(ETERNATUS, gMonFrontPic_Rayquaza),
+    SPECIES_SPRITE(NECROZMA, gMonFrontPic_Deoxys),
     SPECIES_SPRITE(EGG, gMonFrontPic_Egg),
     SPECIES_SPRITE(UNOWN_B, gMonFrontPic_UnownB),
     SPECIES_SPRITE(UNOWN_C, gMonFrontPic_UnownC),

@@ -37,7 +37,7 @@
       "y": 18,
       "elevation": 3,
       "dest_map": "MAP_POKEMON_SOUND_FOREST_TOWN",
-      "dest_warp_id": "6"
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

@@ -36,14 +36,14 @@
       "y": 2,
       "elevation": 0,
       "dest_map": "MAP_POKEMON_SOUND_COASTAL_TOWN",
-      "dest_warp_id": "15"
+      "dest_warp_id": "2"
     },
     {
       "x": 12,
       "y": 37,
       "elevation": 0,
       "dest_map": "MAP_POKEMON_SOUND_OBSERVATORY_TOWN",
-      "dest_warp_id": "15"
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

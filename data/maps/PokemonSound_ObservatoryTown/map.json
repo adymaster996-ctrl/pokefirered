@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_OBSERVATORY_TOWN",
-  "name": "Observatory Town",
+  "name": "PokemonSound_ObservatoryTown",
   "layout": "LAYOUT_SAFFRON_CITY",
   "music": "MUS_PEWTER",
   "region_map_section": "MAPSEC_BIRTH_ISLAND",

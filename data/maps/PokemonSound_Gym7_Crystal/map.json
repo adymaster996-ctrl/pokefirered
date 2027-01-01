@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_GYM7_CRYSTAL",
-  "name": "PokemonSound_Gym7_Crystal",
+  "name": "Crystal Gym",
   "layout": "LAYOUT_CINNABAR_ISLAND_GYM",
   "music": "MUS_GYM",
   "region_map_section": "MAPSEC_NONE",

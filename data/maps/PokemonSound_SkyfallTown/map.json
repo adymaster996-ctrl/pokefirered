@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_SKYFALL_TOWN",
-  "name": "Skyfall Town",
+  "name": "PokemonSound_SkyfallTown",
   "layout": "LAYOUT_VIRIDIAN_CITY",
   "music": "MUS_PEWTER",
   "region_map_section": "MAPSEC_VIRIDIAN_CITY",

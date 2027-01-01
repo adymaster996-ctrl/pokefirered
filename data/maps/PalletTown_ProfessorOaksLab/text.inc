@@ -122,10 +122,10 @@ PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak::
     .string "from PROF. ROHAN!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCanReachNextTownWithMon::
-    .string "ROHAN: If a wild POKéMON appears,\n"
-    .string "your POKéMON can battle it.\p"
-    .string "With it at your side, you should be\n"
-    .string "able to reach the next town.$"
+    .string "ROHAN: The road beyond STARTER TOWN\n"
+    .string "leads into the wilds.\p"
+    .string "Take ROUTE 01, watch for wild POKéMON,\n"
+    .string "and grow stronger as you explore.$"
 
 PalletTown_ProfessorOaksLab_Text_OakBattleMonForItToGrow::
     .string "ROHAN: {PLAYER}, raise your young\n"

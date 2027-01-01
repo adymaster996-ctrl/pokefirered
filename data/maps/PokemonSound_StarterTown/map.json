@@ -44,6 +44,13 @@
       "elevation": 0,
       "dest_map": "MAP_POKEMON_SOUND_ROUTE01",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 33,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

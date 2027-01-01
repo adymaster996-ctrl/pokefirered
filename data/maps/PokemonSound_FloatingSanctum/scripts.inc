@@ -146,13 +146,11 @@ PokemonSound_FloatingSanctum_EventScript_RayquazaCaught::
 	end
 
 PokemonSound_FloatingSanctum_Text_Rayquaza::
-	.string "A powerful presence stirs above the
-"
+	.string "A powerful presence stirs above the\n"
 	.string "sanctum... Rayquaza descends!$"
 
 PokemonSound_FloatingSanctum_Text_RayquazaCaught::
-	.string "Rayquaza has joined your team! The
-"
+	.string "Rayquaza has joined your team! The\n"
 	.string "sanctum falls silent once more.$"
 
 PokemonSound_FloatingSanctum_Text_RayquazaFled::

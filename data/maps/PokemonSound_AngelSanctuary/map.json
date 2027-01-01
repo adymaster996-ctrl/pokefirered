@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_ANGEL_SANCTUARY",
-  "name": "Angel Sanctuary",
+  "name": "PokemonSound_AngelSanctuary",
   "layout": "LAYOUT_NAVEL_ROCK_1F",
   "music": "MUS_SEVII_ROUTE",
   "region_map_section": "MAPSEC_BIRTH_ISLAND",

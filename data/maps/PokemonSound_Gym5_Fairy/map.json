@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_GYM5_FAIRY",
-  "name": "Fairy Gym",
+  "name": "PokemonSound_Gym5_Fairy",
   "layout": "LAYOUT_FUCHSIA_CITY_GYM",
   "music": "MUS_GYM",
   "region_map_section": "MAPSEC_NONE",

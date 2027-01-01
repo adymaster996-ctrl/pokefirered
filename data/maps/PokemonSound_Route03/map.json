@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_ROUTE03",
-  "name": "Route 03",
+  "name": "PokemonSound_Route03",
   "layout": "LAYOUT_THREE_ISLAND",
   "music": "MUS_ROUTE1",
   "region_map_section": "MAPSEC_ROUTE_24",

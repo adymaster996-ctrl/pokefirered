@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_DEMON_LAIR",
-  "name": "PokemonSound_DemonLair",
+  "name": "Demon Lair",
   "layout": "LAYOUT_MT_EMBER_RUBY_PATH_1F",
   "music": "MUS_CINNABAR",
   "region_map_section": "MAPSEC_BIRTH_ISLAND",

@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_FLOATING_SANCTUM",
-  "name": "Floating Sanctum",
+  "name": "PokemonSound_FloatingSanctum",
   "layout": "LAYOUT_NAVEL_ROCK_SUMMIT",
   "music": "MUS_SEVII_ROUTE",
   "region_map_section": "MAPSEC_BIRTH_ISLAND",

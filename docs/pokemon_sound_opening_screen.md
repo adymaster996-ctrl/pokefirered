@@ -15,11 +15,11 @@ The three Pokémon should be clearly visible together on the first Pokémon Soun
 1. Show the Pokémon Sound title screen with Venusaur, Charizard, and Blastoise together.
 2. The player presses Start/A to pass the title screen.
 3. Show the main menu. Selecting New Game begins the introduction.
-4. Meet Professor Rohan in his lab.
-5. Set up the player character: choose the player appearance/gender option supported by the game and enter the character's name.
+4. Begin the character introduction and setup: choose the player character's appearance/gender option and enter the character's name.
+5. Meet Professor Rohan in his lab.
 6. Continue Professor Rohan's introduction and choose one of the three starters.
 
-The player setup must happen before the player begins exploring the world. Do not skip directly to the lab scene before the player has had the character setup step.
+The player setup must happen before the player begins exploring the world. The current game already has player gender and naming steps in its new-game introduction; preserve them and verify they still occur before the starter scene.
 
 ## Implementation and verification checklist
 

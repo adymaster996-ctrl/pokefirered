@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_CRYSTAL_TOWN",
-  "name": "Crystal Town",
+  "name": "PokemonSound_CrystalTown",
   "layout": "LAYOUT_CINNABAR_ISLAND",
   "music": "MUS_CINNABAR",
   "region_map_section": "MAPSEC_CINNABAR_ISLAND",

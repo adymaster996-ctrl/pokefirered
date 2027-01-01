@@ -14,3 +14,10 @@ PokemonSound_Gym8_Cosmic_EventScript_DefeatedLeader::
 	set_gym_trainers 8
 	goto ViridianCity_Gym_EventScript_GiveTM26
 	end
+
+PokemonSound_Gym8_Cosmic_Text_DaxIntro::
+	.string "I am DAX, the Cosmic Gym Leader! Show me how far your Pokémon have grown!$"
+PokemonSound_Gym8_Cosmic_Text_DaxDefeat::
+	.string "Incredible... You have mastered the power of the cosmos!$"
+PokemonSound_Gym8_Cosmic_Text_DaxPostBattle::
+	.string "You earned the Cosmic Badge. Keep reaching for the stars!$"

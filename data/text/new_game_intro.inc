@@ -187,28 +187,28 @@ gPikachuIntro_Text_Page3::
     .string "adventure begin!$"
 
 gOakSpeech_Text_WelcomeToTheWorld::
-    .string "Hello, there!\n"
+    .string "Welcome, Trainer!\n"
     .string "Glad to meet you!\p"
-    .string "Welcome to the world of POKéMON!\p"
-    .string "My name is OAK.\p"
-    .string "People affectionately refer to me\n"
-    .string "as the POKéMON PROFESSOR.\p$"
+    .string "Welcome to the world of POKéMON SOUND!\p"
+    .string "My name is DAX.\p"
+    .string "I am the Pokémon researcher\n"
+    .string "of the Sound Region.\p$"
 
 gOakSpeech_Text_ThisWorld::
-    .string "This world…$"
+    .string "The Sound Region…$"
 
 gOakSpeech_Text_IsInhabitedFarAndWide::
-    .string "…is inhabited far and wide by\n"
-    .string "creatures called POKéMON.\p$"
+    .string "…is filled with Pokémon and\n"
+    .string "mysteries waiting to be discovered.\p$"
 
 gOakSpeech_Text_IStudyPokemon::
-    .string "For some people, POKéMON are pets.\n"
-    .string "Others use them for battling.\p"
-    .string "As for myself…\p"
-    .string "I study POKéMON as a profession.\p$"
+    .string "Some people raise Pokémon as friends.\n"
+    .string "Others train them for battles.\p"
+    .string "As for me…\p"
+    .string "I study the strange powers found across this region.\p$"
 
 gOakSpeech_Text_TellMeALittleAboutYourself::
-    .string "But first, tell me a little about\n"
+    .string "Before your adventure begins, tell me\n"
     .string "yourself.\p$"
 
 gOakSpeech_Text_YourNameWhatIsIt::
@@ -237,7 +237,7 @@ gOakSpeech_Text_RememberRivalsName::
 
 gOakSpeech_Text_LetsGo::
     .string "{PLAYER}!\p"
-    .string "Your very own POKéMON legend is\n"
-    .string "about to unfold!\p"
+    .string "Your very own POKéMON SOUND adventure\n"
+    .string "is about to begin!\p"
     .string "A world of dreams and adventures\n"
     .string "with POKéMON awaits! Let's go!$"

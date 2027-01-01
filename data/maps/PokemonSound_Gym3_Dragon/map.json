@@ -1,6 +1,6 @@
 {
   "id": "MAP_POKEMON_SOUND_GYM3_DRAGON",
-  "name": "Dragon Gym",
+  "name": "PokemonSound_Gym3_Dragon",
   "layout": "LAYOUT_VERMILION_CITY_GYM",
   "music": "MUS_GYM",
   "region_map_section": "MAPSEC_NONE",

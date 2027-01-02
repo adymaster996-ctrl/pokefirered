@@ -265,6 +265,11 @@ generated: $(AUTO_GEN_TARGETS)
 %.gbapal: %.pal  ; $(GFX) $< $@
 %.gbapal: %.png  ; $(GFX) $< $@
 %.lz:     %      ; $(GFX) $< $@
+
+# Hoopa's compressed assets must be word-aligned for INCBIN_U32.
+graphics/pokemon/hoopa/%.lz: graphics/pokemon/hoopa/%
+	$(GFX) $< $@
+	python3 -c 'import os,sys; p=sys.argv[1]; n=os.path.getsize(p); open(p, "ab").write(b"\\0" * (-n % 4))' $@
 %.rl:     %      ; $(GFX) $< $@
 
 clean-generated:

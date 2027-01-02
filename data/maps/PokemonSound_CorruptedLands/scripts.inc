@@ -27,7 +27,14 @@ PokemonSound_CorruptedLands_EventScript_Researcher::
 	goto PokemonSound_CorruptedLands_EventScript_Event5Awakens
 
 PokemonSound_CorruptedLands_EventScript_Event7Briefing::
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_7_BRIEFING_SEEN, PokemonSound_CorruptedLands_EventScript_Event7Status
+	setflag FLAG_POKEMON_SOUND_EVENT_7_BRIEFING_SEEN
 	msgbox PokemonSound_CorruptedLands_Text_Event7Briefing, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_CorruptedLands_EventScript_Event7Status::
+	msgbox PokemonSound_CorruptedLands_Text_Event7Status, MSGBOX_DEFAULT
 	release
 	end
 
@@ -484,6 +491,9 @@ PokemonSound_CorruptedLands_EventScript_Event6FinalRetry::
 	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
 	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
 
+
+PokemonSound_CorruptedLands_Text_Event7Status::
+	.string "The Finale is still unfolding. The allied Gods are holding the line while the worldwide battle against corruption continues. The Lord of All Lords is preparing to seal the portals.$"
 
 PokemonSound_CorruptedLands_Text_Event7Briefing::
 	.string "EVENT 7 — THE FINALE. The corruption has spread worldwide, and Pokémon everywhere are fighting back. The Gods are battling one another. You escaped with the real Mega Arceus and the Creation Trio: Mega Dialga, Mega Palkia and Mega Giratina. Your allies must face their evil counterparts, while Mega Mewtwo X and Mega Mewtwo Y stand against you. The Lord of All Lords will use its full power to seal the portals and defeat the corrupted Pokémon. The cost may be greater than anyone expects...$"

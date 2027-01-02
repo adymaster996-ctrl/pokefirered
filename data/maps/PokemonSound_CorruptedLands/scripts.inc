@@ -429,6 +429,7 @@ PokemonSound_CorruptedLands_EventScript_Event6Portal4::
 PokemonSound_CorruptedLands_EventScript_Event6Portal5::
 	lock
 	faceplayer
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_7_STARTED, PokemonSound_CorruptedLands_EventScript_Event6Aftermath
 	goto_if_unset FLAG_POKEMON_SOUND_EVENT_6_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
 	msgbox PokemonSound_CorruptedLands_Text_Event6Gauntlet, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_GOD_TRIO_1, PokemonSound_CorruptedLands_Text_Event6Battle, PokemonSound_CorruptedLands_Text_Event6Win, PokemonSound_CorruptedLands_EventScript_Event6Retry1, NO_MUSIC
@@ -444,7 +445,6 @@ PokemonSound_CorruptedLands_EventScript_Event6Portal5::
 	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_EVIL_MEGA_ARCEUS, PokemonSound_CorruptedLands_Text_EvilMegaBattle, PokemonSound_CorruptedLands_Text_EvilMegaBattleWin, PokemonSound_CorruptedLands_EventScript_Event6EvilArceusLose, NO_MUSIC
 	goto PokemonSound_CorruptedLands_EventScript_Event6EvilArceusDefeat
 PokemonSound_CorruptedLands_EventScript_Event6EvilArceusLose::
-	msgbox PokemonSound_CorruptedLands_Text_Event6EvilArceusOverwhelms, MSGBOX_DEFAULT
 	goto PokemonSound_CorruptedLands_EventScript_Event6EvilArceusDefeat
 PokemonSound_CorruptedLands_EventScript_Event6EvilArceusDefeat::
 	msgbox PokemonSound_CorruptedLands_Text_Event6EvilArceusOverwhelms, MSGBOX_DEFAULT
@@ -454,6 +454,11 @@ PokemonSound_CorruptedLands_EventScript_Event6EvilArceusDefeat::
 	msgbox PokemonSound_CorruptedLands_Text_Event7Begins, MSGBOX_DEFAULT
 	release
 	end
+PokemonSound_CorruptedLands_EventScript_Event6Aftermath::
+	msgbox PokemonSound_CorruptedLands_Text_Event6Aftermath, MSGBOX_DEFAULT
+	release
+	end
+
 PokemonSound_CorruptedLands_EventScript_Event6Retry1::
 	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
 	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
@@ -473,6 +478,9 @@ PokemonSound_CorruptedLands_EventScript_Event6FinalRetry::
 	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
 	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
 
+
+PokemonSound_CorruptedLands_Text_Event6Aftermath::
+	.string "The fifth portal has already been faced. EVENT 7 is underway. The allied Gods escaped with you, and the war continues.$"
 
 PokemonSound_CorruptedLands_Text_Event6Gauntlet::
 	.string "Five corrupted God squads block the path. Each squad has THREE Pokémon. Defeat all FIVE groups of three to reach the fifth portal!$"

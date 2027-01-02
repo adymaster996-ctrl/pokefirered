@@ -11031,7 +11031,7 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaCorrupte
 
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedGodsAD[] = {
-    { .iv = 255, .lvl = 90, .species = SPECIES_ARCEUS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_JUDGMENT, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SHADOW_BALL} },
+    { .iv = 255, .lvl = 90, .species = SPECIES_ARCEUS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_HYPER_BEAM, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SHADOW_BALL} },
     { .iv = 255, .lvl = 88, .species = SPECIES_DIALGA, .heldItem = ITEM_DRAGON_FANG, .moves = {MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_THUNDERBOLT, MOVE_CALM_MIND} },
 };
 

@@ -2784,3 +2784,5 @@ const u8 gEternatusPokedexText[] = _("It absorbs energy from the world around it
 const u8 gEternatusPokedexTextUnused[] = _("");
 const u8 gNecrozmaPokedexText[] = _("It gathers light to sustain itself. Legends call it the God of Light.");
 const u8 gNecrozmaPokedexTextUnused[] = _("");
+const u8 gHoopaPokedexText[] = _("The Unbounded God bends space with its rings and commands the power of sealed Pokémon.");
+const u8 gHoopaPokedexTextUnused[] = _("");

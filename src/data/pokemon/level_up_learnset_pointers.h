@@ -430,5 +430,6 @@ const u16 *const gLevelUpLearnsets[NUM_SPECIES] =
     [SPECIES_ETERNATUS] = sEternatusLevelUpLearnset,
     [SPECIES_NECROZMA] = sNecrozmaLevelUpLearnset,
     [SPECIES_HOOPA] = sHoopaLevelUpLearnset,
+    [SPECIES_HOOPA] = sHoopaLevelUpLearnset,
 
 };

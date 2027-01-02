@@ -11053,3 +11053,8 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedHexer[]
     { .iv = 180, .lvl = 70, .species = SPECIES_SABLEYE, .heldItem = ITEM_SPELL_TAG, .moves = {MOVE_SHADOW_BALL, MOVE_FAKE_OUT, MOVE_CONFUSE_RAY, MOVE_RECOVER} },
     { .iv = 180, .lvl = 71, .species = SPECIES_MIGHTYENA, .heldItem = ITEM_BLACK_GLASSES, .moves = {MOVE_CRUNCH, MOVE_TAUNT, MOVE_ROAR, MOVE_RETURN} },
 };
+
+/* Pokémon Sound Event 5: Arceus's evil twin, the Devil of All Pokémon. */
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundUltimateTwin[] = {
+    { .iv = 255, .lvl = 100, .species = SPECIES_ARCEUS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_HYPER_BEAM, MOVE_SHADOW_BALL, MOVE_EARTHQUAKE, MOVE_RECOVER} },
+};

@@ -131,3 +131,128 @@ PokemonSound_CorruptedLands_Text_NotStarted::
 
 PokemonSound_CorruptedLands_Text_BossDefeated::
 	.string "This corrupted Pokémon has already been defeated. The path ahead is safer now.$"
+
+PokemonSound_CorruptedLands_EventScript_Kyogre::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_KYOGRE_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_KYOGRE, PokemonSound_CorruptedLands_Text_KyogreIntro, PokemonSound_CorruptedLands_Text_BossDefeated, PokemonSound_CorruptedLands_EventScript_KyogreLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_KYOGRE_DEFEATED
+    msgbox PokemonSound_CorruptedLands_Text_KyogreWin, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_KyogreLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_Kyogre
+
+PokemonSound_CorruptedLands_EventScript_Groudon::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_GROUDON_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_GROUDON, PokemonSound_CorruptedLands_Text_GroudonIntro, PokemonSound_CorruptedLands_Text_BossDefeated, PokemonSound_CorruptedLands_EventScript_GroudonLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_GROUDON_DEFEATED
+    msgbox PokemonSound_CorruptedLands_Text_GroudonWin, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_GroudonLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_Groudon
+
+PokemonSound_CorruptedLands_EventScript_Rayquaza::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_RAYQUAZA_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_RAYQUAZA, PokemonSound_CorruptedLands_Text_RayquazaIntro, PokemonSound_CorruptedLands_Text_BossDefeated, PokemonSound_CorruptedLands_EventScript_RayquazaLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_RAYQUAZA_DEFEATED
+    msgbox PokemonSound_CorruptedLands_Text_RayquazaWin, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_RayquazaLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_Rayquaza
+
+PokemonSound_CorruptedLands_EventScript_Eternatus::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_ETERNATUS_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_ETERNATUS, PokemonSound_CorruptedLands_Text_EternatusIntro, PokemonSound_CorruptedLands_Text_BossDefeated, PokemonSound_CorruptedLands_EventScript_EternatusLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_ETERNATUS_DEFEATED
+    msgbox PokemonSound_CorruptedLands_Text_EternatusWin, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_EternatusLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_Eternatus
+
+PokemonSound_CorruptedLands_EventScript_Necrozma::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_NECROZMA_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_single TRAINER_POKEMON_SOUND_NECROZMA_CORRUPTED, PokemonSound_CorruptedLands_Text_NecrozmaIntro, PokemonSound_CorruptedLands_Text_BossDefeated, PokemonSound_CorruptedLands_EventScript_NecrozmaLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_NECROZMA_DEFEATED
+    msgbox PokemonSound_CorruptedLands_Text_NecrozmaWin, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_NecrozmaLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_Necrozma
+
+PokemonSound_CorruptedLands_EventScript_GodsAD::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_ARCEUS_DIALGA_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_double TRAINER_POKEMON_SOUND_CORRUPTED_GODS_AD, PokemonSound_CorruptedLands_Text_GodsADIntro, PokemonSound_CorruptedLands_Text_BossDefeated, PokemonSound_CorruptedLands_EventScript_GodsADLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_ARCEUS_DIALGA_DEFEATED
+    msgbox PokemonSound_CorruptedLands_Text_GodsWin, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_GodsADLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_GodsAD
+
+PokemonSound_CorruptedLands_EventScript_GodsPG::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_PALKIA_GIRATINA_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_double TRAINER_POKEMON_SOUND_CORRUPTED_GODS_PG, PokemonSound_CorruptedLands_Text_GodsPGIntro, PokemonSound_CorruptedLands_Text_BossDefeated, PokemonSound_CorruptedLands_EventScript_GodsPGLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_PALKIA_GIRATINA_DEFEATED
+    msgbox PokemonSound_CorruptedLands_Text_GodsWin, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_GodsPGLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_GodsPG
+
+PokemonSound_CorruptedLands_Text_KyogreIntro::
+    .string "KYO...GREEE! The ocean of corruption surges!$"
+PokemonSound_CorruptedLands_Text_KyogreWin::
+    .string "Kyogre's corruption fades, and the sea settles.$"
+PokemonSound_CorruptedLands_Text_GroudonIntro::
+    .string "GROOOO! The land itself trembles beneath Groudon!$"
+PokemonSound_CorruptedLands_Text_GroudonWin::
+    .string "Groudon's corruption fades, and the ground grows still.$"
+PokemonSound_CorruptedLands_Text_RayquazaIntro::
+    .string "RAY...QUA...ZA! A storm of corrupted cosmic energy gathers!$"
+PokemonSound_CorruptedLands_Text_RayquazaWin::
+    .string "Rayquaza's corruption fades, and the sky clears.$"
+PokemonSound_CorruptedLands_Text_EternatusIntro::
+    .string "ETERNATUS: I am the God of Matter. This world will become mine again!$"
+PokemonSound_CorruptedLands_Text_EternatusWin::
+    .string "Eternatus's corrupted power falls silent.$"
+PokemonSound_CorruptedLands_Text_NecrozmaIntro::
+    .string "NECROZMA: The light will be consumed. Nothing will remain untouched!$"
+PokemonSound_CorruptedLands_Text_NecrozmaWin::
+    .string "Necrozma's corrupted light finally dims.$"
+PokemonSound_CorruptedLands_Text_GodsADIntro::
+    .string "ARCEUS: The balance must be broken! DIALGA: Time belongs to us!$"
+PokemonSound_CorruptedLands_Text_GodsPGIntro::
+    .string "PALKIA: Space will collapse! GIRATINA: All worlds will fall!$"
+PokemonSound_CorruptedLands_Text_GodsWin::
+    .string "The corrupted Gods fall silent. The balance of the world begins to return.$"

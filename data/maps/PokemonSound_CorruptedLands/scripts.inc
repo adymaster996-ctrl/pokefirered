@@ -316,8 +316,45 @@ PokemonSound_CorruptedLands_Text_TrainerIntro::
 PokemonSound_CorruptedLands_Text_TrainerWin::
     .string "The trainer's Pokémon are freed from the corruption.$"
 
+PokemonSound_CorruptedLands_EventScript_UltimateTwin::
+	lock
+	faceplayer
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_5_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_5_ULTIMATE_DEFEATED, PokemonSound_CorruptedLands_EventScript_UltimateAlreadyDefeated
+	msgbox PokemonSound_CorruptedLands_Text_UltimateTwinReveal, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_ArceusDuel, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_ArceusFalls, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_CuredPokemonSave, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_POKEMON_SOUND_ULTIMATE_TWIN, PokemonSound_CorruptedLands_Text_UltimateBattleIntro, PokemonSound_CorruptedLands_Text_UltimateBattleDefeat, PokemonSound_CorruptedLands_EventScript_UltimateTwinLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_EVENT_5_ULTIMATE_DEFEATED
+	msgbox PokemonSound_CorruptedLands_Text_UltimateVictory, MSGBOX_DEFAULT
+	release
+	end
+PokemonSound_CorruptedLands_EventScript_UltimateTwinLost::
+	msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+	goto PokemonSound_CorruptedLands_EventScript_UltimateTwin
+PokemonSound_CorruptedLands_EventScript_UltimateAlreadyDefeated::
+	msgbox PokemonSound_CorruptedLands_Text_UltimateVictory, MSGBOX_DEFAULT
+	release
+	end
+
 PokemonSound_CorruptedLands_Text_Event5Awakens::
-	.string "RESEARCHER: The Ultra Pokémon are defeated, but they have opened another rift! This one cannot be closed. ARCEUS IS STILL ALIVE, but even its power cannot seal this breach. The ULTIMATE POKEMON and its army are crossing between realms. There is nothing left to do but stand and fight. EVENT 5 BEGINS NOW!$"
+	.string "RESEARCHER: The Ultra Pokémon are defeated, but they have opened another rift! This one cannot be closed. ARCEUS IS STILL ALIVE, but even its power cannot seal this breach. The ULTIMATE POKEMON has been released: ARCEUS'S EVIL TWIN, the DEVIL OF ALL POKEMON. Its army is crossing between realms. Find it before the invasion is too late! EVENT 5 BEGINS NOW!$"
 
 PokemonSound_CorruptedLands_Text_Event5Aftermath::
-	.string "The rift remains open. The ULTIMATE POKEMON and its troops are crossing the realms. The only path left is to fight back. ARCEUS is still alive, but the rift cannot be sealed.$"
+	.string "The rift remains open. ARCEUS'S EVIL TWIN and its troops are crossing the realms. Arceus is alive. The only path left is to fight back.$"
+
+PokemonSound_CorruptedLands_Text_UltimateTwinReveal::
+	.string "ULTIMATE POKEMON: I am the other half of Arceus. I am the DEVIL OF ALL POKEMON. Every realm will bow to me!$"
+PokemonSound_CorruptedLands_Text_ArceusDuel::
+	.string "ARCEUS: Your reign ends here! The two legendary beings clash. Arceus fights with all its remaining strength, but its earlier injuries weaken every move.$"
+PokemonSound_CorruptedLands_Text_ArceusFalls::
+	.string "The evil twin overpowers Arceus. The creator falls, badly weakened, but is still alive!$"
+PokemonSound_CorruptedLands_Text_CuredPokemonSave::
+	.string "The Pokémon you freed from corruption rush forward together. They protect Arceus and pull it away from danger. Arceus is saved!$"
+PokemonSound_CorruptedLands_Text_UltimateBattleIntro::
+	.string "ULTIMATE POKEMON: The creator is broken. Now face the end of every realm!$"
+PokemonSound_CorruptedLands_Text_UltimateBattleDefeat::
+	.string "The evil twin staggers, and its invasion falters. The rift is still open, but its advance has been stopped for now.$"
+PokemonSound_CorruptedLands_Text_UltimateVictory::
+	.string "The Devil of All Pokémon has been defeated. Arceus is safe, and the cured Pokémon stand together. The rift still threatens the realms; the invasion is not fully over.$"

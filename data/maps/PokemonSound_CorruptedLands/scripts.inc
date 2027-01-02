@@ -47,7 +47,7 @@ PokemonSound_CorruptedLands_EventScript_Event7Finale::
 PokemonSound_CorruptedLands_EventScript_Event8Boss::
 	setflag FLAG_POKEMON_SOUND_EVENT_8_STARTED
 	msgbox PokemonSound_CorruptedLands_Text_Event8HoopaAppears, MSGBOX_DEFAULT
-	trainerbattle_single TRAINER_POKEMON_SOUND_HOOPA_UNBOUND, PokemonSound_CorruptedLands_Text_Event8HoopaBattle, PokemonSound_CorruptedLands_Text_Event8HoopaBattle, PokemonSound_CorruptedLands_EventScript_Event8HoopaRetry, NO_MUSIC
+	trainerbattle_single TRAINER_POKEMON_SOUND_HOOPA_UNBOUND, PokemonSound_CorruptedLands_Text_Event8HoopaChallenge, PokemonSound_CorruptedLands_Text_Event8HoopaBattle, PokemonSound_CorruptedLands_EventScript_Event8HoopaRetry, NO_MUSIC
 	msgbox PokemonSound_CorruptedLands_Text_Event8HoopaPlea, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_Event8PowerReturned, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_Event8Revival, MSGBOX_DEFAULT
@@ -545,8 +545,11 @@ PokemonSound_CorruptedLands_Text_Event7FinalGodDefeated::
 	.string "The final God Pokémon is defeated. The battle is over, but Arceus is still without the power needed to return. A new presence appears...$"
 PokemonSound_CorruptedLands_Text_Event8HoopaAppears::
 	.string "EVENT 8 — THE RELEASE. HOOPA UNBOUND appears before you. The Unbounded God has gathered the released and sealed Pokémon. You must stop Hoopa before the realms fall into chaos!$"
+PokemonSound_CorruptedLands_Text_Event8HoopaChallenge::
+	.string "HOOPA UNBOUND: You dare challenge the Unbounded God? Face my full power!$"
+
 PokemonSound_CorruptedLands_Text_Event8HoopaBattle::
-	.string "You battle Hoopa Unbound and finally defeat the Unbounded God. Hoopa is weakened, and you prepare to deliver the final blow.$"
+	.string "You have defeated Hoopa Unbound. The Unbounded God is weakened, and you prepare to deliver the final blow.$"
 PokemonSound_CorruptedLands_Text_Event8HoopaPlea::
 	.string "HOOPA: Wait! Spare me! I can return my power to Arceus. If you let me live, I will restore the Lord of All Lords!$"
 PokemonSound_CorruptedLands_Text_Event8PowerReturned::

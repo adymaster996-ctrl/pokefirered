@@ -11081,6 +11081,9 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundEvent6GodTrio4[]
     { .iv = 230, .lvl = 90, .species = SPECIES_LATIAS, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_RECOVER} },
     { .iv = 230, .lvl = 92, .species = SPECIES_JIRACHI, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_ICE_PUNCH, MOVE_THUNDERBOLT, MOVE_RECOVER} },
 };
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundHoopaUnbound[] = {
+    { .iv = 255, .lvl = 100, .species = SPECIES_HOOPA, .heldItem = ITEM_SPELL_TAG, .moves = {MOVE_PSYCHIC, MOVE_DARK_PULSE, MOVE_SHADOW_BALL, MOVE_NASTY_PLOT} },
+};
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundEvent6GodTrio5[] = {
     { .iv = 230, .lvl = 91, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_RECOVER, MOVE_CALM_MIND} },
     { .iv = 230, .lvl = 91, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_RECOVER, MOVE_CALM_MIND} },

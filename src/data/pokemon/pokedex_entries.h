@@ -5217,6 +5217,14 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonScale = 300, .pokemonOffset = 0,
         .trainerScale = 300, .trainerOffset = 0,
     },
+    [NATIONAL_DEX_HOOPA] =
+    {
+        .categoryName = _("UNBOUNDED"), .height = 65, .weight = 4900,
+        .description = gHoopaPokedexText,
+        .unusedDescription = gHoopaPokedexTextUnused,
+        .pokemonScale = 300, .pokemonOffset = 0,
+        .trainerScale = 300, .trainerOffset = 0,
+    },
     [NATIONAL_DEX_NECROZMA] =
     {
         .categoryName = _("PRISM"), .height = 24, .weight = 2300,

@@ -457,4 +457,5 @@ const struct CompressedSpritePalette gMonShinyPaletteTable[] =
     SPECIES_SHINY_PAL(GIRATINA, gMonShinyPalette_Gengar),
     SPECIES_SHINY_PAL(ETERNATUS, gMonShinyPalette_Rayquaza),
     SPECIES_SHINY_PAL(NECROZMA, gMonShinyPalette_Deoxys),
+    SPECIES_SHINY_PAL(HOOPA, gMonShinyPalette_Deoxys),
 };

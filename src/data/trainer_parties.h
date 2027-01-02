@@ -11057,8 +11057,8 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedHexer[]
 /* Pokémon Sound Event 5: Arceus's evil twin, the Devil of All Pokémon. */
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundUltimateTwin[] = {
     { .iv = 255, .lvl = 100, .species = SPECIES_ARCEUS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_HYPER_BEAM, MOVE_SHADOW_BALL, MOVE_EARTHQUAKE, MOVE_RECOVER} },
-    { .iv = 255, .lvl = 98, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_SHADOW_BALL, MOVE_CALM_MIND} },
-    { .iv = 255, .lvl = 98, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_SHADOW_BALL, MOVE_CALM_MIND} },
+    { .iv = 255, .lvl = 98, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_SHADOW_BALL, MOVE_CALM_MIND} },
+    { .iv = 255, .lvl = 98, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_SHADOW_BALL, MOVE_CALM_MIND} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundEvent6GodTrio1[] = {
@@ -11073,16 +11073,16 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundEvent6GodTrio2[]
 };
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundEvent6GodTrio3[] = {
     { .iv = 230, .lvl = 92, .species = SPECIES_ETERNATUS, .heldItem = ITEM_DRAGON_FANG, .moves = {MOVE_DRAGON_CLAW, MOVE_SLUDGE_BOMB, MOVE_FLAMETHROWER, MOVE_RECOVER} },
-    { .iv = 230, .lvl = 92, .species = SPECIES_NECROZMA, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM, MOVE_RECOVER} },
+    { .iv = 230, .lvl = 92, .species = SPECIES_NECROZMA, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM, MOVE_RECOVER} },
     { .iv = 230, .lvl = 93, .species = SPECIES_ARCEUS, .heldItem = ITEM_SILK_SCARF, .moves = {MOVE_HYPER_BEAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_RECOVER} },
 };
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundEvent6GodTrio4[] = {
-    { .iv = 230, .lvl = 90, .species = SPECIES_LATIOS, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_RECOVER} },
-    { .iv = 230, .lvl = 90, .species = SPECIES_LATIAS, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_RECOVER} },
+    { .iv = 230, .lvl = 90, .species = SPECIES_LATIOS, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_RECOVER} },
+    { .iv = 230, .lvl = 90, .species = SPECIES_LATIAS, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_RECOVER} },
     { .iv = 230, .lvl = 92, .species = SPECIES_JIRACHI, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_ICE_PUNCH, MOVE_THUNDERBOLT, MOVE_RECOVER} },
 };
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundEvent6GodTrio5[] = {
-    { .iv = 230, .lvl = 91, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_RECOVER, MOVE_CALM_MIND} },
-    { .iv = 230, .lvl = 91, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_RECOVER, MOVE_CALM_MIND} },
+    { .iv = 230, .lvl = 91, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_RECOVER, MOVE_CALM_MIND} },
+    { .iv = 230, .lvl = 91, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_RECOVER, MOVE_CALM_MIND} },
     { .iv = 230, .lvl = 93, .species = SPECIES_ARCEUS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_HYPER_BEAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_RECOVER} },
 };

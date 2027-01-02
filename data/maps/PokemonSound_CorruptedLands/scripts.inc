@@ -338,11 +338,56 @@ PokemonSound_CorruptedLands_EventScript_UltimateAlreadyDefeated::
 	release
 	end
 
+
+/* Event 5: corrupted Pokémon patrols serving the Devil of All Pokémon. */
+PokemonSound_CorruptedLands_EventScript_UltimateArmyScizor::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_5_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_MEGA_SCIZOR, PokemonSound_CorruptedLands_Text_ArmyIntro, PokemonSound_CorruptedLands_Text_ArmyDefeated, PokemonSound_CorruptedLands_EventScript_UltimateArmyScizorLost, NO_MUSIC
+    msgbox PokemonSound_CorruptedLands_Text_ArmyFreed, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_UltimateArmyScizorLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_UltimateArmyScizor
+
+PokemonSound_CorruptedLands_EventScript_UltimateArmyGardevoir::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_5_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_MEGA_GARDEVOIR, PokemonSound_CorruptedLands_Text_ArmyIntro, PokemonSound_CorruptedLands_Text_ArmyDefeated, PokemonSound_CorruptedLands_EventScript_UltimateArmyGardevoirLost, NO_MUSIC
+    msgbox PokemonSound_CorruptedLands_Text_ArmyFreed, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_UltimateArmyGardevoirLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_UltimateArmyGardevoir
+
+PokemonSound_CorruptedLands_EventScript_UltimateArmyMewtwo::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_5_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_MEGA_MEWTWO_Y, PokemonSound_CorruptedLands_Text_ArmyIntro, PokemonSound_CorruptedLands_Text_ArmyDefeated, PokemonSound_CorruptedLands_EventScript_UltimateArmyMewtwoLost, NO_MUSIC
+    msgbox PokemonSound_CorruptedLands_Text_ArmyFreed, MSGBOX_DEFAULT
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_UltimateArmyMewtwoLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_UltimateArmyMewtwo
+
+PokemonSound_CorruptedLands_Text_ArmyIntro::
+    .string "CORRUPTED POKEMON: We serve the DEVIL OF ALL POKEMON!$"
+PokemonSound_CorruptedLands_Text_ArmyDefeated::
+    .string "The corrupted Pokémon have been defeated!$"
+PokemonSound_CorruptedLands_Text_ArmyFreed::
+    .string "The corruption fades. Another group of Pokémon has been freed and joins the resistance!$"
+
 PokemonSound_CorruptedLands_Text_Event5Awakens::
-	.string "RESEARCHER: The Ultra Pokémon are defeated, but they have opened another rift! This one cannot be closed. ARCEUS IS STILL ALIVE, but even its power cannot seal this breach. The ULTIMATE POKEMON has been released: ARCEUS'S EVIL TWIN, the DEVIL OF ALL POKEMON. Its army is crossing between realms. Find it before the invasion is too late! EVENT 5 BEGINS NOW!$"
+	.string "RESEARCHER: The Ultra Pokémon are defeated, but they have opened another rift! This one cannot be closed. ARCEUS IS STILL ALIVE, but even its power cannot seal this breach. The ULTIMATE POKEMON has been released: ARCEUS'S EVIL TWIN, the DEVIL OF ALL POKEMON. Its army is made of CORRUPTED POKEMON crossing between realms. The Pokémon you cure can be saved and turned against the invasion. Find the evil twin before it is too late! EVENT 5 BEGINS NOW!$"
 
 PokemonSound_CorruptedLands_Text_Event5Aftermath::
-	.string "The rift remains open. ARCEUS'S EVIL TWIN and its troops are crossing the realms. Arceus is alive. The only path left is to fight back.$"
+	.string "The rift remains open. ARCEUS'S EVIL TWIN and its army of CORRUPTED POKEMON are crossing the realms. Arceus is alive. The only path left is to fight back.$"
 
 PokemonSound_CorruptedLands_Text_UltimateTwinReveal::
 	.string "ULTIMATE POKEMON: I am the other half of Arceus. I am the DEVIL OF ALL POKEMON. Every realm will bow to me!$"

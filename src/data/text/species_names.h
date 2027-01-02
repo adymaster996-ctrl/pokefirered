@@ -429,5 +429,6 @@ const u8 gSpeciesNames[][POKEMON_NAME_LENGTH + 1] = {
     [SPECIES_ETERNATUS] = _("ETERNATUS"),
     [SPECIES_NECROZMA] = _("NECROZMA"),
     [SPECIES_HOOPA] = _("HOOPA"),
+    [SPECIES_HOOPA] = _("HOOPA"),
 
 };

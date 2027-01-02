@@ -60,6 +60,7 @@ PokemonSound_CorruptedLands_EventScript_Event8HoopaRetry::
 
 PokemonSound_CorruptedLands_EventScript_Event8Aftermath::
 	goto_if_set FLAG_POKEMON_SOUND_GAME_COMPLETE, PokemonSound_CorruptedLands_EventScript_GameComplete
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_8_HOOPA_DEFEATED, PokemonSound_CorruptedLands_EventScript_Event7Finale
 	msgbox PokemonSound_CorruptedLands_Text_Event7Status, MSGBOX_DEFAULT
 	release
 	end

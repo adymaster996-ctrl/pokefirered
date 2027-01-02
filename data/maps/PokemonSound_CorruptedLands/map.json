@@ -251,7 +251,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_UltimateTwin",
-      "flag": "FLAG_POKEMON_SOUND_ULTIMATE_TWIN_DEFEATED"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_5_ULTIMATE_DEFEATED"
     },
     {
       "type": "object",

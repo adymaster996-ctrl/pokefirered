@@ -10957,11 +10957,11 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaSci
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaGardevoir[] = {
-    { .iv = 255, .lvl = 83, .species = SPECIES_GARDEVOIR, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_SHADOW_BALL} },
+    { .iv = 255, .lvl = 83, .species = SPECIES_GARDEVOIR, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_SHADOW_BALL} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaMewtwoY[] = {
-    { .iv = 255, .lvl = 88, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_THUNDERBOLT} },
+    { .iv = 255, .lvl = 88, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_THUNDERBOLT} },
 };
 
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaGengar[] = {

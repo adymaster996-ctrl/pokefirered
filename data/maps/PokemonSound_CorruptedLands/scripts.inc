@@ -440,6 +440,14 @@ PokemonSound_CorruptedLands_EventScript_Event6Portal5::
 	msgbox PokemonSound_CorruptedLands_Text_EvilMegaArceus, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_EvilMegaMewtwo, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_Event6AlliedGods, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_EvilMegaBattle, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_EVIL_MEGA_ARCEUS, PokemonSound_CorruptedLands_Text_EvilMegaBattle, PokemonSound_CorruptedLands_Text_EvilMegaBattleWin, PokemonSound_CorruptedLands_EventScript_Event6EvilArceusLose, NO_MUSIC
+	goto PokemonSound_CorruptedLands_EventScript_Event6EvilArceusDefeat
+PokemonSound_CorruptedLands_EventScript_Event6EvilArceusLose::
+	msgbox PokemonSound_CorruptedLands_Text_Event6EvilArceusOverwhelms, MSGBOX_DEFAULT
+	goto PokemonSound_CorruptedLands_EventScript_Event6EvilArceusDefeat
+PokemonSound_CorruptedLands_EventScript_Event6EvilArceusDefeat::
+	msgbox PokemonSound_CorruptedLands_Text_Event6EvilArceusOverwhelms, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_Event6Outnumbered, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_Event6Escape, MSGBOX_DEFAULT
 	setflag FLAG_POKEMON_SOUND_EVENT_7_STARTED
@@ -487,7 +495,9 @@ PokemonSound_CorruptedLands_Text_Event7Begins::
 PokemonSound_CorruptedLands_Text_EvilMegaBattle::
 	.string "EVIL MEGA ARCEUS: Your final challenge begins!$"
 PokemonSound_CorruptedLands_Text_EvilMegaBattleWin::
-	.string "The battle shakes the corrupted realm!$"
+	.string "You strike back with everything you have, but Evil Arceus's power does not fade!$"
+PokemonSound_CorruptedLands_Text_Event6EvilArceusOverwhelms::
+	.string "EVIL MEGA ARCEUS: Your strength is nothing before mine! The battlefield trembles as the Devil of All Pokémon overwhelms you. The allied Gods rush to protect you!$"
 PokemonSound_CorruptedLands_Text_Event6Portals::
 	.string "EVENT 6 BEGINS! The victory was only a false ending. FIVE PORTALS appear across the map. They are not rifts: they are gateways between corrupted realms! Half the land begins turning into corruption!$"
 PokemonSound_CorruptedLands_Text_Event6Gods::

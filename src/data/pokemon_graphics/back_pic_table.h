@@ -457,5 +457,5 @@ const struct CompressedSpriteSheet gMonBackPicTable[] =
     SPECIES_SPRITE(GIRATINA, gMonBackPic_Gengar),
     SPECIES_SPRITE(ETERNATUS, gMonBackPic_Rayquaza),
     SPECIES_SPRITE(NECROZMA, gMonBackPic_Deoxys),
-    SPECIES_SPRITE(HOOPA, gMonBackPic_Deoxys),
+    SPECIES_SPRITE(HOOPA, gMonBackPic_Hoopa),
 };

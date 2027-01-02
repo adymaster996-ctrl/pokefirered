@@ -27,14 +27,41 @@ PokemonSound_CorruptedLands_EventScript_Researcher::
 	goto PokemonSound_CorruptedLands_EventScript_Event5Awakens
 
 PokemonSound_CorruptedLands_EventScript_Event7Briefing::
-	goto_if_set FLAG_POKEMON_SOUND_EVENT_7_BRIEFING_SEEN, PokemonSound_CorruptedLands_EventScript_Event7Status
+	goto_if_set FLAG_POKEMON_SOUND_GAME_COMPLETE, PokemonSound_CorruptedLands_EventScript_GameComplete
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_7_FINALE_COMPLETE, PokemonSound_CorruptedLands_EventScript_Event8Aftermath
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_7_BRIEFING_SEEN, PokemonSound_CorruptedLands_EventScript_Event7Finale
 	setflag FLAG_POKEMON_SOUND_EVENT_7_BRIEFING_SEEN
 	msgbox PokemonSound_CorruptedLands_Text_Event7Briefing, MSGBOX_DEFAULT
 	release
 	end
 
-PokemonSound_CorruptedLands_EventScript_Event7Status::
+PokemonSound_CorruptedLands_EventScript_Event7Finale::
+	msgbox PokemonSound_CorruptedLands_Text_Event7Battles, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event7ArceusSacrifice, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event7ArceusFalls, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event7FinalGod, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event7FinalGodDefeated, MSGBOX_DEFAULT
+	setflag FLAG_POKEMON_SOUND_EVENT_7_FINALE_COMPLETE
+	setflag FLAG_POKEMON_SOUND_EVENT_8_STARTED
+	msgbox PokemonSound_CorruptedLands_Text_Event8HoopaAppears, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event8HoopaBattle, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event8HoopaPlea, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event8PowerReturned, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event8Revival, MSGBOX_DEFAULT
+	setflag FLAG_POKEMON_SOUND_EVENT_8_HOOPA_DEFEATED
+	setflag FLAG_POKEMON_SOUND_GAME_COMPLETE
+	msgbox PokemonSound_CorruptedLands_Text_GameComplete, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_CorruptedLands_EventScript_Event8Aftermath::
+	goto_if_set FLAG_POKEMON_SOUND_GAME_COMPLETE, PokemonSound_CorruptedLands_EventScript_GameComplete
 	msgbox PokemonSound_CorruptedLands_Text_Event7Status, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_CorruptedLands_EventScript_GameComplete::
+	msgbox PokemonSound_CorruptedLands_Text_GameComplete, MSGBOX_DEFAULT
 	release
 	end
 
@@ -493,10 +520,33 @@ PokemonSound_CorruptedLands_EventScript_Event6FinalRetry::
 
 
 PokemonSound_CorruptedLands_Text_Event7Status::
-	.string "The Finale is still unfolding. The allied Gods are holding the line while the worldwide battle against corruption continues. The Lord of All Lords is preparing to seal the portals.$"
+	.string "The Finale has ended. The portals are sealed, the corruption is gone, and Arceus has restored the Pokémon of every realm.$"
 
 PokemonSound_CorruptedLands_Text_Event7Briefing::
 	.string "EVENT 7 — THE FINALE. The corruption has spread worldwide, and Pokémon everywhere are fighting back. The Gods are battling one another. You escaped with the real Mega Arceus and the Creation Trio: Mega Dialga, Mega Palkia and Mega Giratina. Your allies must face their evil counterparts, while Mega Mewtwo X and Mega Mewtwo Y stand against you. The Lord of All Lords will use its full power to seal the portals and defeat the corrupted Pokémon. The cost may be greater than anyone expects...$"
+
+PokemonSound_CorruptedLands_Text_Event7Battles::
+	.string "THE FINAL WAR ERUPTS! Mega Dialga, Mega Palkia and Mega Giratina face their evil counterparts. Mega Mewtwo X and Mega Mewtwo Y challenge you. Across every realm, the Gods fight until the last corrupted God falls. The whole world depends on the Lord of All Lords!$"
+PokemonSound_CorruptedLands_Text_Event7ArceusSacrifice::
+	.string "REAL MEGA ARCEUS: I will use every last part of my power. The Lord of All Lords unleashes all its energy, defeats the corrupted Pokémon, cures their corruption and seals all five portals forever!$"
+PokemonSound_CorruptedLands_Text_Event7ArceusFalls::
+	.string "With the portals sealed and the corruption cured, Mega Arceus has spent all its energy. The Lord of All Lords is defeated and falls. The world is safe from corruption, but Arceus cannot yet return.$"
+PokemonSound_CorruptedLands_Text_Event7FinalGod::
+	.string "One final God Pokémon remains. You step forward to face the last threat and end the war once and for all!$"
+PokemonSound_CorruptedLands_Text_Event7FinalGodDefeated::
+	.string "The final God Pokémon is defeated. The battle is over, but Arceus is still without the power needed to return. A new presence appears...$"
+PokemonSound_CorruptedLands_Text_Event8HoopaAppears::
+	.string "EVENT 8 — THE RELEASE. HOOPA UNBOUND appears before you. The Unbounded God has gathered the released and sealed Pokémon. You must stop Hoopa before the realms fall into chaos!$"
+PokemonSound_CorruptedLands_Text_Event8HoopaBattle::
+	.string "You battle Hoopa Unbound and finally defeat the Unbounded God. Hoopa is weakened, and you prepare to deliver the final blow.$"
+PokemonSound_CorruptedLands_Text_Event8HoopaPlea::
+	.string "HOOPA: Wait! Spare me! I can return my power to Arceus. If you let me live, I will restore the Lord of All Lords!$"
+PokemonSound_CorruptedLands_Text_Event8PowerReturned::
+	.string "You choose to spare Hoopa. Hoopa gives his power back to Arceus. The light returns, and the Lord of All Lords awakens once more!$"
+PokemonSound_CorruptedLands_Text_Event8Revival::
+	.string "ARCEUS: The time has come to restore what was lost! Arceus revives everyone and releases all the Pokémon from their seals. Every Pokémon returns, and the realms are finally free!$"
+PokemonSound_CorruptedLands_Text_GameComplete::
+	.string "THE END. Arceus has returned, every Pokémon has been revived and released, and the corruption is gone. Peace returns to all realms. Thank you for playing POKÉMON SOUND!$"
 
 PokemonSound_CorruptedLands_Text_Event6Aftermath::
 	.string "The fifth portal has already been faced. EVENT 7 is underway. The allied Gods escaped with you, and the war continues.$"

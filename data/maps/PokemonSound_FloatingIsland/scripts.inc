@@ -157,7 +157,9 @@ PokemonSound_FloatingIsland_EventScript_CosmicAftermath::
 
 PokemonSound_FloatingIsland_EventScript_CosmicAftermathRepeat::
 	msgbox PokemonSound_FloatingIsland_Text_CorruptionSpreads, MSGBOX_DEFAULT
-	goto PokemonSound_FloatingIsland_EventScript_Event4Progress
+	msgbox PokemonSound_FloatingIsland_Text_Event4Travel, MSGBOX_DEFAULT
+	release
+	end
 
 PokemonSound_FloatingIsland_EventScript_Event4Progress::
 	goto_if_set FLAG_POKEMON_SOUND_EVENT_4_COMPLETE, PokemonSound_FloatingIsland_EventScript_Event4Aftermath
@@ -393,3 +395,6 @@ PokemonSound_FloatingIsland_Text_Event4Retry::
 	.string "The corruption is still active. Recover, then challenge it again!$"
 PokemonSound_FloatingIsland_Text_Event4Complete::
 	.string "The five corrupted Mega Pokémon have been defeated. Their corruption weakens, opening the way deeper into the Corrupted Lands. The spreading threat is not over yet!$"
+
+PokemonSound_FloatingIsland_Text_Event4Travel::
+	.string "A new passage has opened to the CORRUPTED LANDS. Travel there and speak to the researcher to begin Event 4. The corrupted Mega Pokémon are waiting inside!$"

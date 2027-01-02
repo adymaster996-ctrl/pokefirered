@@ -263,3 +263,45 @@ PokemonSound_CorruptedLands_Text_GodsPGIntro::
     .string "PALKIA: Space will collapse! GIRATINA: All worlds will fall!$"
 PokemonSound_CorruptedLands_Text_GodsWin::
     .string "The corrupted Gods fall silent. The balance of the world begins to return.$"
+
+PokemonSound_CorruptedLands_EventScript_Shade::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_SHADE_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_SHADE, PokemonSound_CorruptedLands_Text_TrainerIntro, PokemonSound_CorruptedLands_Text_TrainerWin, PokemonSound_CorruptedLands_EventScript_ShadeLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_SHADE_DEFEATED
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_ShadeLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_Shade
+PokemonSound_CorruptedLands_EventScript_Wraith::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_WRAITH_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_WRAITH, PokemonSound_CorruptedLands_Text_TrainerIntro, PokemonSound_CorruptedLands_Text_TrainerWin, PokemonSound_CorruptedLands_EventScript_WraithLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_WRAITH_DEFEATED
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_WraithLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_Wraith
+PokemonSound_CorruptedLands_EventScript_Hexer::
+    lock
+    faceplayer
+    goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+    goto_if_set FLAG_POKEMON_SOUND_EVENT_4_HEXER_DEFEATED, PokemonSound_CorruptedLands_EventScript_BossAlreadyDefeated
+    trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_HEXER, PokemonSound_CorruptedLands_Text_TrainerIntro, PokemonSound_CorruptedLands_Text_TrainerWin, PokemonSound_CorruptedLands_EventScript_HexerLost, NO_MUSIC
+    setflag FLAG_POKEMON_SOUND_EVENT_4_HEXER_DEFEATED
+    release
+    end
+PokemonSound_CorruptedLands_EventScript_HexerLost::
+    msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+    goto PokemonSound_CorruptedLands_EventScript_Hexer
+
+PokemonSound_CorruptedLands_Text_TrainerIntro::
+    .string "The corruption has taken hold! You will not pass!$"
+PokemonSound_CorruptedLands_Text_TrainerWin::
+    .string "The trainer's Pokémon are freed from the corruption.$"

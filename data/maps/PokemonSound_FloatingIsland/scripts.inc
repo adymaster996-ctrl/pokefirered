@@ -147,7 +147,16 @@ PokemonSound_FloatingIsland_EventScript_CosmicFinal::
 
 PokemonSound_FloatingIsland_EventScript_CosmicAftermath::
 	setflag FLAG_POKEMON_SOUND_EVENT_3_FINAL_COMPLETE
+	goto_if_set FLAG_POKEMON_SOUND_TRANSLATORS_ACTIVE, PokemonSound_FloatingIsland_EventScript_CosmicAftermathRepeat
+	setflag FLAG_POKEMON_SOUND_TRANSLATORS_ACTIVE
 	msgbox PokemonSound_FloatingIsland_Text_CosmicAftermath, MSGBOX_DEFAULT
+	msgbox PokemonSound_FloatingIsland_Text_TranslatorDistribution, MSGBOX_DEFAULT
+	msgbox PokemonSound_FloatingIsland_Text_CorruptionSpreads, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingIsland_EventScript_CosmicAftermathRepeat::
+	msgbox PokemonSound_FloatingIsland_Text_CorruptionSpreads, MSGBOX_DEFAULT
 	release
 	end
 
@@ -170,7 +179,13 @@ PokemonSound_FloatingIsland_Text_CosmicFinal::
 	.string "The light of NECROZMA is consumed by the rift. Its MEGA LIGHT and MEGA DARK forms have merged into the COMBINED MEGA FORM. The fate of the islands rests on the Gods and the player.$"
 
 PokemonSound_FloatingIsland_Text_CosmicAftermath::
-	.string "The Cosmic Collapse is over. The Antimatter Rift is sealed, and the islands begin to recover. The God Pokémon's power has restored balance to the world.$"
+	.string "The Antimatter Rift is sealed! The immediate danger has passed, and the islands begin to recover. But not every corrupted Pokémon vanished when the rift closed...$"
+
+PokemonSound_FloatingIsland_Text_TranslatorDistribution::
+	.string "The researchers have developed Pokémon Translators. Every Pokémon Trainer across the world receives one. From now on, Pokémon can speak in their own voices, and their Trainers can understand them through the translators!$"
+
+PokemonSound_FloatingIsland_Text_CorruptionSpreads::
+	.string "A warning arrives from the islands: many corrupted Pokémon survived the rift's closure. They are spreading their corruption to Pokémon that were never affected before. The danger is growing again...$"
 
 PokemonSound_FloatingIsland_EventScript_Pilgrim::
 	lock

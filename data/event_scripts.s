@@ -1396,3 +1396,4 @@ Text_TestMsg::
 	.include "data/maps/PokemonSound_EliteFour_SoundRoom/scripts.inc"
 	.include "data/maps/PokemonSound_EliteFour_CrystalRoom/scripts.inc"
 	.include "data/maps/PokemonSound_ChampionRoom/scripts.inc"
+	.include "data/maps/PokemonSound_CorruptedLands/scripts.inc"

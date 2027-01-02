@@ -10951,6 +10951,27 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundWarlord[] = {
     },
 };
 
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaScizor[] = {
+    { .iv = 255, .lvl = 82, .species = SPECIES_SCIZOR, .heldItem = ITEM_METAL_COAT, .moves = {MOVE_METAL_CLAW, MOVE_AERIAL_ACE, MOVE_SWORDS_DANCE, MOVE_SLASH} },
+};
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaGardevoir[] = {
+    { .iv = 255, .lvl = 83, .species = SPECIES_GARDEVOIR, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_SHADOW_BALL} },
+};
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaMewtwoY[] = {
+    { .iv = 255, .lvl = 88, .species = SPECIES_MEWTWO, .heldItem = ITEM_TWISTEDSPOON, .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_THUNDERBOLT} },
+};
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaGengar[] = {
+    { .iv = 255, .lvl = 84, .species = SPECIES_GENGAR, .heldItem = ITEM_SPELL_TAG, .moves = {MOVE_SHADOW_BALL, MOVE_SLUDGE_BOMB, MOVE_THUNDERBOLT, MOVE_HYPNOSIS} },
+};
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedMegaSalamence[] = {
+    { .iv = 255, .lvl = 86, .species = SPECIES_SALAMENCE, .heldItem = ITEM_DRAGON_FANG, .moves = {MOVE_DRAGON_CLAW, MOVE_FLY, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE} },
+};
+
 static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedKyogre[] = {
     { .iv = 255, .lvl = 76, .species = SPECIES_KYOGRE, .heldItem = ITEM_MYSTIC_WATER, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_THUNDER, MOVE_CALM_MIND} },
     { .iv = 255, .lvl = 74, .species = SPECIES_WAILORD, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_BODY_SLAM, MOVE_PROTECT} },

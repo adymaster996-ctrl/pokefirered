@@ -410,5 +410,20 @@ PokemonSound_CorruptedLands_Text_UltimateBattleIntro::
 	.string "ULTIMATE POKEMON: The creator is broken. Now face the end of every realm!$"
 PokemonSound_CorruptedLands_Text_UltimateBattleDefeat::
 	.string "The evil twin staggers, and its invasion falters. The rift is still open, but its advance has been stopped for now.$"
+PokemonSound_CorruptedLands_Text_GodArmyApproach::
+	.string "The heart of corruption is guarded by corrupted Pokémon and corrupted GOD POKEMON. Defeat the guardians and clear the way to the Devil!$"
+PokemonSound_CorruptedLands_Text_PlayerChallenge::
+	.string "PLAYER: I will stop you! You step forward to challenge the Devil of All Pokémon!$"
+PokemonSound_CorruptedLands_Text_PlayerFalls::
+	.string "The Devil's power overwhelms you. You fall, unable to continue. The Devil believes the realms are already his...$"
+PokemonSound_CorruptedLands_Text_GodsArrive::
+	.string "Four mighty allies answer the call: ARCEUS, RAYQUAZA, the ANTIMATTER GOD, and the MATTER GOD!$"
+PokemonSound_CorruptedLands_Text_GodsMegaForms::
+	.string "ARCEUS MEGA EVOLVES! RAYQUAZA MEGA EVOLVES! The ANTIMATTER GOD and MATTER GOD awaken their MEGA FORMS! Their power fills the corrupted realm!$"
+PokemonSound_CorruptedLands_Text_GodsDefeatTwin::
+	.string "Together, the four Mega Gods overpower the Devil of All Pokémon. The cured Pokémon drive back the remaining corrupted army, and the rift is finally sealed!$"
+PokemonSound_CorruptedLands_Text_FinalThreat::
+	.string "DEVIL OF ALL POKEMON: This is just the beginning of your doom! You just won a battle, but you will lose the WAR!$"
+
 PokemonSound_CorruptedLands_Text_UltimateVictory::
-	.string "The Devil of All Pokémon has been defeated. Arceus is safe, and the cured Pokémon stand together. The rift still threatens the realms; the invasion is not fully over.$"
+	.string "The Devil of All Pokémon has been defeated. The corrupted invasion has been stopped, and the rift is sealed. Arceus and the other Gods are safe!$"

@@ -783,7 +783,9 @@
 #define TRAINER_POKEMON_SOUND_EVENT6_GOD_TRIO_4 769
 #define TRAINER_POKEMON_SOUND_EVENT6_GOD_TRIO_5 770
 
-#define NUM_TRAINERS                             771
+#define TRAINER_POKEMON_SOUND_EVENT6_EVIL_MEGA_ARCEUS 771
+
+#define NUM_TRAINERS                             772
 #define MAX_TRAINERS_COUNT                       776
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

@@ -11039,3 +11039,17 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedGodsPG[
     { .iv = 255, .lvl = 89, .species = SPECIES_PALKIA, .heldItem = ITEM_DRAGON_FANG, .moves = {MOVE_SURF, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_CALM_MIND} },
     { .iv = 255, .lvl = 89, .species = SPECIES_GIRATINA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SHADOW_BALL, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_CALM_MIND} },
 };
+
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedShade[] = {
+    { .iv = 180, .lvl = 68, .species = SPECIES_HOUNDOOM, .heldItem = ITEM_CHARCOAL, .moves = {MOVE_FLAMETHROWER, MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_WILL_O_WISP} },
+    { .iv = 180, .lvl = 69, .species = SPECIES_ABSOL, .heldItem = ITEM_BLACK_GLASSES, .moves = {MOVE_CRUNCH, MOVE_SLASH, MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE} },
+};
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedWraith[] = {
+    { .iv = 180, .lvl = 69, .species = SPECIES_BANETTE, .heldItem = ITEM_SPELL_TAG, .moves = {MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_CONFUSE_RAY, MOVE_RETURN} },
+    { .iv = 180, .lvl = 70, .species = SPECIES_DUSCLOPS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SHADOW_BALL, MOVE_TOXIC, MOVE_PROTECT, MOVE_CONFUSE_RAY} },
+};
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedHexer[] = {
+    { .iv = 180, .lvl = 70, .species = SPECIES_SABLEYE, .heldItem = ITEM_SPELL_TAG, .moves = {MOVE_SHADOW_BALL, MOVE_FAKE_OUT, MOVE_CONFUSE_RAY, MOVE_RECOVER} },
+    { .iv = 180, .lvl = 71, .species = SPECIES_MIGHTYENA, .heldItem = ITEM_BLACK_GLASSES, .moves = {MOVE_CRUNCH, MOVE_TAUNT, MOVE_ROAR, MOVE_RETURN} },
+};

@@ -41,7 +41,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Scizor",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_SCIZOR_DEFEATED"
     },
     {
       "type": "object",
@@ -55,7 +55,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Gardevoir",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_GARDEVOIR_DEFEATED"
     },
     {
       "type": "object",
@@ -69,7 +69,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Mewtwo",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_MEWTWO_DEFEATED"
     },
     {
       "type": "object",
@@ -83,7 +83,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Gengar",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_GENGAR_DEFEATED"
     },
     {
       "type": "object",
@@ -97,7 +97,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Salamence",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_SALAMENCE_DEFEATED"
     },
     {
       "type": "object",
@@ -111,7 +111,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Kyogre",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_KYOGRE_DEFEATED"
     },
     {
       "type": "object",
@@ -125,7 +125,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Groudon",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_GROUDON_DEFEATED"
     },
     {
       "type": "object",
@@ -139,7 +139,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Rayquaza",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_RAYQUAZA_DEFEATED"
     },
     {
       "type": "object",
@@ -153,7 +153,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Eternatus",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_ETERNATUS_DEFEATED"
     },
     {
       "type": "object",
@@ -167,7 +167,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Necrozma",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_NECROZMA_DEFEATED"
     },
     {
       "type": "object",
@@ -181,7 +181,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_GodsAD",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_ARCEUS_DIALGA_DEFEATED"
     },
     {
       "type": "object",
@@ -195,7 +195,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_GodsPG",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_PALKIA_GIRATINA_DEFEATED"
     },
     {
       "type": "object",
@@ -209,7 +209,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Shade",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_SHADE_DEFEATED"
     },
     {
       "type": "object",
@@ -223,7 +223,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Wraith",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_WRAITH_DEFEATED"
     },
     {
       "type": "object",
@@ -237,7 +237,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_Hexer",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_EVENT_4_HEXER_DEFEATED"
     },
     {
       "type": "object",
@@ -251,7 +251,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PokemonSound_CorruptedLands_EventScript_UltimateTwin",
-      "flag": "0"
+      "flag": "FLAG_POKEMON_SOUND_ULTIMATE_TWIN_DEFEATED"
     },
     {
       "type": "object",

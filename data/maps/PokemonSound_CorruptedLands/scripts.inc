@@ -430,11 +430,52 @@ PokemonSound_CorruptedLands_EventScript_Event6Portal5::
 	lock
 	faceplayer
 	goto_if_unset FLAG_POKEMON_SOUND_EVENT_6_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+	msgbox PokemonSound_CorruptedLands_Text_Event6Gauntlet, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_GOD_TRIO_1, PokemonSound_CorruptedLands_Text_Event6Battle, PokemonSound_CorruptedLands_Text_Event6Win, PokemonSound_CorruptedLands_EventScript_Event6Retry1, NO_MUSIC
+	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_GOD_TRIO_2, PokemonSound_CorruptedLands_Text_Event6Battle, PokemonSound_CorruptedLands_Text_Event6Win, PokemonSound_CorruptedLands_EventScript_Event6Retry2, NO_MUSIC
+	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_GOD_TRIO_3, PokemonSound_CorruptedLands_Text_Event6Battle, PokemonSound_CorruptedLands_Text_Event6Win, PokemonSound_CorruptedLands_EventScript_Event6Retry3, NO_MUSIC
+	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_GOD_TRIO_4, PokemonSound_CorruptedLands_Text_Event6Battle, PokemonSound_CorruptedLands_Text_Event6Win, PokemonSound_CorruptedLands_EventScript_Event6Retry4, NO_MUSIC
+	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_GOD_TRIO_5, PokemonSound_CorruptedLands_Text_Event6Battle, PokemonSound_CorruptedLands_Text_Event6Win, PokemonSound_CorruptedLands_EventScript_Event6Retry5, NO_MUSIC
 	setflag FLAG_POKEMON_SOUND_EVENT_6_EVIL_MEGA_ARCEUS
 	msgbox PokemonSound_CorruptedLands_Text_EvilMegaArceus, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_EvilMegaMewtwo, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_POKEMON_SOUND_ULTIMATE_TWIN, PokemonSound_CorruptedLands_Text_EvilMegaBattle, PokemonSound_CorruptedLands_Text_EvilMegaBattleWin, PokemonSound_CorruptedLands_EventScript_Event6FinalRetry, NO_MUSIC
 	release
 	end
+PokemonSound_CorruptedLands_EventScript_Event6Retry1::
+	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
+	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
+PokemonSound_CorruptedLands_EventScript_Event6Retry2::
+	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
+	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
+PokemonSound_CorruptedLands_EventScript_Event6Retry3::
+	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
+	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
+PokemonSound_CorruptedLands_EventScript_Event6Retry4::
+	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
+	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
+PokemonSound_CorruptedLands_EventScript_Event6Retry5::
+	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
+	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
+PokemonSound_CorruptedLands_EventScript_Event6FinalRetry::
+	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
+	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
 
+
+PokemonSound_CorruptedLands_Text_Event6Gauntlet::
+	.string "Five corrupted God squads block the path. Each squad has THREE Pokémon. Defeat all FIVE groups of three to reach the fifth portal!$"
+PokemonSound_CorruptedLands_Text_Event6Battle::
+	.string "CORRUPTED GOD: You will never reach our master!$"
+PokemonSound_CorruptedLands_Text_Event6Win::
+	.string "The corrupted God squad has fallen. The way forward is clear!$"
+PokemonSound_CorruptedLands_Text_Event6Retry::
+	.string "The corrupted Gods still guard the portal. Regroup and challenge them again!$"
+PokemonSound_CorruptedLands_Text_EvilMegaMewtwo::
+	.string "At last you reach the fifth portal. It is too late: the Devil has already Mega Evolved! Its right hand, MEGA MEWTWO X and MEGA MEWTWO Y, stand beside it!$"
+PokemonSound_CorruptedLands_Text_EvilMegaBattle::
+	.string "EVIL MEGA ARCEUS: Your final challenge begins!$"
+PokemonSound_CorruptedLands_Text_EvilMegaBattleWin::
+	.string "The battle shakes the corrupted realm!$"
 PokemonSound_CorruptedLands_Text_Event6Portals::
 	.string "EVENT 6 BEGINS! The victory was only a false ending. FIVE PORTALS appear across the map. They are not rifts: they are gateways between corrupted realms! Half the land begins turning into corruption!$"
 PokemonSound_CorruptedLands_Text_Event6Gods::

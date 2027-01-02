@@ -11028,3 +11028,14 @@ static const struct TrainerMonItemCustomMoves sPartyPokemonSoundNecrozmaCorrupte
     // Corrupted Necrozma remains a separate encounter party for later story use.
     { .iv = 255, .lvl = 92, .species = SPECIES_NECROZMA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_CALM_MIND} },
 };
+
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedGodsAD[] = {
+    { .iv = 255, .lvl = 90, .species = SPECIES_ARCEUS, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_JUDGMENT, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_SHADOW_BALL} },
+    { .iv = 255, .lvl = 88, .species = SPECIES_DIALGA, .heldItem = ITEM_DRAGON_FANG, .moves = {MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_THUNDERBOLT, MOVE_CALM_MIND} },
+};
+
+static const struct TrainerMonItemCustomMoves sPartyPokemonSoundCorruptedGodsPG[] = {
+    { .iv = 255, .lvl = 89, .species = SPECIES_PALKIA, .heldItem = ITEM_DRAGON_FANG, .moves = {MOVE_SURF, MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_CALM_MIND} },
+    { .iv = 255, .lvl = 89, .species = SPECIES_GIRATINA, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SHADOW_BALL, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_CALM_MIND} },
+};

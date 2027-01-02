@@ -785,7 +785,9 @@
 
 #define TRAINER_POKEMON_SOUND_EVENT6_EVIL_MEGA_ARCEUS 771
 
-#define NUM_TRAINERS                             772
+#define TRAINER_POKEMON_SOUND_HOOPA_UNBOUND 772
+
+#define NUM_TRAINERS                             773
 #define MAX_TRAINERS_COUNT                       776
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

@@ -157,6 +157,70 @@ PokemonSound_FloatingIsland_EventScript_CosmicAftermath::
 
 PokemonSound_FloatingIsland_EventScript_CosmicAftermathRepeat::
 	msgbox PokemonSound_FloatingIsland_Text_CorruptionSpreads, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_Event4Progress
+
+PokemonSound_FloatingIsland_EventScript_Event4Progress::
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_4_COMPLETE, PokemonSound_FloatingIsland_EventScript_Event4Aftermath
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_FloatingIsland_EventScript_Event4Begin
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_SCIZOR_DEFEATED, PokemonSound_FloatingIsland_EventScript_Event4Scizor
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_GARDEVOIR_DEFEATED, PokemonSound_FloatingIsland_EventScript_Event4Gardevoir
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_MEWTWO_DEFEATED, PokemonSound_FloatingIsland_EventScript_Event4Mewtwo
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_GENGAR_DEFEATED, PokemonSound_FloatingIsland_EventScript_Event4Gengar
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_SALAMENCE_DEFEATED, PokemonSound_FloatingIsland_EventScript_Event4Salamence
+	setflag FLAG_POKEMON_SOUND_EVENT_4_COMPLETE
+	msgbox PokemonSound_FloatingIsland_Text_Event4Complete, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_FloatingIsland_EventScript_Event4Begin::
+	setflag FLAG_POKEMON_SOUND_EVENT_4_STARTED
+	msgbox PokemonSound_FloatingIsland_Text_Event4Begin, MSGBOX_DEFAULT
+	msgbox PokemonSound_FloatingIsland_Text_Event4Translator, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_Event4Progress
+
+PokemonSound_FloatingIsland_EventScript_Event4Scizor::
+	trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_MEGA_SCIZOR, PokemonSound_FloatingIsland_Text_Event4ScizorIntro, PokemonSound_FloatingIsland_Text_Event4BossDefeat, PokemonSound_FloatingIsland_EventScript_Event4ScizorLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_EVENT_4_SCIZOR_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_Event4Progress
+PokemonSound_FloatingIsland_EventScript_Event4ScizorLost::
+	msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_Event4Scizor
+
+PokemonSound_FloatingIsland_EventScript_Event4Gardevoir::
+	trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_MEGA_GARDEVOIR, PokemonSound_FloatingIsland_Text_Event4GardevoirIntro, PokemonSound_FloatingIsland_Text_Event4BossDefeat, PokemonSound_FloatingIsland_EventScript_Event4GardevoirLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_EVENT_4_GARDEVOIR_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_Event4Progress
+PokemonSound_FloatingIsland_EventScript_Event4GardevoirLost::
+	msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_Event4Gardevoir
+
+PokemonSound_FloatingIsland_EventScript_Event4Mewtwo::
+	trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_MEGA_MEWTWO_Y, PokemonSound_FloatingIsland_Text_Event4MewtwoIntro, PokemonSound_FloatingIsland_Text_Event4BossDefeat, PokemonSound_FloatingIsland_EventScript_Event4MewtwoLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_EVENT_4_MEWTWO_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_Event4Progress
+PokemonSound_FloatingIsland_EventScript_Event4MewtwoLost::
+	msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_Event4Mewtwo
+
+PokemonSound_FloatingIsland_EventScript_Event4Gengar::
+	trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_MEGA_GENGAR, PokemonSound_FloatingIsland_Text_Event4GengarIntro, PokemonSound_FloatingIsland_Text_Event4BossDefeat, PokemonSound_FloatingIsland_EventScript_Event4GengarLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_EVENT_4_GENGAR_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_Event4Progress
+PokemonSound_FloatingIsland_EventScript_Event4GengarLost::
+	msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_Event4Gengar
+
+PokemonSound_FloatingIsland_EventScript_Event4Salamence::
+	trainerbattle_single TRAINER_POKEMON_SOUND_CORRUPTED_MEGA_SALAMENCE, PokemonSound_FloatingIsland_Text_Event4SalamenceIntro, PokemonSound_FloatingIsland_Text_Event4BossDefeat, PokemonSound_FloatingIsland_EventScript_Event4SalamenceLost, NO_MUSIC
+	setflag FLAG_POKEMON_SOUND_EVENT_4_SALAMENCE_DEFEATED
+	goto PokemonSound_FloatingIsland_EventScript_Event4Progress
+
+PokemonSound_FloatingIsland_EventScript_Event4SalamenceLost::
+	msgbox PokemonSound_FloatingIsland_Text_Event4Retry, MSGBOX_DEFAULT
+	goto PokemonSound_FloatingIsland_EventScript_Event4Salamence
+
+PokemonSound_FloatingIsland_EventScript_Event4Aftermath::
+	msgbox PokemonSound_FloatingIsland_Text_Event4Complete, MSGBOX_DEFAULT
 	release
 	end
 
@@ -306,3 +370,26 @@ PokemonSound_FloatingIsland_Text_CorruptedRayquazaDefeat::
 	.string "RAYQUAZA's corruption weakens, and the rift begins to lose its grip!$"
 PokemonSound_FloatingIsland_Text_ArceusProtects::
 	.string "ARCEUS shields you from the rift and weakens the corruption. The battle can continue!$"
+
+PokemonSound_FloatingIsland_Text_Event4Begin::
+	.string "EVENT 4: THE CORRUPTED LANDS! The Antimatter Rift is sealed, but the corruption it left behind survived. The remaining corrupted Pokémon have spread it across the world, infecting Pokémon that were never corrupted before. A new region has formed: the CORRUPTED LANDS!$"
+
+PokemonSound_FloatingIsland_Text_Event4Translator::
+	.string "Your translator is active. Pokémon and Trainers can now understand one another. The corruption cannot take hold of your own Pokémon, but wild Pokémon and opposing Trainers may be affected. Five powerful corrupted Mega Pokémon are gathering ahead!$"
+
+PokemonSound_FloatingIsland_Text_Event4ScizorIntro::
+	.string "A corrupted MEGA SCIZOR blocks the path! Its metal shell pulses with dark energy!$"
+PokemonSound_FloatingIsland_Text_Event4GardevoirIntro::
+	.string "A corrupted MEGA GARDEVOIR appears, its psychic power distorted by the spreading corruption!$"
+PokemonSound_FloatingIsland_Text_Event4MewtwoIntro::
+	.string "MEGA MEWTWO Y emerges from the shadows! Its immense psychic power has been twisted by corruption!$"
+PokemonSound_FloatingIsland_Text_Event4GengarIntro::
+	.string "A corrupted MEGA GENGAR slips out of the darkness, ready to engulf the battlefield!$"
+PokemonSound_FloatingIsland_Text_Event4SalamenceIntro::
+	.string "The sky darkens as corrupted MEGA SALAMENCE dives toward you!$"
+PokemonSound_FloatingIsland_Text_Event4BossDefeat::
+	.string "The corrupted Pokémon has been defeated. The dark energy around it begins to fade!$"
+PokemonSound_FloatingIsland_Text_Event4Retry::
+	.string "The corruption is still active. Recover, then challenge it again!$"
+PokemonSound_FloatingIsland_Text_Event4Complete::
+	.string "The five corrupted Mega Pokémon have been defeated. Their corruption weakens, opening the way deeper into the Corrupted Lands. The spreading threat is not over yet!$"

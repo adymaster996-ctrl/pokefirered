@@ -120,22 +120,22 @@
       "x": 6,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_PEWTER_CITY",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_POKEMON_SOUND_STARTER_TOWN",
+      "dest_warp_id": "4"
     },
     {
       "x": 7,
       "y": 8,
       "elevation": 3,
-      "dest_map": "MAP_PEWTER_CITY",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_POKEMON_SOUND_STARTER_TOWN",
+      "dest_warp_id": "4"
     },
     {
       "x": 8,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_PEWTER_CITY",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_POKEMON_SOUND_STARTER_TOWN",
+      "dest_warp_id": "4"
     },
     {
       "x": 1,

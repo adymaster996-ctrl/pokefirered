@@ -440,7 +440,10 @@ PokemonSound_CorruptedLands_EventScript_Event6Portal5::
 	msgbox PokemonSound_CorruptedLands_Text_EvilMegaArceus, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_EvilMegaMewtwo, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_Event6AlliedGods, MSGBOX_DEFAULT
-	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_EVIL_MEGA_ARCEUS, PokemonSound_CorruptedLands_Text_EvilMegaBattle, PokemonSound_CorruptedLands_Text_EvilMegaBattleWin, PokemonSound_CorruptedLands_EventScript_Event6FinalRetry, NO_MUSIC
+	msgbox PokemonSound_CorruptedLands_Text_Event6Outnumbered, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event6Escape, MSGBOX_DEFAULT
+	setflag FLAG_POKEMON_SOUND_EVENT_7_STARTED
+	msgbox PokemonSound_CorruptedLands_Text_Event7Begins, MSGBOX_DEFAULT
 	release
 	end
 PokemonSound_CorruptedLands_EventScript_Event6Retry1::
@@ -475,6 +478,12 @@ PokemonSound_CorruptedLands_Text_EvilMegaMewtwo::
 	.string "At last you reach the fifth portal. It is too late: the Devil has already Mega Evolved! Its right hand, MEGA MEWTWO X and MEGA MEWTWO Y, stand beside it!$"
 PokemonSound_CorruptedLands_Text_Event6AlliedGods::
 	.string "The CREATION TRIO arrives, uncorrupted and ready to fight: DIALGA, PALKIA and GIRATINA! Then the true ARCEUS appears in its MEGA form, the LORD OF ALL LORDS. They stand with you for the final battle!$"
+PokemonSound_CorruptedLands_Text_Event6Outnumbered::
+	.string "The five battles were only the first wave! FIFTEEN more corrupted Gods surround you. The Creation Trio and Mega Arceus stand beside you, but four defenders cannot overcome all fifteen attackers. Even the Gods are overwhelmed!$"
+PokemonSound_CorruptedLands_Text_Event6Escape::
+	.string "DIALGA: We cannot win this battle! PALKIA: Everyone, retreat! GIRATINA opens a path between realms. Mega Arceus protects you as the group escapes before the portals consume you!$"
+PokemonSound_CorruptedLands_Text_Event7Begins::
+	.string "EVENT 7 BEGINS! You and the four allied Gods have escaped. The enemy controls the battlefield, and the war is far from over. Find a way to regroup and stop Evil Arceus!$"
 PokemonSound_CorruptedLands_Text_EvilMegaBattle::
 	.string "EVIL MEGA ARCEUS: Your final challenge begins!$"
 PokemonSound_CorruptedLands_Text_EvilMegaBattleWin::

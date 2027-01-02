@@ -4,6 +4,7 @@ PokemonSound_CorruptedLands_MapScripts::
 PokemonSound_CorruptedLands_EventScript_Researcher::
 	lock
 	faceplayer
+	goto_if_set FLAG_POKEMON_SOUND_EVENT_7_STARTED, PokemonSound_CorruptedLands_EventScript_Event7Briefing
 	goto_if_unset FLAG_POKEMON_SOUND_EVENT_3_FINAL_COMPLETE, PokemonSound_CorruptedLands_EventScript_Sealed
 	goto_if_set FLAG_POKEMON_SOUND_EVENT_4_COMPLETE, PokemonSound_CorruptedLands_EventScript_Aftermath
 	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_STARTED, PokemonSound_CorruptedLands_EventScript_Begin
@@ -24,6 +25,11 @@ PokemonSound_CorruptedLands_EventScript_Researcher::
 	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_HEXER_DEFEATED, PokemonSound_CorruptedLands_EventScript_Progress
 	setflag FLAG_POKEMON_SOUND_EVENT_4_COMPLETE
 	goto PokemonSound_CorruptedLands_EventScript_Event5Awakens
+
+PokemonSound_CorruptedLands_EventScript_Event7Briefing::
+	msgbox PokemonSound_CorruptedLands_Text_Event7Briefing, MSGBOX_DEFAULT
+	release
+	end
 
 PokemonSound_CorruptedLands_EventScript_Event5Awakens::
 	setflag FLAG_POKEMON_SOUND_ULTIMATE_POKEMON_RELEASED
@@ -478,6 +484,9 @@ PokemonSound_CorruptedLands_EventScript_Event6FinalRetry::
 	msgbox PokemonSound_CorruptedLands_Text_Event6Retry, MSGBOX_DEFAULT
 	goto PokemonSound_CorruptedLands_EventScript_Event6Portal5
 
+
+PokemonSound_CorruptedLands_Text_Event7Briefing::
+	.string "EVENT 7 — THE FINALE. The corruption has spread worldwide, and Pokémon everywhere are fighting back. The Gods are battling one another. You escaped with the real Mega Arceus and the Creation Trio: Mega Dialga, Mega Palkia and Mega Giratina. Your allies must face their evil counterparts, while Mega Mewtwo X and Mega Mewtwo Y stand against you. The Lord of All Lords will use its full power to seal the portals and defeat the corrupted Pokémon. The cost may be greater than anyone expects...$"
 
 PokemonSound_CorruptedLands_Text_Event6Aftermath::
 	.string "The fifth portal has already been faced. EVENT 7 is underway. The allied Gods escaped with you, and the war continues.$"

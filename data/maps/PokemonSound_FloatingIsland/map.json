@@ -100,6 +100,13 @@
       "elevation": 3,
       "dest_map": "MAP_POKEMON_SOUND_CHAMPION_ROOM",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 17,
+      "y": 27,
+      "elevation": 3,
+      "dest_map": "MAP_POKEMON_SOUND_CORRUPTED_LANDS",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

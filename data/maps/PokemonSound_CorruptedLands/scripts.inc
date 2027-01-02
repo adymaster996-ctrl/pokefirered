@@ -23,7 +23,14 @@ PokemonSound_CorruptedLands_EventScript_Researcher::
 	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_WRAITH_DEFEATED, PokemonSound_CorruptedLands_EventScript_Progress
 	goto_if_unset FLAG_POKEMON_SOUND_EVENT_4_HEXER_DEFEATED, PokemonSound_CorruptedLands_EventScript_Progress
 	setflag FLAG_POKEMON_SOUND_EVENT_4_COMPLETE
+	goto PokemonSound_CorruptedLands_EventScript_Event5Awakens
+
+PokemonSound_CorruptedLands_EventScript_Event5Awakens::
+	setflag FLAG_POKEMON_SOUND_ARCEUS_DIED
+	setflag FLAG_POKEMON_SOUND_ULTIMATE_POKEMON_RELEASED
+	setflag FLAG_POKEMON_SOUND_EVENT_5_STARTED
 	msgbox PokemonSound_FloatingIsland_Text_Event4Complete, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event5Awakens, MSGBOX_DEFAULT
 	release
 	end
 
@@ -46,7 +53,7 @@ PokemonSound_CorruptedLands_EventScript_Progress::
 	end
 
 PokemonSound_CorruptedLands_EventScript_Aftermath::
-	msgbox PokemonSound_FloatingIsland_Text_Event4Complete, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event5Aftermath, MSGBOX_DEFAULT
 	release
 	end
 
@@ -308,3 +315,9 @@ PokemonSound_CorruptedLands_Text_TrainerIntro::
     .string "The corruption has taken hold! You will not pass!$"
 PokemonSound_CorruptedLands_Text_TrainerWin::
     .string "The trainer's Pokémon are freed from the corruption.$"
+
+PokemonSound_CorruptedLands_Text_Event5Awakens::
+	.string "RESEARCHER: The Ultra Pokémon are defeated... but I have received a terrible message. ARCEUS IS DEAD. Its final seal has broken, and the ULTIMATE POKÉMON has been released. This is no longer just a corruption crisis. EVENT 5 BEGINS NOW!$"
+
+PokemonSound_CorruptedLands_Text_Event5Aftermath::
+	.string "The researcher is tracking the Ultimate Pokémon's energy. The world is entering a new crisis. EVENT 5 has begun!$"

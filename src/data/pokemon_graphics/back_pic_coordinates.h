@@ -1005,6 +1005,11 @@ const struct MonCoords gMonBackPicCoords[] =
         .size = MON_COORDS_SIZE(48, 48),
         .y_offset = 10,
     },
+    [SPECIES_HOOPA] =
+    {
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
+    },
     [SPECIES_UNOWN] =
     {
         .size = MON_COORDS_SIZE(24, 48),

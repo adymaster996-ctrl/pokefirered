@@ -439,6 +439,7 @@ PokemonSound_CorruptedLands_EventScript_Event6Portal5::
 	setflag FLAG_POKEMON_SOUND_EVENT_6_EVIL_MEGA_ARCEUS
 	msgbox PokemonSound_CorruptedLands_Text_EvilMegaArceus, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_EvilMegaMewtwo, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event6AlliedGods, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_POKEMON_SOUND_EVENT6_EVIL_MEGA_ARCEUS, PokemonSound_CorruptedLands_Text_EvilMegaBattle, PokemonSound_CorruptedLands_Text_EvilMegaBattleWin, PokemonSound_CorruptedLands_EventScript_Event6FinalRetry, NO_MUSIC
 	release
 	end
@@ -472,6 +473,8 @@ PokemonSound_CorruptedLands_Text_Event6Retry::
 	.string "The corrupted Gods still guard the portal. Regroup and challenge them again!$"
 PokemonSound_CorruptedLands_Text_EvilMegaMewtwo::
 	.string "At last you reach the fifth portal. It is too late: the Devil has already Mega Evolved! Its right hand, MEGA MEWTWO X and MEGA MEWTWO Y, stand beside it!$"
+PokemonSound_CorruptedLands_Text_Event6AlliedGods::
+	.string "The CREATION TRIO arrives, uncorrupted and ready to fight: DIALGA, PALKIA and GIRATINA! Then the true ARCEUS appears in its MEGA form, the LORD OF ALL LORDS. They stand with you for the final battle!$"
 PokemonSound_CorruptedLands_Text_EvilMegaBattle::
 	.string "EVIL MEGA ARCEUS: Your final challenge begins!$"
 PokemonSound_CorruptedLands_Text_EvilMegaBattleWin::

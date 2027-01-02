@@ -392,6 +392,58 @@ PokemonSound_CorruptedLands_Text_ArmyDefeated::
 PokemonSound_CorruptedLands_Text_ArmyFreed::
     .string "The corruption fades. Another group of Pokémon has been freed and joins the resistance!$"
 
+
+/* Event 6: five portals open across the realms. */
+PokemonSound_CorruptedLands_EventScript_Event6Portal1::
+	lock
+	faceplayer
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_5_ULTIMATE_DEFEATED, PokemonSound_CorruptedLands_EventScript_NotStarted
+	setflag FLAG_POKEMON_SOUND_EVENT_6_STARTED
+	setflag FLAG_POKEMON_SOUND_EVENT_6_PORTALS_OPEN
+	setflag FLAG_POKEMON_SOUND_EVENT_6_MAP_CORRUPTED
+	msgbox PokemonSound_CorruptedLands_Text_Event6Portals, MSGBOX_DEFAULT
+	msgbox PokemonSound_CorruptedLands_Text_Event6Gods, MSGBOX_DEFAULT
+	release
+	end
+PokemonSound_CorruptedLands_EventScript_Event6Portal2::
+	lock
+	faceplayer
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_6_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+	msgbox PokemonSound_CorruptedLands_Text_Event6PortalWave, MSGBOX_DEFAULT
+	release
+	end
+PokemonSound_CorruptedLands_EventScript_Event6Portal3::
+	lock
+	faceplayer
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_6_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+	msgbox PokemonSound_CorruptedLands_Text_Event6PortalWave, MSGBOX_DEFAULT
+	release
+	end
+PokemonSound_CorruptedLands_EventScript_Event6Portal4::
+	lock
+	faceplayer
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_6_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+	msgbox PokemonSound_CorruptedLands_Text_Event6PortalWave, MSGBOX_DEFAULT
+	release
+	end
+PokemonSound_CorruptedLands_EventScript_Event6Portal5::
+	lock
+	faceplayer
+	goto_if_unset FLAG_POKEMON_SOUND_EVENT_6_STARTED, PokemonSound_CorruptedLands_EventScript_NotStarted
+	setflag FLAG_POKEMON_SOUND_EVENT_6_EVIL_MEGA_ARCEUS
+	msgbox PokemonSound_CorruptedLands_Text_EvilMegaArceus, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonSound_CorruptedLands_Text_Event6Portals::
+	.string "EVENT 6 BEGINS! The victory was only a false ending. FIVE PORTALS appear across the map. They are not rifts: they are gateways between corrupted realms! Half the land begins turning into corruption!$"
+PokemonSound_CorruptedLands_Text_Event6Gods::
+	.string "Three CORRUPTED GOD POKEMON emerge from EACH portal. FIFTEEN corrupted Gods in total! Hundreds of corrupted Pokémon pour out behind them. The invasion has begun again!$"
+PokemonSound_CorruptedLands_Text_Event6PortalWave::
+	.string "Another portal surges. Three more CORRUPTED GOD POKEMON emerge, followed by waves of corrupted Pokémon. The corruption spreads across the land!$"
+PokemonSound_CorruptedLands_Text_EvilMegaArceus::
+	.string "EVIL MEGA ARCEUS: Your doom is here! Corruption will be the only thing left, just as it was in the other realms. Even if you defeat me, your doom will still happen. YOU CANNOT DEFEAT ME!$"
+
 PokemonSound_CorruptedLands_Text_Event5Awakens::
 	.string "RESEARCHER: The Ultra Pokémon are defeated, but they have opened another rift! This one cannot be closed. ARCEUS IS STILL ALIVE, but even its power cannot seal this breach. The ULTIMATE POKEMON has been released: ARCEUS'S EVIL TWIN, the DEVIL OF ALL POKEMON. Its army is made of CORRUPTED POKEMON crossing between realms. The Pokémon you cure can be saved and turned against the invasion. Find the evil twin before it is too late! EVENT 5 BEGINS NOW!$"
 

@@ -26,8 +26,8 @@ PokemonSound_CorruptedLands_EventScript_Researcher::
 	goto PokemonSound_CorruptedLands_EventScript_Event5Awakens
 
 PokemonSound_CorruptedLands_EventScript_Event5Awakens::
-	setflag FLAG_POKEMON_SOUND_ARCEUS_DIED
 	setflag FLAG_POKEMON_SOUND_ULTIMATE_POKEMON_RELEASED
+	setflag FLAG_POKEMON_SOUND_EVENT_5_RIFT_OPEN
 	setflag FLAG_POKEMON_SOUND_EVENT_5_STARTED
 	msgbox PokemonSound_FloatingIsland_Text_Event4Complete, MSGBOX_DEFAULT
 	msgbox PokemonSound_CorruptedLands_Text_Event5Awakens, MSGBOX_DEFAULT
@@ -317,7 +317,7 @@ PokemonSound_CorruptedLands_Text_TrainerWin::
     .string "The trainer's Pokémon are freed from the corruption.$"
 
 PokemonSound_CorruptedLands_Text_Event5Awakens::
-	.string "RESEARCHER: The Ultra Pokémon are defeated... but I have received a terrible message. ARCEUS IS DEAD. Its final seal has broken, and the ULTIMATE POKÉMON has been released. This is no longer just a corruption crisis. EVENT 5 BEGINS NOW!$"
+	.string "RESEARCHER: The Ultra Pokémon are defeated, but they have opened another rift! This one cannot be closed. ARCEUS IS STILL ALIVE, but even its power cannot seal this breach. The ULTIMATE POKEMON and its army are crossing between realms. There is nothing left to do but stand and fight. EVENT 5 BEGINS NOW!$"
 
 PokemonSound_CorruptedLands_Text_Event5Aftermath::
-	.string "The researcher is tracking the Ultimate Pokémon's energy. The world is entering a new crisis. EVENT 5 has begun!$"
+	.string "The rift remains open. The ULTIMATE POKEMON and its troops are crossing the realms. The only path left is to fight back. ARCEUS is still alive, but the rift cannot be sealed.$"

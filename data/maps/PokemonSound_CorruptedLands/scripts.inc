@@ -531,7 +531,7 @@ PokemonSound_CorruptedLands_Text_Event7Status::
 	.string "The Finale has ended. The portals are sealed, the corruption is gone, and Arceus has restored the Pokémon of every realm.$"
 
 PokemonSound_CorruptedLands_Text_Event7Briefing::
-	.string "EVENT 7 — THE FINALE. The corruption has spread worldwide, and Pokémon everywhere are fighting back. The Gods are battling one another. You escaped with the real Mega Arceus and the Creation Trio: Mega Dialga, Mega Palkia and Mega Giratina. Your allies must face their evil counterparts, while Mega Mewtwo X and Mega Mewtwo Y stand against you. The Lord of All Lords will use its full power to seal the portals and defeat the corrupted Pokémon. The cost may be greater than anyone expects...$"
+	.string "EVENT 7 - THE FINALE. The corruption has spread worldwide, and Pokémon everywhere are fighting back. The Gods are battling one another. You escaped with the real Mega Arceus and the Creation Trio: Mega Dialga, Mega Palkia and Mega Giratina. Your allies must face their evil counterparts, while Mega Mewtwo X and Mega Mewtwo Y stand against you. The Lord of All Lords will use its full power to seal the portals and defeat the corrupted Pokémon. The cost may be greater than anyone expects...$"
 
 PokemonSound_CorruptedLands_Text_Event7Battles::
 	.string "THE FINAL WAR ERUPTS! Mega Dialga, Mega Palkia and Mega Giratina face their evil counterparts. Mega Mewtwo X and Mega Mewtwo Y challenge you. Across every realm, the Gods fight until the last corrupted God falls. The whole world depends on the Lord of All Lords!$"
@@ -544,7 +544,7 @@ PokemonSound_CorruptedLands_Text_Event7FinalGod::
 PokemonSound_CorruptedLands_Text_Event7FinalGodDefeated::
 	.string "The final God Pokémon is defeated. The battle is over, but Arceus is still without the power needed to return. A new presence appears...$"
 PokemonSound_CorruptedLands_Text_Event8HoopaAppears::
-	.string "EVENT 8 — THE RELEASE. HOOPA UNBOUND appears before you. The Unbounded God has gathered the released and sealed Pokémon. You must stop Hoopa before the realms fall into chaos!$"
+	.string "EVENT 8 - THE RELEASE. HOOPA UNBOUND appears before you. The Unbounded God has gathered the released and sealed Pokémon. You must stop Hoopa before the realms fall into chaos!$"
 PokemonSound_CorruptedLands_Text_Event8HoopaChallenge::
 	.string "HOOPA UNBOUND: You dare challenge the Unbounded God? Face my full power!$"
 
